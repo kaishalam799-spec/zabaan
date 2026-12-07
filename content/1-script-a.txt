@@ -1,0 +1,400 @@
+=== LESSON s01 | S | How the script works + ا ب ت ث
+> One script, two languages. Learn it once here and you can read both Arabic and Urdu.
+
+## Learn
+Arabic and Urdu use the **same alphabet**. Arabic has 28 letters. Urdu takes all of them and adds about 10 more for Hindi sounds like ट, ड, ड़, प, च, ग. So every letter you learn this week works in both languages.
+
+- It is written **right to left**. A book opens from what you would call the back.
+- There are **no capital letters**.
+- Letters **join** to the next letter inside a word, so each letter has up to **4 shapes**: alone (isolated), at the start (initial), in the middle (medial) and at the end (final). The core shape stays the same; only the tail or the connecting stroke changes.
+- Six letters **never join to the letter after them**: [[ا د ذ ر ز و]]. After them the word "breaks" and the next letter starts fresh.
+- Short vowels (a, i, u) are **usually not written**. Learners' books, children's books and the Quran show them as small marks. You will learn them on day 8.
+- **Dots matter.** Many letters share a body and differ only by the number and place of dots: [[ب ت ث]] are one shape with 1 dot below, 2 above, 3 above.
+
+**Arabic vs Urdu style.** Arabic is usually printed in **Naskh** (straight baseline). Urdu is printed in **Nastaliq** (words slope down to the right, like hanging). Same letters, different calligraphy. Open Letters to see both.
+
+**How to write (you are starting from zero, that's fine):**
+- Start at the **right edge** of the page and move left.
+- Write the **body** of the letter first, in one stroke, then add the **dots** last, then the vowel marks.
+- Most strokes go **right to left and top to bottom**. Alif [[ا]] is written top to bottom.
+- Use a ruled notebook and sit letters on the line. Make them big at first (2 lines tall).
+- In the app, open **Letters**, tap any letter and **trace it with your finger** on the tracing pad. Do this before writing on paper.
+
+Today: the first four letters. [[ا]] alif is a straight stroke and never joins forward. [[ب ت ث]] are a "boat" shape; in the middle of a word the boat shrinks to a small tooth with its dots.
+
+## Letters
+ا | alif | a / ā (long a) | अ / आ | Write: one straight line, top to bottom. Never joins to the next letter.
+ب | bā | b | ब | Write: a shallow boat from right to left, curl up at the left end, then 1 dot below.
+ت | tā | t (soft, like Hindi त) | त | Write: the same boat as [[ب]], then 2 dots above.
+ث | thā | Arabic: th as in "think". Urdu: s | स (थ़) | Write: the same boat, then 3 dots above in a triangle. In Urdu words it sounds like स.
+
+## Words
+ar:باب | bāb | door
+ur:بات | bāt | talk, matter · बात
+ur:اب | ab | now · अब
+ur:تب | tab | then · तब
+ar:ثابت | thābit | firm, fixed (Urdu sābit · साबित)
+
+## Read
+بات | bāt | talk (ब-आ-त: notice alif does not join to tā)
+تاب | tāb | power, endurance
+ثبات | thabāt / sabāt | stability
+بابا | bābā | father, baba
+
+## Tip
+Write each letter 10 times today, right to left, saying its sound aloud. Then write [[باب]] and [[بات]] by hand. Writing fixes the shapes in memory much faster than looking.
+
+## Quiz
+? Which direction are Arabic and Urdu written in?
+- Left to right
++ Right to left
+- Top to bottom
+= Both are written right to left; numbers are the exception (written left to right).
+? Which letter has 2 dots above?
+- [[ب]]
++ [[ت]]
+- [[ث]]
+= [[ت]] = t (2 dots above). [[ب]] has 1 below, [[ث]] has 3 above.
+? How many shapes can one Arabic letter have?
+- 1
+- 2
++ 4
+= Isolated, initial, medial and final.
+? Which letter never joins to the letter after it?
++ [[ا]]
+- [[ب]]
+- [[ت]]
+= Alif is one of the six non-joiners: [[ا د ذ ر ز و]].
+? How do Urdu speakers pronounce [[ث]]?
+- th (as in think)
++ s
+- t
+= In Urdu [[ث]] sounds like स, e.g. [[ur:ثابت]] sābit.
+? What does [[ur:بات]] mean?
+- door
++ talk / matter
+- now
+= [[ur:بات]] = baat (बात).
+
+=== LESSON s02 | S | ج ح خ + د ذ
+> The "jīm family" holds three sounds Hindi speakers know: ज, ह and ख़.
+
+## Learn
+[[ج ح خ]] share one body, like a cup with a long tail. The dot decides the sound:
+- [[ج]] jīm: dot **inside** below = j (ज)
+- [[ح]] ḥā: **no dot** = a strong, breathy h from the throat (like fogging a mirror)
+- [[خ]] khā: dot **on top** = kh (ख़, the scratchy sound in Urdu [[ur:خوش]] khush and [[ur:خبر]] khabar)
+
+In the middle of a word the tail disappears and only the top "hook" remains.
+
+[[د ذ]] are small open shapes, like a bent elbow. Both are **non-joiners**: they never connect to the next letter.
+- [[د]] dāl = d (soft, like Hindi द)
+- [[ذ]] dhāl = Arabic "th" as in "this"; in Urdu it is pronounced z (ज़)
+
+## Letters
+ج | jīm | j | ज | Dot inside, below the cup.
+ح | ḥā | strong throaty h | ह़ | No dot. Different from the soft [[ه]] you learn later.
+خ | khā | kh (rough) | ख़ | Dot above.
+د | dāl | d | द | Non-joiner.
+ذ | dhāl | Arabic: th as in "this". Urdu: z | ज़ (ध़) | Non-joiner, dot above.
+
+## Words
+ar:حب | ḥubb | love
+ar:باب | bāb | door
+ur:خبر | khabar | news · ख़बर
+ur:دادا | dādā | grandfather (father's father) · दादा
+ar:ذهب | dhahab | gold (Urdu zahab, rarely used)
+ur:حد | had | limit · हद
+
+## Read
+حج | ḥajj | the Hajj pilgrimage
+بحث | baḥth / bahas | discussion, debate (बहस)
+جد | jadd | grandfather (Arabic)
+خد | khadd | cheek (Arabic)
+تخت | takht | throne, platform (तख़्त)
+
+## Tip
+Make one sentence for the dot: "**j**ewel inside, **ḥ** has none, **kh** on the head". Say it while writing [[ج ح خ]] five times each.
+
+## Quiz
+? Which letter is the throaty h?
+- [[ج]]
++ [[ح]]
+- [[خ]]
+= [[ح]] has no dot and is a strong h from the throat.
+? Where is the dot on [[خ]]?
++ Above
+- Inside below
+- No dot
+= [[خ]] khā has its dot above.
+? Which of these is a non-joiner?
+- [[ج]]
+- [[ح]]
++ [[د]]
+= [[د]] and [[ذ]] never join forward.
+? In Urdu, [[ذ]] is pronounced
+- d
++ z
+- th
+= In Urdu [[ذ]] sounds like ज़. In Arabic it is "th" as in "this".
+? What does [[ur:خبر]] mean?
+- limit
++ news
+- grandfather
+= [[ur:خبر]] khabar = ख़बर, news.
+
+=== LESSON s03 | S | ر ز س ش
+> Four everyday letters: ر and ز sit low and never join forward; س and ش are "three teeth".
+
+## Learn
+[[ر]] and [[ز]] are small curved strokes that dip **below the line**. Both are non-joiners.
+- [[ر]] rā = r (rolled, like Hindi र)
+- [[ز]] zāy = z (ज़), one dot above
+
+[[س]] and [[ش]] have **three little teeth** and a bowl at the end:
+- [[س]] sīn = s (स)
+- [[ش]] shīn = sh (श), three dots above
+
+**Joining check.** In [[ur:دریا]] or [[ar:رسم]] see how [[ر]] connects from the right but the next letter starts new. That is the non-joiner rule again. The full list of non-joiners you now know: [[ا د ذ ر ز]], and [[و]] comes later.
+
+## Letters
+ر | rā | r | र | Non-joiner, dips below the line.
+ز | zāy | z | ज़ | Non-joiner, dot above.
+س | sīn | s | स | Three teeth.
+ش | shīn | sh | श | Three teeth + three dots above.
+
+## Words
+ur:شاد | shād | happy (as in shaadi) · शाद
+ar:سر | sirr | secret
+ar:رز | ruzz | rice (Arabic)
+ur:شب | shab | night (poetic) · शब
+ur:سب | sab | all · सब
+ur:بس | bas | enough; bus · बस
+
+## Read
+درس | dars | lesson
+شرح | sharḥ / sharah | explanation; rate (शरह)
+بشر | bashar | human being
+ذرا | zarā | a little (Urdu ज़रा)
+رات | rāt | night (Urdu रात)
+سبز | sabz | green (सब्ज़)
+
+## Tip
+Look at the words in this lesson and circle every non-joiner. Count how many "pieces" each word breaks into. [[سبز]] is one piece, because a non-joiner still joins the letter **before** it. [[رات]] is three pieces: [[ر]] · [[ا]] · [[ت]].
+
+## Quiz
+? Which letter is "sh"?
+- [[س]]
++ [[ش]]
+- [[ز]]
+= [[ش]] shīn = three teeth with three dots.
+? Which two of these are non-joiners?
++ [[ر]] and [[ز]]
+- [[س]] and [[ش]]
+- [[ب]] and [[ت]]
+= [[ر]] and [[ز]] never join to the next letter.
+? How many separate pieces is [[درس]] written in?
+- 1
+- 2
++ 3
+= [[د]] cannot join forward, so [[ر]] starts fresh; [[ر]] cannot join forward, so [[س]] starts fresh: [[د]] · [[ر]] · [[س]].
+? What does [[ur:سب]] mean?
+- night
++ all
+- green
+= [[ur:سب]] sab = सब.
+? [[ur:رات]] means
++ night
+- talk
+- lesson
+= [[ur:رات]] rāt = रात.
+
+=== LESSON s04 | S | ص ض ط ظ: the heavy letters
+> These four "heavy" letters appear in hundreds of Urdu words. In Arabic their sound is deep and thick.
+
+## Learn
+Arabic has four **emphatic** (heavy) letters. Say them with the back of the tongue raised and the mouth rounder; nearby vowels sound darker ("o"-ish instead of "a"-ish).
+
+- [[ص]] ṣād = heavy s. Looks like a long oval loop + a small tooth.
+- [[ض]] ḍād = heavy d. Same as [[ص]] + a dot. Arabic is called "the language of ḍād" because this sound is rare in other languages. **In Urdu it is just z (ज़).**
+- [[ط]] ṭā = heavy t. An oval with a tall upright stroke.
+- [[ظ]] ẓā = heavy dh. Same as [[ط]] + a dot. **In Urdu it is z (ज़).**
+
+**Big idea for Urdu:** Urdu has many letters for the same sound, because words came from Arabic and Persian with their original spelling. The sound z can be written [[ز ذ ض ظ]]; s can be [[س ص ث]]; t can be [[ت ط]]. You simply learn each word's spelling, just like English "photo" uses ph for f.
+
+## Letters
+ص | ṣād | heavy s | स | Urdu: plain स.
+ض | ḍād | heavy d | द़ / ज़ | Urdu: ज़ (e.g. [[ur:ضرورت]] zarūrat).
+ط | ṭā | heavy t | त | Urdu: plain त.
+ظ | ẓā | heavy dh | ज़ | Urdu: ज़ (e.g. [[ur:ظالم]] zālim).
+
+## Words
+ur:صبح | subah | morning · सुबह
+ur:ضرورت | zarūrat | need · ज़रूरत
+ur:طرح | tarah | way, manner · तरह
+ur:ظالم | zālim | cruel · ज़ालिम
+ar:صباح | ṣabāḥ | morning (Arabic)
+ar:طبيب | ṭabīb | doctor
+
+## Read
+صاف | sāf | clean (साफ़)
+خط | khat / khaṭṭ | letter (chitthi); handwriting
+حاضر | hāzir / ḥāḍir | present (हाज़िर)
+حفاظت | hifāzat | protection (हिफ़ाज़त)
+ضد | zid | stubbornness (ज़िद)
+
+## Tip
+Make a "z family" page in your notebook: [[ز]] [[ذ]] [[ض]] [[ظ]] and one Urdu word for each: [[ur:زمین]] zamīn, [[ur:ذرا]] zarā, [[ur:ضرورت]] zarūrat, [[ur:ظالم]] zālim.
+
+## Quiz
+? Which letter is ṭā (heavy t)?
+- [[ص]]
++ [[ط]]
+- [[ظ]]
+= [[ط]] has an oval with a tall stroke and no dot.
+? In Urdu, [[ض]] is pronounced
+- d
++ z
+- s
+= Urdu says [[ض]] as ज़: [[ur:ضرورت]] zarūrat.
+? Which letters can all spell the sound "z" in Urdu?
++ [[ز ذ ض ظ]]
+- [[س ص ث]]
+- [[ت ط]]
+= Four letters, one sound in Urdu.
+? What does [[ur:صبح]] mean?
++ morning
+- way
+- need
+= [[ur:صبح]] subah = सुबह.
+? Why is Arabic called "the language of ḍād"?
+- Because ḍād is the first letter
++ Because the ḍād sound is rare in other languages
+- Because it is written with dots
+= [[ض]] is a sound few languages have.
+
+=== LESSON s05 | S | ع غ ف ق
+> ع is the letter Hindi speakers find most unusual. Get it right and your Arabic sounds real.
+
+## Learn
+- [[ع]] ʿayn: a sound from deep in the throat, a tight "a" squeezed at the throat. In Urdu it is usually **silent** or just a vowel: [[ur:علم]] ilm, [[ur:عمر]] umr. In transliteration it is written ʿ.
+- [[غ]] ghayn: same shape + a dot. Sound ग़, like gargling, or the French r. Urdu [[ur:غلط]] ghalat.
+- [[ف]] fā: a small loop with 1 dot above. Sound f (फ़).
+- [[ق]] qāf: a loop with 2 dots above and a deeper bowl. Sound q (क़): a k made further back in the throat. Urdu [[ur:قلم]] qalam.
+
+The shape of [[ع]] changes a lot: alone it looks like a "c" with a tail; in the middle it becomes a small closed triangle.
+
+## Letters
+ع | ʿayn | throat sound ʿ (Urdu: often silent or a vowel) | अ / ʿ | Distinctive Arabic sound.
+غ | ghayn | gh (gargle) | ग़ | Dot above.
+ف | fā | f | फ़ | 1 dot above the loop.
+ق | qāf | q (deep k) | क़ | 2 dots above, deeper bowl.
+
+## Words
+ur:عمر | umr | age · उम्र
+ur:غلط | ghalat | wrong · ग़लत
+ur:فرق | farq | difference · फ़र्क़
+ur:قلم | qalam | pen · क़लम
+ar:عرب | ʿarab | Arabs
+ar:شرق | sharq | east
+
+## Read
+عرض | arz | request, submission (अर्ज़)
+فقط | faqat | only (फ़क़त)
+غرب | gharb | west
+عقل | aql / ʿaql | intelligence (अक़्ल)
+صف | saf | row, line (सफ़)
+
+## Tip
+Practise ʿayn by saying "a" while gently tightening your throat, as if lifting something heavy. Then say [[ar:عرب]] ʿarab five times.
+
+## Quiz
+? Which letter is q (deep k)?
+- [[ف]]
++ [[ق]]
+- [[غ]]
+= [[ق]] qāf has 2 dots above.
+? [[غ]] sounds like
+- ह
++ ग़
+- फ़
+= ghayn = ग़, as in [[ur:غلط]] ghalat.
+? In Urdu, [[ع]] at the start of [[ur:عمر]] sounds like
++ a vowel (u)
+- g
+- k
+= Urdu usually pronounces [[ع]] as a vowel: umr.
+? [[ur:قلم]] means
+- wrong
+- age
++ pen
+= qalam = क़लम.
+? What separates [[ف]] from [[ق]]?
+- [[ف]] has 2 dots
++ [[ف]] has 1 dot, [[ق]] has 2
+- They are the same
+= fā: 1 dot; qāf: 2 dots.
+
+=== LESSON s06 | S | ك ل م ن
+> Four very common letters. ل + ا makes a special shape you will see everywhere.
+
+## Learn
+- [[ك]] kāf (Arabic style) = k (क). In **Urdu** it is written [[ur:ک]] (no small zigzag inside). Same letter, two styles.
+- [[ل]] lām = l (ल). A tall stroke with a curved foot.
+- [[م]] mīm = m (म). A small round head; at the end it gets a tail down.
+- [[ن]] nūn = n (न). A bowl with 1 dot above.
+
+**Lām-alif [[لا]]:** when [[ل]] is followed by [[ا]] they always fuse into one special shape [[لا]], read "lā". It is so common it is often taught as an extra letter. [[لا]] alone means "no" in Arabic.
+
+**The word [[ar:الله]]** is written with alif + lām + lām + hā.
+
+## Letters
+ك | kāf | k | क | Urdu writes it [[ur:ک]].
+ل | lām | l | ल | Fuses with alif: [[لا]].
+م | mīm | m | म | Small loop.
+ن | nūn | n | न | 1 dot above a bowl.
+
+## Words
+ur:کام | kām | work · काम
+ur:نام | nām | name · नाम
+ar:كلب | kalb | dog
+ar:قلب | qalb | heart
+ar:لا | lā | no
+ur:مکان | makān | house · मकान
+
+## Read
+ملک | mulk | country (मुल्क)
+کمال | kamāl | wonder, perfection (कमाल)
+سلام | salām | peace, greeting (सलाम)
+قانون | qānūn | law (क़ानून)
+نمک | namak | salt (नमक)
+
+## Tip
+Write [[سلام]] ten times. It contains [[س]], [[لا]] (lām-alif) and [[م]], and you will write it in every greeting for the rest of your life.
+
+## Quiz
+? What special shape do [[ل]] + [[ا]] make?
++ [[لا]]
+- [[ال]]
+- [[لل]]
+= Lām followed by alif always fuses into lām-alif [[لا]].
+? Which letter is n?
+- [[م]]
++ [[ن]]
+- [[ل]]
+= nūn has one dot above its bowl.
+? How does Urdu usually write kāf?
+- [[ك]]
++ [[ur:ک]]
+- [[ق]]
+= Urdu uses the form [[ur:ک]].
+? [[ar:قلب]] (Arabic) means
+- dog
++ heart
+- house
+= qalb = heart; [[ar:كلب]] kalb = dog. One letter changes everything.
+? [[ur:نام]] means
++ name
+- work
+- salt
+= nām = नाम.

@@ -1,0 +1,434 @@
+=== LESSON a13 | A | Time, days and months
+> Days of the week in Arabic are mostly numbers: Sunday is "day one".
+
+## Learn
+Arabic days count from Sunday: [[الْأَحَد]] al-aḥad (the first), [[الاِثْنَيْن]] al-ithnayn (the second), [[الثُّلَاثَاء]] (third), [[الْأَرْبِعَاء]] (fourth), [[الْخَمِيس]] (fifth). Friday is [[الْجُمُعَة]] al-jumuʿa (day of gathering), Saturday [[السَّبْت]] as-sabt. Urdu [[ur:جمعہ]] and [[ur:جمعرات]] come from the same root.
+
+Telling the time: [[السَّاعَةُ الثَّالِثَةُ]] as-sāʿatu th-thālitha = it is three o'clock (ordinal numbers).
+
+## Words
+يَوْم | yawm | day
+أُسْبُوع | usbūʿ | week
+شَهْر | shahr | month
+سَنَة | sana | year
+سَاعَة | sāʿa | hour; clock
+دَقِيقَة | daqīqa | minute
+الْيَوْم | al-yawm | today
+غَدًا | ghadan | tomorrow
+الْأَحَد | al-aḥad | Sunday
+الاِثْنَيْن | al-ithnayn | Monday
+الثُّلَاثَاء | ath-thulāthāʾ | Tuesday
+الْأَرْبِعَاء | al-arbiʿāʾ | Wednesday
+الْخَمِيس | al-khamīs | Thursday
+الْجُمُعَة | al-jumuʿa | Friday
+السَّبْت | as-sabt | Saturday
+
+## Phrases
+كَمِ السَّاعَةُ؟ | kami s-sāʿa? | What time is it?
+السَّاعَةُ الْخَامِسَةُ وَالنِّصْفُ. | as-sāʿatu l-khāmisatu wa-n-niṣf. | It is half past five.
+مَا الْيَوْمُ؟ | ma l-yawm? | What day is today?
+الْيَوْمُ الْخَمِيسُ. | al-yawmu l-khamīs. | Today is Thursday.
+إِلَى اللِّقَاءِ غَدًا. | ila l-liqāʾi ghadan. | See you tomorrow.
+
+## Quiz
+? [[الْجُمُعَة]] is
+- Thursday
++ Friday
+- Saturday
+= Day of gathering.
+? [[الْأَحَد]] (Sunday) literally means
++ the first
+- the holy day
+- the last
+= Days count from Sunday.
+? [[شَهْر]] means
+- week
++ month
+- year
+= shahr.
+? "What time is it?"
++ [[كَمِ السَّاعَةُ؟]]
+- [[مَا الْيَوْمُ؟]]
+- [[مَتَى غَدًا؟]]
+= kam + as-sāʿa.
+? [[غَدًا]] means
++ tomorrow
+- today
+- yesterday
+= ghadan.
+
+=== LESSON a14 | A | Plurals
+> Arabic has regular plurals and "broken" plurals. You met broken plurals in Urdu already.
+
+## Learn
+**Sound masculine plural** (people): add [[ُونَ]] -ūna: [[مُعَلِّم]] → [[مُعَلِّمُونَ]] muʿallimūn (teachers), [[مُهَنْدِس]] → [[مُهَنْدِسُونَ]].
+**Sound feminine plural**: replace [[ة]] with [[ات]] -āt: [[طَالِبَة]] → [[طَالِبَات]], [[سَيَّارَة]] → [[سَيَّارَات]].
+**Broken plural**: the inside changes. Learn each with its singular:
+- [[كِتَاب]] → [[كُتُب]] kutub (books)
+- [[بَيْت]] → [[بُيُوت]] buyūt (houses)
+- [[وَلَد]] → [[أَوْلَاد]] awlād (children, boys)
+- [[قَلَم]] → [[أَقْلَام]] aqlām (pens)
+- [[طَالِب]] → [[طُلَّاب]] ṭullāb (students)
+- [[رَجُل]] → [[رِجَال]] rijāl (men)
+
+**Important rule:** plurals of **things** are treated as feminine singular: [[الْكُتُبُ جَدِيدَةٌ]] the books are new (jadīda, not jadīdūn).
+
+## Words
+كُتُب | kutub | books
+بُيُوت | buyūt | houses
+أَوْلَاد | awlād | children
+أَقْلَام | aqlām | pens
+طُلَّاب | ṭullāb | students
+رِجَال | rijāl | men
+نِسَاء | nisāʾ | women
+مُعَلِّمُونَ | muʿallimūn | teachers (m.)
+سَيَّارَات | sayyārāt | cars
+كَلِمَات | kalimāt | words
+
+## Read
+الطُّلَّابُ فِي الْمَكْتَبَةِ. | aṭ-ṭullābu fi l-maktaba. | The students are in the library.
+هٰذِهِ الْكَلِمَاتُ سَهْلَةٌ. | hādhihi l-kalimātu sahlatun. | These words are easy.
+
+## Quiz
+? Plural of [[كِتَاب]]
++ [[كُتُب]]
+- [[كِتَابَات]]
+- [[كِتَابُونَ]]
+= Broken plural kutub.
+? Plural of [[سَيَّارَة]]
+- [[سَيَّارُونَ]]
++ [[سَيَّارَات]]
+- [[سَيَايِير]]
+= -ā → -āt.
+? [[أَوْلَاد]] means
++ children / boys
+- men
+- parents
+= Plural of walad.
+? Plurals of things take adjectives in the
+- masculine plural
++ feminine singular
+- dual
+= [[الْكُتُبُ جَدِيدَةٌ]].
+? [[نِسَاء]] means
+- men
++ women
+- girls
+= nisāʾ.
+
+=== LESSON a15 | A | Saying no, and the future
+> Negate any sentence, and talk about what will happen.
+
+## Learn
+- **Present**: [[لَا]] lā + verb: [[لَا أَفْهَمُ]] lā afhamu (I don't understand).
+- **Past**: [[مَا]] mā + past verb: [[مَا ذَهَبْتُ]] mā dhahabtu (I didn't go). (Formal Arabic also uses [[لَمْ]] lam + present: [[لَمْ أَذْهَبْ]].)
+- **Is not**: [[لَيْسَ]] laysa: [[هُوَ لَيْسَ هُنَا]] huwa laysa hunā (he isn't here). [[لَسْتُ]] lastu = I am not.
+- **Future**: [[سَـ]] sa- or [[سَوْفَ]] sawfa + present: [[سَأَذْهَبُ]] sa-adhhabu (I will go). Negative future: [[لَنْ]] lan + verb: [[لَنْ أَذْهَبَ]] lan adhhaba (I will not go).
+
+## Words
+لَا | lā | no / not (present)
+لَيْسَ | laysa | is not
+لَمْ | lam | did not
+لَنْ | lan | will not
+سَوْفَ | sawfa | will (future)
+أَفْهَمُ | afhamu | I understand
+أَعْرِفُ | aʿrifu | I know
+هُنَا | hunā | here
+هُنَاكَ | hunāka | there
+أَبَدًا | abadan | never
+
+## Phrases
+لَا أَفْهَمُ. | lā afhamu. | I don't understand.
+لَا أَعْرِفُ. | lā aʿrifu. | I don't know.
+تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِكَ. | takallam bi-buṭʾin min faḍlik. | Speak slowly, please.
+سَأَدْرُسُ غَدًا. | sa-adrusu ghadan. | I will study tomorrow.
+سَوْفَ أُسَافِرُ إِلَى مِصْرَ. | sawfa usāfiru ilā miṣr. | I will travel to Egypt.
+لَيْسَ عِنْدِي وَقْتٌ. | laysa ʿindī waqtun. | I don't have time.
+
+## Quiz
+? "I don't understand"
++ [[لَا أَفْهَمُ]]
+- [[لَنْ أَفْهَمَ]]
+- [[لَيْسَ أَفْهَمُ]]
+= lā + present.
+? [[سَأَذْهَبُ]] means
+- I went
++ I will go
+- I don't go
+= sa- = future.
+? [[لَيْسَ]] means
++ is not
+- will not
+- did not
+= laysa.
+? [[لَنْ]] negates
+- the past
+- the present
++ the future
+= lan adhhaba = I will not go.
+? [[هُنَا]] means
++ here
+- there
+- now
+= hunā.
+
+=== LESSON a16 | A | Verb patterns: one root, many verbs
+> Like nouns, verbs come in patterns. Pattern II and V alone double your vocabulary.
+
+## Learn
+Arabic verbs have **forms** (patterns). Each adds a shade of meaning to the root:
+- **Form I** [[فَعَلَ]]: basic. [[دَرَسَ]] darasa = he studied. [[عَلِمَ]] ʿalima = he knew.
+- **Form II** [[فَعَّلَ]] (doubled middle): making someone do it. [[دَرَّسَ]] darrasa = he taught. [[عَلَّمَ]] ʿallama = he taught. Doer: [[مُدَرِّس]] mudarris, [[مُعَلِّم]] muʿallim (teacher)!
+- **Form V** [[تَفَعَّلَ]]: doing it to yourself. [[تَعَلَّمَ]] taʿallama = he learned. [[تَكَلَّمَ]] takallama = he spoke.
+- **Form X** [[اِسْتَفْعَلَ]]: seeking. [[اِسْتَقْبَلَ]] istaqbala = he received (welcomed). [[اِسْتَعْمَلَ]] istaʿmala = he used.
+
+Urdu loves these: [[ur:تعلیم]] taʿlīm (education, Form II noun), [[ur:استقبال]] istiqbāl (reception, Form X noun), [[ur:استعمال]] istemāl (use).
+
+## Words
+دَرَّسَ | darrasa | he taught
+عَلَّمَ | ʿallama | he taught
+تَعَلَّمَ | taʿallama | he learned
+تَكَلَّمَ | takallama | he spoke
+اِسْتَعْمَلَ | istaʿmala | he used
+اِسْتَقْبَلَ | istaqbala | he received, welcomed
+مُدَرِّس | mudarris | teacher
+تَعْلِيم | taʿlīm | education
+اِسْتِعْمَال | istiʿmāl | use
+
+## Phrases
+أَتَعَلَّمُ الْعَرَبِيَّةَ. | ataʿallamu l-ʿarabiyya. | I am learning Arabic.
+مَنْ عَلَّمَكَ؟ | man ʿallamaka? | Who taught you?
+أَسْتَعْمِلُ هٰذَا التَّطْبِيقَ كُلَّ يَوْمٍ. | astaʿmilu hādha t-taṭbīqa kulla yawm. | I use this app every day.
+
+## Quiz
+? [[تَعَلَّمَ]] means
++ he learned
+- he taught
+- he knew
+= Form V: doing to yourself.
+? Form II [[عَلَّمَ]] means
+- he knew
++ he taught
+- he learned
+= Making someone know.
+? Urdu [[ur:استعمال]] comes from Form
+- II
+- V
++ X
+= istaʿmala, Form X.
+? [[مُدَرِّس]] means
++ teacher
+- student
+- school
+= Doer of Form II darrasa.
+? "I am learning Arabic"
++ [[أَتَعَلَّمُ الْعَرَبِيَّةَ]]
+- [[أُعَلِّمُ الْعَرَبِيَّةَ]]
+- [[أَعْلَمُ الْعَرَبِيَّةَ]]
+= ataʿallamu.
+
+=== LESSON a17 | A | Directions and travel
+> Find your way in an Arab city: airport, hotel, left and right.
+
+## Words
+يَمِين | yamīn | right
+يَسَار | yasār | left
+مُسْتَقِيم | mustaqīm | straight
+قَرِيب | qarīb | near
+بَعِيد | baʿīd | far
+شَارِع | shāriʿ | street
+فُنْدُق | funduq | hotel
+مَطَار | maṭār | airport
+مَحَطَّة | maḥaṭṭa | station
+مَسْجِد | masjid | mosque
+مُسْتَشْفَى | mustashfā | hospital
+مَدِينَة | madīna | city
+تَذْكِرَة | tadhkira | ticket
+جَوَاز سَفَر | jawāz safar | passport
+
+## Phrases
+أَيْنَ الْفُنْدُقُ؟ | ayna l-funduq? | Where is the hotel?
+اِذْهَبْ مُسْتَقِيمًا ثُمَّ يَمِينًا. | idhhab mustaqīman thumma yamīnan. | Go straight, then right.
+هَلِ الْمَطَارُ بَعِيدٌ؟ | hali l-maṭāru baʿīdun? | Is the airport far?
+خُذْنِي إِلَى هٰذَا الْعُنْوَانِ. | khudhnī ilā hādha l-ʿunwān. | Take me to this address.
+تَذْكِرَةٌ إِلَى دُبَيّ مِنْ فَضْلِكَ. | tadhkiratun ilā dubayy min faḍlik. | A ticket to Dubai, please.
+
+## Learn
+[[مُسْتَقِيم]] mustaqīm (straight) is the word in Surah Al-Fatiha: {{q:1:6 w2-3}} "the straight path". [[مَطَار]] maṭār = place of flying (root Ṭ-Y-R), [[مَسْجِد]] = place of prostration (root S-J-D): the place pattern again.
+
+## Quiz
+? [[يَسَار]] means
++ left
+- right
+- straight
+= yasār.
+? [[مَطَار]] means
+- station
++ airport
+- hotel
+= Place of flying.
+? [[قَرِيب]] means
++ near
+- far
+- city
+= qarīb (Urdu [[ur:قریب]] too).
+? "Where is the hotel?"
++ [[أَيْنَ الْفُنْدُقُ؟]]
+- [[هَلِ الْفُنْدُقُ بَعِيدٌ؟]]
+- [[خُذْنِي إِلَى الْفُنْدُقِ]]
+= ayna = where.
+? [[مُسْتَشْفَى]] means
+- mosque
+- street
++ hospital
+= mustashfā: place of seeking a cure.
+
+=== LESSON a18 | A | Reading a passage + phrases from the Quran
+> Finish the Arabic track with a full paragraph, and with everyday phrases taken word for word from the Quran.
+
+## Learn
+Many everyday phrases used by Arabic and Urdu speakers come straight from the Quran. In the **Quran** box below, each phrase is copied exactly from the Quran text (Tanzil edition), and its surah and ayah number are shown, so you can check it in any printed Quran.
+
+- **bismillāh** "in the name of Allah": said before starting anything. From the first ayah of Al-Fatiha.
+- **al-ḥamdu lillāh** "all praise is for Allah": thanks; also the answer to "how are you?".
+- **mā shāʾ allāh** "what Allah has willed": said when admiring something (Al-Kahf 18:39).
+- **in shāʾ allāh** "if Allah wills": said about the future (As-Saffat 37:102).
+- **subḥāna llāh** "glory be to Allah": amazement (Al-Mu'minun 23:91).
+- **innā lillāhi wa-innā ilayhi rājiʿūn** "we belong to Allah and to Him we return": said on hearing of a death (Al-Baqara 2:156).
+- **rabbi zidnī ʿilmā** "my Lord, increase me in knowledge": a student's duʿā (Ta-Ha 20:114).
+
+Note: the Quran text marks pauses with small signs like [[ۚ]]. They are not letters and are not read aloud.
+
+## Quran
+1:1 w1-2 | bismi llāhi | in the name of Allah
+1:2 w1-2 | al-ḥamdu lillāhi | all praise is for Allah
+18:39 w6-8 | mā shāʾa llāhu | what Allah has willed
+37:102 w24-26 | in shāʾa llāhu | if Allah wills
+23:91 w21-22 | subḥāna llāhi | glory be to Allah
+2:156 w6-10 | innā lillāhi wa-innā ilayhi rājiʿūn | we belong to Allah, and to Him we return
+20:114 w15-17 | rabbi zidnī ʿilmā | my Lord, increase me in knowledge
+
+## Phrases
+جَزَاكَ اللَّهُ خَيْرًا | jazāka llāhu khayran | may Allah reward you with good (a common thank-you; not a Quran ayah)
+
+## Read
+اِسْمِي بَوَن، وَأَنَا طَالِبٌ مِنَ الْهِنْدِ. | ismī pavan, wa-anā ṭālibun mina l-hind. | My name is Pavan, and I am a student from India.
+أَدْرُسُ الْهَنْدَسَةَ فِي الْجَامِعَةِ. | adrusu l-handasata fi l-jāmiʿa. | I study engineering at university.
+أَتَعَلَّمُ الْعَرَبِيَّةَ وَالْأُرْدِيَّةَ مُنْذُ شَهْرَيْنِ. | ataʿallamu l-ʿarabiyyata wa-l-urdiyyata mundhu shahrayn. | I have been learning Arabic and Urdu for two months.
+الْعَرَبِيَّةُ صَعْبَةٌ قَلِيلًا، لٰكِنَّهَا جَمِيلَةٌ جِدًّا. | al-ʿarabiyyatu ṣaʿbatun qalīlan, lākinnahā jamīlatun jiddan. | Arabic is a little hard, but it is very beautiful.
+أَقْرَأُ كُلَّ يَوْمٍ، وَسَأُسَافِرُ إِلَى بَلَدٍ عَرَبِيٍّ. | aqraʾu kulla yawm, wa-sa-usāfiru ilā baladin ʿarabiyy. | I read every day, and I will travel to an Arab country.
+
+## Words
+جَامِعَة | jāmiʿa | university
+هَنْدَسَة | handasa | engineering
+مُنْذُ | mundhu | since, for (time)
+لٰكِنْ | lākin | but
+جِدًّا | jiddan | very
+أَقْرَأُ | aqraʾu | I read
+بَلَد | balad | country
+
+## Quiz
+? Said before starting something
++ {{q:1:1 w1-2}}
+- {{q:18:39 w6-8}}
+- {{q:1:2 w1-2}}
+= bismillāh, the opening of Al-Fatiha.
+? Said about future plans
+- {{q:23:91 w21-22}}
++ {{q:37:102 w24-26}}
+- {{q:1:2 w1-2}}
+= in shāʾa llāh (As-Saffat 37:102).
+? Which phrase is a student's duʿā for knowledge?
++ {{q:20:114 w15-17}}
+- {{q:2:156 w6-10}}
+- {{q:18:39 w6-8}}
+= rabbi zidnī ʿilmā (Ta-Ha 20:114).
+? [[هَنْدَسَة]] means
++ engineering
+- university
+- mathematics
+= handasa; muhandis = engineer.
+? [[مُنْذُ شَهْرَيْنِ]] means
++ for two months
+- in two months
+- two months later
+= mundhu = since / for; shahrayn = two months (dual).
+? Is [[جَزَاكَ اللَّهُ خَيْرًا]] an ayah of the Quran?
+- Yes
++ No, it is a common saying
+= It is a well-known thank-you phrase, but it is not an ayah.
+
+=== LESSON a19 | A | Surah Al-Fatiha and Al-Ikhlas, word by word | quran-strict
+> Use everything you learned (letters, vowel marks, al-, roots) to read two surahs word by word, from the verified Quran text.
+
+## Learn
+Surah **Al-Fatiha** (1) is the opening of the Quran and is recited in every prayer. Surah **Al-Ikhlas** (112) is four short ayahs. Every Arabic line in the Quran box below is taken directly from the Quran text (Tanzil edition) by surah and ayah number. Nothing is typed by hand.
+
+How to study:
+- First read each ayah slowly from its marks, syllable by syllable, as you learned on days 8–9.
+- Then study the word-by-word box: every word with its meaning.
+- Spot the grammar you know: [[ال]] al- with sun letters ({{q:1:3 w1}} ar-raḥmān), the possessive -nā "us" in [[اهْدِنَا]], the root ʿ-L-M in [[الْعَالَمِينَ]], [[لَمْ]] lam "did not" from lesson a15.
+- The small [[ٰ]] above a letter (as in {{q:1:3 w1}}) is a **dagger alif**: read a long ā there.
+
+**About recitation.** Reciting the Quran correctly (tajwīd) has extra rules: lengthening, nasal sounds and so on. This lesson teaches reading and meaning. For tajwīd, learn from a qualified teacher (qāri). The app's speech voice is a computer voice: use it only for single words, never as a model for recitation.
+
+## Quran
+1:1 | bismi llāhi r-raḥmāni r-raḥīm | In the name of Allah, the Most Gracious, the Most Merciful
+1:2 | al-ḥamdu lillāhi rabbi l-ʿālamīn | All praise is for Allah, Lord of the worlds
+1:3 | ar-raḥmāni r-raḥīm | the Most Gracious, the Most Merciful
+1:4 | māliki yawmi d-dīn | Master of the Day of Judgement
+1:5 | iyyāka naʿbudu wa-iyyāka nastaʿīn | You alone we worship, and You alone we ask for help
+1:6 | ihdinā ṣ-ṣirāṭa l-mustaqīm | Guide us to the straight path
+1:7 | ṣirāṭa lladhīna anʿamta ʿalayhim ghayri l-maghḍūbi ʿalayhim wa-la ḍ-ḍāllīn | the path of those You have blessed, not of those who earned anger, nor of those who went astray
+112:1 | qul huwa llāhu aḥad | Say: He is Allah, the One
+112:2 | allāhu ṣ-ṣamad | Allah, the Eternal Refuge (needed by all, needing none)
+112:3 | lam yalid wa-lam yūlad | He did not beget, nor was He begotten
+112:4 | wa-lam yakun lahu kufuwan aḥad | and there is none comparable to Him
+
+## Quran
+1:2 w3 | rabbi | Lord (of)
+1:2 w4 | al-ʿālamīna | the worlds
+1:4 w1 | māliki | Master, Owner (of)
+1:4 w2 | yawmi | day (of)
+1:4 w3 | ad-dīni | the Judgement / the Recompense
+1:5 w2 | naʿbudu | we worship
+1:5 w4 | nastaʿīnu | we ask for help
+1:6 w1 | ihdinā | guide us
+1:6 w2 | aṣ-ṣirāṭa | the path
+1:6 w3 | al-mustaqīma | the straight
+1:7 w3 | anʿamta | You have blessed
+112:1 w1 | qul | say!
+112:1 w4 | aḥadun | One
+112:3 w2 | yalid | He begets
+
+## Quiz
+? [[اهْدِنَا]] ihdinā means
++ guide us
+- help us
+- forgive us
+= The ending -nā = us.
+? In {{q:1:3 w1}}, the [[ل]] is not pronounced because
++ [[ر]] is a sun letter
+- it has a sukun
+- it is a typing error
+= ar-raḥmān: sun letters absorb the l of al-.
+? [[نَعْبُدُ]] naʿbudu begins with na-, which means
+- I
++ we
+- they
+= Present tense prefix na- = we (lesson a10).
+? [[لَمْ يَلِدْ]] uses [[لَمْ]], which means
++ did not
+- will not
+- is not
+= lam + verb = past negative (lesson a15).
+? What is the small [[ٰ]] above a letter?
+- a sukun
++ a dagger alif: read long ā
+- a shadda
+= As in {{q:1:3 w1}} ar-raḥmān.
+? Where does the Arabic text of this lesson come from?
++ Copied by surah and ayah from the Tanzil Quran text
+- Typed from memory
+- A translation
+= The build refuses any reference that is not in the Quran file.

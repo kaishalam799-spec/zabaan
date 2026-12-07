@@ -1,0 +1,377 @@
+=== LESSON u07 | U | Food and the market
+> Order food, buy fruit and vegetables, and read a menu board.
+
+## Learn
+Food words are almost all shared with Hindi. Read the signboards of any dhaba in Old Bhopal or Hyderabad: they are often in Urdu script.
+
+## Words
+کھانا | khānā | food · खाना
+پانی | pānī | water · पानी
+روٹی | roṭī | bread · रोटी
+چاول | chāwal | rice · चावल
+دال | dāl | lentils · दाल
+گوشت | gosht | meat · गोश्त
+سبزی | sabzī | vegetable · सब्ज़ी
+پھل | phal | fruit · फल
+آم | ām | mango · आम
+چینی | chīnī | sugar · चीनी
+نمک | namak | salt · नमक
+بازار | bāzār | market · बाज़ार
+دکان | dukān | shop · दुकान
+بھوک | bhūk | hunger · भूख
+
+## Phrases
+مجھے بھوک لگی ہے۔ | mujhe bhūk lagī hai. | I am hungry.
+ایک چائے دیجیے۔ | ek chāy dījiye. | One tea, please.
+بل لائیے۔ | bil lāiye. | Bring the bill, please.
+کھانا بہت مزیدار ہے۔ | khānā bahut mazedār hai. | The food is very tasty.
+آدھا کلو ٹماٹر دیجیے۔ | ādhā kilo ṭamāṭar dījiye. | Half a kilo of tomatoes, please.
+
+## Dialogue
+Customer: بھائی، آم کیسے دیے؟ | bhāī, ām kaise diye? | Brother, how much are the mangoes?
+Seller: سو روپے کلو۔ | sau rupay kilo. | A hundred rupees a kilo.
+Customer: ٹھیک ہے، دو کلو دیجیے۔ | ṭhīk hai, do kilo dījiye. | OK, give me two kilos.
+
+## Grammar
+Polite request: stem + [[یے / ئیے]] -iye: [[دیجیے]] dījiye (please give), [[بیٹھیے]] baiṭhiye (please sit), [[آئیے]] āiye (please come).
+
+## Read
+ہوٹل | hoṭal | restaurant
+آج کا خاص کھانا: بریانی | āj kā khās khānā: biryānī | Today's special: biryani
+
+## Quiz
+? [[گوشت]] means
+- vegetable
++ meat
+- bread
+= gosht.
+? "One tea, please"
++ [[ایک چائے دیجیے۔]]
+- [[ایک چائے پیتا ہوں۔]]
+- [[چائے کہاں ہے؟]]
+= dījiye = please give.
+? [[دکان]] means
+- market
++ shop
+- house
+= dukān.
+? "I am hungry"
+- [[مجھے پانی چاہیے۔]]
++ [[مجھے بھوک لگی ہے۔]]
+- [[کھانا مزیدار ہے۔]]
+= bhūk lagī hai.
+? [[چینی]] means
++ sugar
+- salt
+- rice
+= chīnī.
+
+=== LESSON u08 | U | Time, days and months
+> Tell the time, name the days of the week, make an appointment.
+
+## Learn
+Urdu day names differ from Hindi for some days: Monday is [[پیر]] pīr, Thursday [[جمعرات]] jumerāt, Friday [[جمعہ]] juma, Saturday [[ہفتہ]] hafta. [[ہفتہ]] also means "week".
+
+## Words
+پیر | pīr | Monday · पीर
+منگل | mañgal | Tuesday · मंगल
+بدھ | budh | Wednesday · बुध
+جمعرات | jumerāt | Thursday · जुमेरात
+جمعہ | juma | Friday · जुमा
+ہفتہ | hafta | Saturday; week · हफ़्ता
+اتوار | itwār | Sunday · इतवार
+آج | āj | today · आज
+کل | kal | tomorrow / yesterday · कल
+دن | din | day · दिन
+مہینہ | mahīna | month · महीना
+سال | sāl | year · साल
+وقت | waqt | time · वक़्त
+بجے | baje | o'clock · बजे
+
+## Phrases
+کیا وقت ہوا ہے؟ | kyā waqt huā hai? | What time is it?
+تین بجے ہیں۔ | tīn baje haiñ. | It is three o'clock.
+ساڑھے چار بجے | sāṛhe chār baje | half past four
+آج کون سا دن ہے؟ | āj kaun sā din hai? | What day is it today?
+کل ملتے ہیں۔ | kal milte haiñ. | See you tomorrow.
+
+## Grammar
+- [[ساڑھے]] sāṛhe = +½ (4:30), [[سوا]] sawā = +¼ (4:15), [[پونے]] paune = −¼ (3:45). Same as Hindi.
+- Months in Pakistan/India Urdu use English names: [[جنوری]] janwarī, [[فروری]] farwarī …
+
+## Read
+امتحان جنوری میں ہے۔ | imtihān janwarī meñ hai. | The exam is in January.
+میں ہر اتوار کو اردو پڑھتا ہوں۔ | maiñ har itwār ko urdū paṛhtā hūñ. | I study Urdu every Sunday.
+
+## Quiz
+? Friday is
+- [[جمعرات]]
++ [[جمعہ]]
+- [[ہفتہ]]
+= juma; jumerāt = Thursday.
+? [[ہفتہ]] means
++ Saturday and also "week"
+- Sunday
+- month
+= hafta has both meanings.
+? "What time is it?"
++ [[کیا وقت ہوا ہے؟]]
+- [[آج کون سا دن ہے؟]]
+- [[کل ملتے ہیں۔]]
+= kyā waqt huā hai.
+? [[ساڑھے چار بجے]] is
+- 4:15
++ 4:30
+- 3:45
+= sāṛhe = plus a half.
+? Monday in Urdu is
+- [[اتوار]]
++ [[پیر]]
+- [[منگل]]
+= pīr.
+
+=== LESSON u09 | U | Past tense and "ne"
+> Tell what happened yesterday. Urdu past tense works exactly like Hindi's, including "ne".
+
+## Learn
+Past tense = stem + [[ا / ی / ے]] ā / ī / e.
+- Intransitive verbs (go, come, sleep): agree with the subject. [[وہ گیا]] woh gayā (he went), [[وہ گئی]] woh gaī (she went).
+- Transitive verbs (eat, read, see) take [[نے]] ne on the subject and agree with the **object**: [[میں نے روٹی کھائی]] maiñ ne roṭī khāī (I ate bread; roṭī is fem.).
+
+## Words
+گیا | gayā | went · गया
+آیا | āyā | came · आया
+کیا | kiyā | did · किया
+دیکھا | dekhā | saw · देखा
+کہا | kahā | said · कहा
+سنا | sunā | heard · सुना
+ملا | milā | met, got · मिला
+لیا | liyā | took · लिया
+دیا | diyā | gave · दिया
+پچھلے | pichhle | last (week etc.) · पिछले
+
+## Phrases
+میں کل بازار گیا۔ | maiñ kal bāzār gayā. | I went to the market yesterday.
+اس نے کیا کہا؟ | us ne kyā kahā? | What did he/she say?
+میں نے فلم دیکھی۔ | maiñ ne film dekhī. | I watched a film.
+ہم نے کھانا کھایا۔ | ham ne khānā khāyā. | We ate food.
+مجھے آپ کا خط ملا۔ | mujhe āp kā khat milā. | I got your letter.
+
+## Grammar
+Irregular past forms: [[جانا]] → [[گیا]], [[کرنا]] → [[کیا]], [[لینا]] → [[لیا]], [[دینا]] → [[دیا]], [[ہونا]] → [[ہوا]].
+Note: [[کیا]] can be kyā (what) or kiyā (did). Context decides.
+
+## Read
+پچھلے ہفتے میں نے پہلی بار اردو میں اپنا نام لکھا۔ | pichhle hafte maiñ ne pahlī bār urdū meñ apnā nām likhā. | Last week I wrote my name in Urdu for the first time.
+
+## Quiz
+? "She went"
+- [[وہ گیا]]
++ [[وہ گئی]]
+- [[وہ گئے]]
+= Feminine -ī.
+? "I watched a film" (film is feminine)
++ [[میں نے فلم دیکھی۔]]
+- [[میں نے فلم دیکھا۔]]
+- [[میں فلم دیکھی۔]]
+= With ne, the verb agrees with the object (film, fem.).
+? Past of [[کرنا]]
+- [[کرا]]
++ [[کیا]]
+- [[کری]]
+= kiyā.
+? [[اس نے کیا کہا؟]] means
++ What did he say?
+- What did he do?
+- Where did he go?
+= kahā = said.
+? Which verb does NOT take [[نے]] in the past?
+- [[دیکھنا]]
++ [[جانا]]
+- [[کھانا]]
+= jānā (to go) is intransitive: [[میں گیا]].
+
+=== LESSON u10 | U | Future and plans
+> Make plans, promise, and talk about tomorrow.
+
+## Learn
+Future = stem + [[وں گا]] / [[ے گا]] / [[یں گے]] (masc.) or [[گی]] (fem.).
+- [[میں جاؤں گا]] maiñ jāūñgā (I will go)
+- [[وہ آئے گی]] woh āegī (she will come)
+- [[ہم کریں گے]] ham kareñge (we will do)
+In Urdu writing, [[گا]] is usually written as a **separate word**.
+
+## Words
+کل | kal | tomorrow · कल
+پرسوں | parsoñ | day after tomorrow · परसों
+ارادہ | irāda | intention, plan · इरादा
+شاید | shāyad | maybe · शायद
+ضرور | zarūr | surely · ज़रूर
+سفر | safar | journey · सफ़र
+چھٹی | chhuṭṭī | holiday · छुट्टी
+امتحان | imtihān | exam · इम्तिहान
+کوشش | koshish | effort · कोशिश
+انشاءاللہ | inshā-allāh | God willing · इंशाअल्लाह
+
+## Phrases
+میں کل آؤں گا۔ | maiñ kal āūñ gā. | I will come tomorrow.
+ہم چھٹیوں میں سفر کریں گے۔ | ham chhuṭṭiyoñ meñ safar kareñ ge. | We will travel in the holidays.
+میں پوری کوشش کروں گا۔ | maiñ pūrī koshish karūñ gā. | I will try my best.
+آپ کب آئیں گے؟ | āp kab āeñ ge? | When will you come?
+میرا ارادہ اردو سیکھنے کا ہے۔ | merā irāda urdū sīkhne kā hai. | My plan is to learn Urdu.
+
+## Grammar
+"Want to": [[چاہنا]] chāhnā: [[میں اردو سیکھنا چاہتا ہوں]] maiñ urdū sīkhnā chāhtā hūñ (I want to learn Urdu).
+
+## Read
+انشاءاللہ میں ساٹھ دن میں اردو پڑھنا سیکھ لوں گا۔ | inshā-allāh maiñ sāṭh din meñ urdū paṛhnā sīkh lūñ gā. | God willing, I will learn to read Urdu in sixty days.
+
+## Quiz
+? "I will come"
++ [[میں آؤں گا]]
+- [[میں آیا]]
+- [[میں آتا ہوں]]
+= Future -ūñ gā.
+? [[شاید]] means
+- surely
++ maybe
+- tomorrow
+= shāyad.
+? "She will come"
+- [[وہ آئے گا]]
++ [[وہ آئے گی]]
+- [[وہ آئیں گے]]
+= Feminine gī.
+? [[امتحان]] means
++ exam
+- holiday
+- effort
+= imtihān.
+? "I want to learn Urdu"
++ [[میں اردو سیکھنا چاہتا ہوں۔]]
+- [[میں اردو سیکھ رہا ہوں۔]]
+- [[میں نے اردو سیکھی۔]]
+= chāhtā hūñ = want.
+
+=== LESSON u11 | U | Body and health
+> Explain how you feel at a doctor or pharmacy.
+
+## Words
+سر | sar | head · सर
+آنکھ | āñkh | eye · आँख
+کان | kān | ear · कान
+منہ | muñh | mouth · मुँह
+ہاتھ | hāth | hand · हाथ
+پاؤں | pāoñ | foot · पाँव
+پیٹ | peṭ | stomach · पेट
+دل | dil | heart · दिल
+درد | dard | pain · दर्द
+بخار | bukhār | fever · बुख़ार
+دوا | dawā | medicine · दवा
+بیمار | bīmār | ill · बीमार
+صحت | sehat | health · सेहत
+ڈاکٹر | ḍākṭar | doctor · डॉक्टर
+
+## Phrases
+میرے سر میں درد ہے۔ | mere sar meñ dard hai. | I have a headache.
+مجھے بخار ہے۔ | mujhe bukhār hai. | I have a fever.
+میں بیمار ہوں۔ | maiñ bīmār hūñ. | I am ill.
+دن میں تین بار دوا لیجیے۔ | din meñ tīn bār dawā lījiye. | Take the medicine three times a day.
+اپنی صحت کا خیال رکھیے۔ | apnī sehat kā khayāl rakhiye. | Take care of your health.
+
+## Dialogue
+Doctor: کیا تکلیف ہے؟ | kyā taklīf hai? | What's the problem?
+Patient: کل سے پیٹ میں درد ہے۔ | kal se peṭ meñ dard hai. | My stomach has hurt since yesterday.
+Doctor: یہ دوا کھانے کے بعد لیجیے۔ | yeh dawā khāne ke bād lījiye. | Take this medicine after meals.
+
+## Learn
+Notice [[ur:منہ]] muñh: the nasal is not written with [[ں]] here because [[ں]] appears only at a word's very end; inside a word the plain [[ن]] is used.
+
+## Read
+جلدی ٹھیک ہو جائیے۔ | jaldī ṭhīk ho jāiye. | Get well soon.
+
+## Quiz
+? [[بخار]] means
+- pain
++ fever
+- medicine
+= bukhār.
+? "I have a headache"
++ [[میرے سر میں درد ہے۔]]
+- [[مجھے بخار ہے۔]]
+- [[میں بیمار ہوں۔]]
+= sar = head, dard = pain.
+? [[صحت]] means
++ health
+- heart
+- doctor
+= sehat.
+? [[آنکھ]] means
+- ear
++ eye
+- mouth
+= āñkh.
+? [[کیا تکلیف ہے؟]] asks
+- Where do you live?
++ What's the problem?
+- What's your name?
+= taklīf = trouble, discomfort.
+
+=== LESSON u12 | U | Directions and travel
+> Ask the way, catch a train, read station boards.
+
+## Words
+دائیں | dāeñ | right · दाएँ
+بائیں | bāeñ | left · बाएँ
+سیدھا | sīdhā | straight · सीधा
+پاس | pās | near · पास
+دور | dūr | far · दूर
+راستہ | rāsta | way, road · रास्ता
+سڑک | saṛak | road · सड़क
+اسٹیشن | isṭeshan | station · स्टेशन
+ٹکٹ | ṭikaṭ | ticket · टिकट
+شہر | shahr | city · शहर
+گاؤں | gāoñ | village · गाँव
+ہوائی اڈہ | hawāī aḍḍa | airport · हवाई अड्डा
+
+## Phrases
+اسٹیشن کہاں ہے؟ | isṭeshan kahāñ hai? | Where is the station?
+سیدھے جائیے، پھر دائیں مڑیے۔ | sīdhe jāiye, phir dāeñ muṛiye. | Go straight, then turn right.
+یہ کتنی دور ہے؟ | yeh kitnī dūr hai? | How far is it?
+دلی کا ایک ٹکٹ دیجیے۔ | dillī kā ek ṭikaṭ dījiye. | One ticket to Delhi, please.
+گاڑی کب چلے گی؟ | gāṛī kab chalegī? | When will the train leave?
+
+## Learn
+Indian railway station boards show the name in Hindi, English and often Urdu. Next time you are at a station, read the Urdu line first.
+
+## Read
+بھوپال جنکشن | bhopāl jañkshan | Bhopal Junction
+خوش آمدید | khush āmdīd | Welcome
+راستہ بند ہے | rāsta band hai | Road closed
+
+## Quiz
+? [[بائیں]] means
++ left
+- right
+- straight
+= bāeñ.
+? "Where is the station?"
++ [[اسٹیشن کہاں ہے؟]]
+- [[یہ کتنی دور ہے؟]]
+- [[گاڑی کب چلے گی؟]]
+= kahāñ hai = where is.
+? [[شہر]] means
+- village
++ city
+- road
+= shahr.
+? [[دور]] means
+- near
++ far
+- straight
+= dūr.
+? [[راستہ بند ہے]] means
++ Road closed
+- Turn left
+- Welcome
+= band = closed.

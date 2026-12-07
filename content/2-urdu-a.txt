@@ -1,0 +1,395 @@
+=== LESSON u01 | U | Greetings and polite talk
+> Good news: spoken Urdu is almost the same as Hindi. Your job is mainly to read and write it, and use the polite words.
+
+## Learn
+Urdu and Hindi share the same grammar and everyday words. The differences are the **script** and some **formal words** from Persian and Arabic. So from today, you are not learning a new language from zero; you are learning to **read and write what you already say**, plus a polite, refined vocabulary.
+
+Greetings:
+- [[السلام علیکم]] assalām-o-alaikum = peace be on you (hello). Reply: [[وعلیکم السلام]] wa-alaikum assalām.
+- [[آداب]] ādāb = respectful hello, used by everyone.
+- [[خدا حافظ]] khudā hāfiz = goodbye (God protect you). Also [[اللہ حافظ]] allāh hāfiz.
+- [[جی]] jī = yes / polite particle: [[جی ہاں]] jī hāñ (yes), [[جی نہیں]] jī nahīñ (no).
+
+## Phrases
+السلام علیکم | assalām-o-alaikum | hello (peace be on you)
+وعلیکم السلام | wa-alaikum assalām | hello (reply)
+آپ کیسے ہیں؟ | āp kaise haiñ? | how are you? (to a man)
+آپ کیسی ہیں؟ | āp kaisī haiñ? | how are you? (to a woman)
+میں ٹھیک ہوں | maiñ ṭhīk hūñ | I am fine
+شکریہ | shukriya | thank you
+بہت شکریہ | bahut shukriya | thank you very much
+خدا حافظ | khudā hāfiz | goodbye
+معاف کیجیے | muāf kījiye | excuse me / sorry
+کوئی بات نہیں | koī bāt nahīñ | no problem
+
+## Words
+جی | jī | yes (polite) · जी
+ہاں | hāñ | yes · हाँ
+نہیں | nahīñ | no · नहीं
+آپ | āp | you (respectful) · आप
+خوش | khush | happy · ख़ुश
+آداب | ādāb | respectful greeting · आदाब
+
+## Dialogue
+Ali: السلام علیکم! آپ کیسے ہیں؟ | assalām-o-alaikum! āp kaise haiñ? | Hello! How are you?
+Sara: وعلیکم السلام۔ میں ٹھیک ہوں، شکریہ۔ | wa-alaikum assalām. maiñ ṭhīk hūñ, shukriya. | Hello. I'm fine, thanks.
+Ali: آپ سے مل کر خوشی ہوئی۔ | āp se mil kar khushī huī. | Nice to meet you.
+Sara: خدا حافظ۔ | khudā hāfiz. | Goodbye.
+
+## Grammar
+- Urdu writes a full stop as [[۔]] (a small dash), and the question mark is mirrored: [[؟]].
+- [[ہوں]] hūñ (am), [[ہے]] hai (is), [[ہیں]] haiñ (are): same as Hindi हूँ, है, हैं.
+- Always use [[آپ]] āp with elders and strangers.
+
+## Read
+آپ کا نام کیا ہے؟ | āp kā nām kyā hai? | What is your name?
+میرا نام پون ہے۔ | merā nām pavan hai. | My name is Pavan.
+خوش آمدید | khush āmdīd | Welcome
+
+## Quiz
+? What is the reply to [[السلام علیکم]]?
+- [[خدا حافظ]]
++ [[وعلیکم السلام]]
+- [[شکریہ]]
+= wa-alaikum assalām, "and on you be peace".
+? [[شکریہ]] means
++ thank you
+- sorry
+- goodbye
+= shukriya.
+? How do you ask a woman "how are you"?
+- [[آپ کیسے ہیں؟]]
++ [[آپ کیسی ہیں؟]]
+- [[آپ کون ہیں؟]]
+= kaisī for a woman, kaise for a man.
+? What is [[۔]] in Urdu writing?
+- a comma
++ a full stop
+- a question mark
+= The Urdu full stop is a small dash.
+? [[کوئی بات نہیں]] means
+- I don't know
++ no problem
+- nothing
+= koī bāt nahīñ.
+
+=== LESSON u02 | U | I, you, he, she + question words
+> Pronouns and question words make up half of every conversation.
+
+## Learn
+Pronouns are the same as Hindi; now you learn to write them.
+
+Question words start with k- just like Hindi: kyā, kaun, kahāñ, kab, kyoñ, kaise, kitnā.
+
+## Words
+میں | maiñ | I · मैं
+ہم | ham | we · हम
+تم | tum | you (familiar) · तुम
+آپ | āp | you (respectful) · आप
+وہ | woh | he / she / that / they · वह
+یہ | yeh | this / he / she (near) · यह
+کیا | kyā | what · क्या
+کون | kaun | who · कौन
+کہاں | kahāñ | where · कहाँ
+کب | kab | when · कब
+کیوں | kyoñ | why · क्यों
+کیسے | kaise | how · कैसे
+کتنا | kitnā | how much · कितना
+
+## Phrases
+آپ کون ہیں؟ | āp kaun haiñ? | Who are you?
+یہ کیا ہے؟ | yeh kyā hai? | What is this?
+وہ کہاں ہے؟ | woh kahāñ hai? | Where is he/she?
+آپ کہاں سے ہیں؟ | āp kahāñ se haiñ? | Where are you from?
+میں بھوپال سے ہوں۔ | maiñ bhopāl se hūñ. | I am from Bhopal.
+
+## Grammar
+Verb "to be" (honā):
+- [[میں ہوں]] maiñ hūñ · [[تم ہو]] tum ho · [[آپ ہیں]] āp haiñ
+- [[وہ ہے]] woh hai · [[ہم ہیں]] ham haiñ · [[وہ ہیں]] woh haiñ (they)
+Note: [[وہ]] is spelled w-h but pronounced woh/wo. [[یہ]] is pronounced yeh/ye.
+
+## Read
+میں طالب علم ہوں۔ | maiñ tālib-e-ilm hūñ. | I am a student.
+وہ میرا دوست ہے۔ | woh merā dost hai. | He is my friend.
+یہ کتاب کس کی ہے؟ | yeh kitāb kis kī hai? | Whose book is this?
+
+## Quiz
+? [[کہاں]] means
+- when
++ where
+- why
+= kahāñ = कहाँ.
+? Fill in: [[میں ___]] (I am)
++ [[ہوں]]
+- [[ہے]]
+- [[ہیں]]
+= maiñ hūñ.
+? [[کیوں]] means
++ why
+- how
+- who
+= kyoñ = क्यों.
+? [[وہ]] is pronounced
+- vah only
++ woh / wo
+- vo-ha
+= Written w-h, said woh.
+? "Where are you from?" is
+- [[آپ کون ہیں؟]]
++ [[آپ کہاں سے ہیں؟]]
+- [[یہ کیا ہے؟]]
+= kahāñ se = from where.
+
+=== LESSON u03 | U | Family
+> Talk about your family, using both everyday and formal Urdu words.
+
+## Learn
+Urdu often has two words for one thing: an everyday one (shared with Hindi) and a formal one from Persian/Arabic. Learn both; the formal one shows up in writing and polite speech.
+
+## Words
+والد | wālid | father (formal) · वालिद
+والدہ | wālida | mother (formal) · वालिदा
+ابو | abbū | dad · अब्बू
+امی | ammī | mom · अम्मी
+بھائی | bhāī | brother · भाई
+بہن | bahan | sister · बहन
+بیٹا | beṭā | son · बेटा
+بیٹی | beṭī | daughter · बेटी
+شوہر | shauhar | husband · शौहर
+بیوی | bīwī | wife · बीवी
+خاندان | khāndān | family, clan · ख़ानदान
+گھر والے | ghar wāle | family members (household) · घरवाले
+دوست | dost | friend · दोस्त
+
+## Phrases
+میرے والد انجینئر ہیں۔ | mere wālid enjīnīr haiñ. | My father is an engineer.
+میری ایک بہن ہے۔ | merī ek bahan hai. | I have one sister.
+آپ کے کتنے بھائی ہیں؟ | āp ke kitne bhāī haiñ? | How many brothers do you have?
+یہ میرا خاندان ہے۔ | yeh merā khāndān hai. | This is my family.
+
+## Grammar
+[[میرا]] merā / [[میری]] merī / [[میرے]] mere: like Hindi, it agrees with the **thing owned**:
+- [[میرا بھائی]] merā bhāī (masc. sing.)
+- [[میری بہن]] merī bahan (fem.)
+- [[میرے والد]] mere wālid (masc. plural / respect)
+Same for [[آپ کا / کی / کے]] āp kā / kī / ke.
+
+## Read
+میرے گھر میں پانچ لوگ ہیں۔ | mere ghar meñ pāñch log haiñ. | There are five people in my home.
+میری والدہ بہت اچھا کھانا بناتی ہیں۔ | merī wālida bahut achchhā khānā banātī haiñ. | My mother cooks very good food.
+
+## Quiz
+? Formal word for "mother"?
+- [[ur:والد]]
++ [[ur:والدہ]]
+- [[ur:بیٹی]]
+= wālida (والدہ). wālid (والد) = father.
+? [[ur:بہن]] means
++ sister
+- daughter
+- wife
+= bahan = बहन.
+? "My sister" is
+- [[ur:میرا بہن]]
++ [[ur:میری بہن]]
+- [[ur:میرے بہن]]
+= bahan is feminine, so merī.
+? [[ur:خاندان]] means
+- friend
++ family
+- house
+= khāndān = ख़ानदान.
+? [[ur:شوہر]] means
+- son
++ husband
+- brother
+= shauhar.
+
+=== LESSON u04 | U | Numbers, money and counting
+> Prices, phone numbers, time: numbers are needed every day.
+
+## Learn
+Urdu numbers are the Hindi numbers; the new part is writing them in words and with Urdu digits [[۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹]].
+
+## Words
+ایک | ek | one (۱) · एक
+دو | do | two (۲) · दो
+تین | tīn | three (۳) · तीन
+چار | chār | four (۴) · चार
+پانچ | pāñch | five (۵) · पाँच
+چھ | chhe | six (۶) · छह
+سات | sāt | seven (۷) · सात
+آٹھ | āṭh | eight (۸) · आठ
+نو | nau | nine (۹) · नौ
+دس | das | ten (۱۰) · दस
+بیس | bīs | twenty · बीस
+پچاس | pachās | fifty · पचास
+سو | sau | hundred · सौ
+ہزار | hazār | thousand · हज़ार
+روپے | rupay | rupees · रुपये
+
+## Phrases
+یہ کتنے کا ہے؟ | yeh kitne kā hai? | How much is this?
+سو روپے | sau rupay | a hundred rupees
+بہت مہنگا ہے | bahut mahañgā hai | it's very expensive
+کچھ کم کیجیے | kuchh kam kījiye | please reduce it a bit
+میرا نمبر ۹۸۲۶ ہے | merā nambar 9826 hai | my number is 9826
+
+## Grammar
+- Ordinals: [[پہلا]] pahlā (1st), [[دوسرا]] dūsrā (2nd), [[تیسرا]] tīsrā (3rd), [[چوتھا]] chauthā (4th).
+- Digits are written left to right inside right-to-left text: [[۲۰۲۷]] = 2027.
+
+## Read
+میری عمر بیس سال ہے۔ | merī umr bīs sāl hai. | I am twenty years old.
+ایک کلو آم کتنے کا ہے؟ | ek kilo ām kitne kā hai? | How much is one kilo of mangoes?
+
+## Quiz
+? [[ur:پانچ]] is
+- 4
++ 5
+- 7
+= pāñch.
+? [[ur:۷]] is
+- 6
++ 7
+- 8
+= Urdu digit seven.
+? "How much is this?"
++ [[ur:یہ کتنے کا ہے؟]]
+- [[ur:یہ کیا ہے؟]]
+- [[ur:وہ کہاں ہے؟]]
+= kitne kā = for how much.
+? [[ur:ہزار]] means
+- hundred
++ thousand
+- lakh
+= hazār.
+? [[ur:دوسرا]] means
++ second
+- two
+- other
+= dūsrā = second.
+
+=== LESSON u05 | U | Daily routine: present tense
+> Describe your day: wake up, study, eat, sleep. The grammar is Hindi; the challenge is spelling.
+
+## Learn
+Present habitual = verb stem + [[تا / تی / تے]] tā / tī / te + [[ہوں / ہے / ہیں]].
+[[میں پڑھتا ہوں]] maiñ paṛhtā hūñ (I study, man) · [[میں پڑھتی ہوں]] maiñ paṛhtī hūñ (woman).
+
+## Words
+اٹھنا | uṭhnā | to get up · उठना
+سونا | sonā | to sleep · सोना
+کھانا | khānā | to eat · खाना
+پینا | pīnā | to drink · पीना
+پڑھنا | paṛhnā | to read, study · पढ़ना
+لکھنا | likhnā | to write · लिखना
+جانا | jānā | to go · जाना
+آنا | ānā | to come · आना
+کرنا | karnā | to do · करना
+صبح | subah | morning · सुबह
+شام | shām | evening · शाम
+روز | roz | every day · रोज़
+
+## Phrases
+میں روز صبح چھ بجے اٹھتا ہوں۔ | maiñ roz subah chhe baje uṭhtā hūñ. | I get up at six every morning.
+میں کالج جاتا ہوں۔ | maiñ kālij jātā hūñ. | I go to college.
+ہم شام کو چائے پیتے ہیں۔ | ham shām ko chāy pīte haiñ. | We drink tea in the evening.
+وہ رات کو پڑھتی ہے۔ | woh rāt ko paṛhtī hai. | She studies at night.
+
+## Grammar
+- Infinitive ends in [[نا]] nā. Remove it to get the stem: [[پڑھنا]] → [[پڑھ]].
+- Continuous: stem + [[رہا / رہی / رہے]] + be: [[میں لکھ رہا ہوں]] maiñ likh rahā hūñ (I am writing).
+
+## Read
+میں روز اردو پڑھتا ہوں اور لکھتا ہوں۔ | maiñ roz urdū paṛhtā hūñ aur likhtā hūñ. | Every day I read and write Urdu.
+آپ کیا کر رہے ہیں؟ | āp kyā kar rahe haiñ? | What are you doing?
+
+## Quiz
+? "I study" (said by a woman)
+- [[ur:میں پڑھتا ہوں]]
++ [[ur:میں پڑھتی ہوں]]
+- [[ur:میں پڑھتے ہیں]]
+= Feminine -tī.
+? [[ur:اٹھنا]] means
++ to get up
+- to sleep
+- to sit
+= uṭhnā.
+? The stem of [[ur:لکھنا]] is
+- [[ur:لکھنا]]
++ [[ur:لکھ]]
+- [[ur:لکھتا]]
+= Drop [[ur:نا]].
+? [[ur:شام]] means
+- morning
++ evening
+- night
+= shām.
+? "What are you doing?"
++ [[ur:آپ کیا کر رہے ہیں؟]]
+- [[ur:آپ کہاں جاتے ہیں؟]]
+- [[ur:آپ کون ہیں؟]]
+= kyā kar rahe haiñ.
+
+=== LESSON u06 | U | Small linking words: kā, ko, se, meñ, par, ne
+> Postpositions glue Urdu sentences. They are written as separate short words.
+
+## Learn
+These are exactly the Hindi postpositions, written as **separate words** after the noun:
+
+## Words
+کا | kā | of (masc.) · का
+کی | kī | of (fem.) · की
+کے | ke | of (plural / oblique) · के
+کو | ko | to · को
+سے | se | from, with, by · से
+میں | meñ | in · में
+پر | par | on · पर
+تک | tak | until · तक
+نے | ne | (marks the doer in past tense) · ने
+ساتھ | sāth | with, together · साथ
+لیے | liye | for · लिए
+
+## Phrases
+کتاب میز پر ہے۔ | kitāb mez par hai. | The book is on the table.
+وہ گھر میں ہے۔ | woh ghar meñ hai. | He is in the house.
+میں دلی سے آیا ہوں۔ | maiñ dillī se āyā hūñ. | I have come from Delhi.
+یہ آپ کے لیے ہے۔ | yeh āp ke liye hai. | This is for you.
+مجھے پانی چاہیے۔ | mujhe pānī chāhiye. | I need water.
+
+## Grammar
+- [[میں]] can be maiñ (I) or meñ (in). Context tells you which (in Hindi too they are near-twins: मैं / में).
+- Pronoun + ko short forms: [[مجھے]] mujhe (to me), [[تمہیں]] tumheñ (to you), [[اسے]] use (to him/her), [[ہمیں]] hameñ (to us).
+
+## Read
+میرے بھائی کا نام علی ہے۔ | mere bhāī kā nām alī hai. | My brother's name is Ali.
+وہ صبح سے شام تک کام کرتا ہے۔ | woh subah se shām tak kām kartā hai. | He works from morning to evening.
+
+## Quiz
+? [[ur:پر]] means
+- in
++ on
+- from
+= par = पर.
+? "This is for you"
++ [[ur:یہ آپ کے لیے ہے۔]]
+- [[ur:یہ آپ کا ہے۔]]
+- [[ur:یہ آپ سے ہے۔]]
+= ke liye = for.
+? [[ur:مجھے]] means
+- I
++ to me
+- my
+= mujhe.
+? [[ur:تک]] means
++ until
+- with
+- by
+= tak.
+? In [[ur:وہ گھر میں ہے]], [[ur:میں]] means
+- I
++ in
+- my
+= meñ = in.

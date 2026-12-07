@@ -1,0 +1,375 @@
+=== LESSON a01 | A | Greetings and introducing yourself
+> Arabic is a new language for you, so we go slowly: every word is fully vowelled and has audio.
+
+## Learn
+This app teaches **Modern Standard Arabic (fuṣḥā)**: the Arabic of books, news, signs and formal speech, understood in every Arab country. It is also very close to the Arabic of the Quran.
+
+Unlike Urdu, Arabic is **not** like Hindi: the grammar is new. But you already know many words through Urdu: [[كِتَاب]] kitāb, [[قَلَم]] qalam, [[شُكْرًا]] shukran.
+
+**Arabic speaks to men and women differently.** "You" is [[أَنْتَ]] anta (man) or [[أَنْتِ]] anti (woman), so many phrases have two versions.
+
+## Phrases
+السَّلَامُ عَلَيْكُمْ | as-salāmu ʿalaykum | peace be upon you (hello)
+وَعَلَيْكُمُ السَّلَامُ | wa-ʿalaykumu s-salām | and upon you peace (reply)
+مَرْحَبًا | marḥaban | hello
+أَهْلًا وَسَهْلًا | ahlan wa-sahlan | welcome
+صَبَاحُ الْخَيْرِ | ṣabāḥu l-khayr | good morning
+صَبَاحُ النُّورِ | ṣabāḥu n-nūr | good morning (reply: "morning of light")
+مَسَاءُ الْخَيْرِ | masāʾu l-khayr | good evening
+كَيْفَ حَالُكَ؟ | kayfa ḥāluka? | how are you? (to a man)
+كَيْفَ حَالُكِ؟ | kayfa ḥāluki? | how are you? (to a woman)
+أَنَا بِخَيْرٍ، الْحَمْدُ لِلَّهِ | anā bi-khayrin, al-ḥamdu lillāh | I'm fine, praise be to God
+شُكْرًا | shukran | thank you
+عَفْوًا | ʿafwan | you're welcome / sorry
+مَعَ السَّلَامَةِ | maʿa s-salāma | goodbye
+
+## Dialogue
+Omar: مَرْحَبًا، أَنَا عُمَرُ. مَا اسْمُكَ؟ | marḥaban, anā ʿumar. mā smuka? | Hello, I'm Omar. What's your name?
+Pavan: اِسْمِي بَوَن. أَنَا مِنَ الْهِنْدِ. | ismī pavan. anā mina l-hind. | My name is Pavan. I'm from India.
+Omar: أَهْلًا وَسَهْلًا! | ahlan wa-sahlan! | Welcome!
+Pavan: شُكْرًا. | shukran. | Thank you.
+
+## Words
+اِسْم | ism | name
+أَنَا | anā | I
+نَعَمْ | naʿam | yes
+لَا | lā | no
+الْهِنْد | al-hind | India
+هِنْدِيّ | hindiyy | Indian (man)
+
+## Grammar
+- [[اِسْمِي]] ismī = my name ([[ي]] -ī = my). [[اِسْمُكَ]] ismuka = your name (man), [[اِسْمُكِ]] ismuki = your name (woman).
+- [[مَا اسْمُكَ؟]] mā smuka? = what is your name?
+
+## Quiz
+? Reply to [[صَبَاحُ الْخَيْرِ]]
+- [[مَسَاءُ الْخَيْرِ]]
++ [[صَبَاحُ النُّورِ]]
+- [[مَعَ السَّلَامَةِ]]
+= "Morning of light".
+? [[مَعَ السَّلَامَةِ]] means
++ goodbye
+- welcome
+- thank you
+= maʿa s-salāma.
+? "How are you?" to a woman
+- [[كَيْفَ حَالُكَ؟]]
++ [[كَيْفَ حَالُكِ؟]]
+- [[مَا اسْمُكَ؟]]
+= The kasra -ki marks a woman.
+? [[اِسْمِي]] means
+- your name
++ my name
+- his name
+= -ī = my.
+? [[نَعَمْ]] means
++ yes
+- no
+- thank you
+= naʿam.
+
+=== LESSON a02 | A | Pronouns and sentences without "is"
+> Arabic has no word for "is/am/are" in the present. That makes your first sentences very short.
+
+## Learn
+In Arabic, "I am a student" is just "I student": [[أَنَا طَالِبٌ]] anā ṭālibun. This is called a **nominal sentence**. No verb needed.
+
+## Words
+أَنَا | anā | I
+أَنْتَ | anta | you (man)
+أَنْتِ | anti | you (woman)
+هُوَ | huwa | he
+هِيَ | hiya | she
+نَحْنُ | naḥnu | we
+أَنْتُمْ | antum | you (plural)
+هُمْ | hum | they
+طَالِب | ṭālib | student (man)
+طَالِبَة | ṭāliba | student (woman)
+مُهَنْدِس | muhandis | engineer
+مُعَلِّم | muʿallim | teacher
+
+## Phrases
+أَنَا طَالِبٌ. | anā ṭālibun. | I am a student.
+هِيَ طَالِبَةٌ. | hiya ṭālibatun. | She is a student.
+هُوَ مُهَنْدِسٌ. | huwa muhandisun. | He is an engineer.
+نَحْنُ مِنَ الْهِنْدِ. | naḥnu mina l-hind. | We are from India.
+مَنْ أَنْتَ؟ | man anta? | Who are you?
+
+## Grammar
+**Feminine** = add [[ة]] -a: [[طَالِب]] → [[طَالِبَة]], [[مُعَلِّم]] → [[مُعَلِّمَة]], [[مُهَنْدِس]] → [[مُهَنْدِسَة]].
+Tanwīn -un on the end means "a": [[طَالِبٌ]] = a student.
+
+## Read
+أَنَا مُهَنْدِسٌ وَهِيَ مُعَلِّمَةٌ. | anā muhandisun wa-hiya muʿallimatun. | I am an engineer and she is a teacher.
+
+## Quiz
+? [[نَحْنُ]] means
+- they
++ we
+- you
+= naḥnu.
+? "She is a student"
+- [[هُوَ طَالِبٌ]]
++ [[هِيَ طَالِبَةٌ]]
+- [[أَنْتِ طَالِبَةٌ]]
+= hiya + feminine ṭāliba.
+? How do you say "am" in "I am an engineer"?
++ No word needed
+- [[هُوَ]]
+- [[كَانَ]]
+= Present-tense "to be" is not written.
+? Feminine of [[مُعَلِّم]]
++ [[مُعَلِّمَة]]
+- [[مُعَلِّمُون]]
+- [[مُعَلِّمِي]]
+= Add tā marbūṭa.
+? [[أَنْتِ]] is "you" for
+- a man
++ a woman
+- a group
+= anti with kasra.
+
+=== LESSON a03 | A | "This", "that" and the article al-
+> Point at things and name them: this is a book, that is a house.
+
+## Learn
+- [[هٰذَا]] hādhā = this (masc.), [[هٰذِهِ]] hādhihi = this (fem.)
+- [[ذٰلِكَ]] dhālika = that (masc.), [[تِلْكَ]] tilka = that (fem.)
+- [[هٰذَا كِتَابٌ]] = This is a book. [[هٰذَا الْكِتَابُ]] = this book.
+
+Every noun is masculine or feminine. Most words with [[ة]] are feminine.
+
+## Words
+كِتَاب | kitāb | book
+بَيْت | bayt | house
+بَاب | bāb | door
+سَيَّارَة | sayyāra | car
+مَدْرَسَة | madrasa | school
+قَلَم | qalam | pen
+مَكْتَب | maktab | office, desk
+غُرْفَة | ghurfa | room
+هٰذَا | hādhā | this (m.)
+هٰذِهِ | hādhihi | this (f.)
+ذٰلِكَ | dhālika | that (m.)
+تِلْكَ | tilka | that (f.)
+
+## Phrases
+هٰذَا بَيْتٌ. | hādhā baytun. | This is a house.
+هٰذِهِ سَيَّارَةٌ. | hādhihi sayyāratun. | This is a car.
+مَا هٰذَا؟ | mā hādhā? | What is this?
+ذٰلِكَ الْبَيْتُ كَبِيرٌ. | dhālika l-baytu kabīrun. | That house is big.
+
+## Read
+هٰذِهِ الْمَدْرَسَةُ جَدِيدَةٌ. | hādhihi l-madrasatu jadīdatun. | This school is new.
+
+## Quiz
+? "This is a car" ([[سَيَّارَة]] is feminine)
+- [[هٰذَا سَيَّارَةٌ]]
++ [[هٰذِهِ سَيَّارَةٌ]]
+- [[ذٰلِكَ سَيَّارَةٌ]]
+= Feminine: hādhihi.
+? [[مَا هٰذَا؟]] means
++ What is this?
+- Who is this?
+- Where is this?
+= mā = what.
+? [[غُرْفَة]] means
+- door
++ room
+- desk
+= ghurfa.
+? [[تِلْكَ]] means
+- this (fem.)
++ that (fem.)
+- that (masc.)
+= tilka.
+? [[الْكِتَابُ]] means
++ the book
+- a book
+- books
+= al- = the.
+
+=== LESSON a04 | A | Numbers 1–20
+> Arabic gave the world its numerals. Learn to count, and read prices and phone numbers.
+
+## Words
+وَاحِد | wāḥid | one (١)
+اِثْنَان | ithnān | two (٢)
+ثَلَاثَة | thalātha | three (٣)
+أَرْبَعَة | arbaʿa | four (٤)
+خَمْسَة | khamsa | five (٥)
+سِتَّة | sitta | six (٦)
+سَبْعَة | sabʿa | seven (٧)
+ثَمَانِيَة | thamāniya | eight (٨)
+تِسْعَة | tisʿa | nine (٩)
+عَشَرَة | ʿashara | ten (١٠)
+أَحَدَ عَشَرَ | aḥada ʿashar | eleven
+عِشْرُونَ | ʿishrūn | twenty
+مِائَة | miʾa | hundred
+أَلْف | alf | thousand
+صِفْر | ṣifr | zero
+
+## Phrases
+كَمْ؟ | kam? | how many / how much?
+بِكَمْ هٰذَا؟ | bikam hādhā? | How much is this?
+عِنْدِي ثَلَاثَةُ إِخْوَةٍ. | ʿindī thalāthatu ikhwatin. | I have three brothers.
+رَقْمُ هَاتِفِي | raqmu hātifī | my phone number
+
+## Learn
+[[صِفْر]] ṣifr (zero) gave English "cipher" and "zero". The digits 0–9 the world uses came to Europe from Arabic, which learned them from India.
+
+Tricky rule for later: with numbers 3–10, the number takes the **opposite gender** of the noun. For now, just learn to count.
+
+## Read
+١٢٣ | wāḥid, ithnān, thalātha | 1 2 3
+٢٠٢٧ | alfān wa-sabʿa wa-ʿishrūn | 2027
+
+## Quiz
+? [[خَمْسَة]] is
+- 4
++ 5
+- 6
+= khamsa.
+? [[٨]] is
++ 8
+- 7
+- 9
+= thamāniya.
+? [[بِكَمْ هٰذَا؟]] means
++ How much is this?
+- What is this?
+- Where is this?
+= bikam = for how much.
+? [[صِفْر]] means
++ zero
+- ten
+- hundred
+= ṣifr.
+? [[عَشَرَة]] is
+- 2
+- 20
++ 10
+= ʿashara.
+
+=== LESSON a05 | A | Family and "my, your, his"
+> Arabic attaches "my, your, his" to the end of the noun. One ending turns "father" into "my father".
+
+## Learn
+Possessive endings:
+- -ī [[ي]] my · -ka [[كَ]] your (m.) · -ki [[كِ]] your (f.)
+- -hu [[هُ]] his · -hā [[هَا]] her · -nā [[نَا]] our · -hum [[هُمْ]] their
+[[بَيْت]] → [[بَيْتِي]] baytī (my house), [[بَيْتُهُ]] baytuhu (his house), [[بَيْتُنَا]] baytunā (our house).
+With [[ة]] words the hidden t appears: [[سَيَّارَة]] → [[سَيَّارَتِي]] sayyāratī (my car).
+
+## Words
+أَب | ab | father
+أُمّ | umm | mother
+أَخ | akh | brother
+أُخْت | ukht | sister
+اِبْن | ibn | son
+بِنْت | bint | daughter
+جَدّ | jadd | grandfather
+جَدَّة | jadda | grandmother
+زَوْج | zawj | husband
+زَوْجَة | zawja | wife
+عَائِلَة | ʿāʾila | family
+صَدِيق | ṣadīq | friend
+
+## Phrases
+هٰذِهِ أُمِّي. | hādhihi ummī. | This is my mother.
+أَبِي مُهَنْدِسٌ. | abī muhandisun. | My father is an engineer.
+مَا اسْمُ أُخْتِكَ؟ | mā smu ukhtika? | What is your sister's name?
+عَائِلَتِي كَبِيرَةٌ. | ʿāʾilatī kabīratun. | My family is big.
+
+## Read
+بَيْتُنَا قَرِيبٌ مِنَ الْمَدْرَسَةِ. | baytunā qarībun mina l-madrasa. | Our house is near the school.
+
+## Quiz
+? [[أُمِّي]] means
++ my mother
+- your mother
+- mother
+= umm + -ī.
+? "His house"
+- [[بَيْتِي]]
++ [[بَيْتُهُ]]
+- [[بَيْتُهَا]]
+= -hu = his.
+? [[أُخْت]] means
+- brother
++ sister
+- daughter
+= ukht.
+? "My car" ([[سَيَّارَة]])
++ [[سَيَّارَتِي]]
+- [[سَيَّارَةِي]]
+- [[سَيَّارِي]]
+= tā marbūṭa becomes t before an ending.
+? [[صَدِيق]] means
++ friend
+- family
+- husband
+= ṣadīq.
+
+=== LESSON a06 | A | The root system: one root, many words
+> The single most powerful idea in Arabic. Three letters carry a meaning; patterns turn them into words.
+
+## Learn
+Most Arabic words are built from a **root** of three consonants plus a **pattern**.
+Root **K-T-B** = writing:
+- [[كَتَبَ]] kataba = he wrote
+- [[كِتَاب]] kitāb = book
+- [[كَاتِب]] kātib = writer
+- [[مَكْتُوب]] maktūb = written; letter
+- [[مَكْتَب]] maktab = office, desk (place of writing)
+- [[مَكْتَبَة]] maktaba = library, bookshop
+
+Patterns repeat across roots:
+- [[فَاعِل]] fāʿil = the doer: kātib (writer), [[عَالِم]] ʿālim (scholar), [[طَالِب]] ṭālib (student, "seeker")
+- [[مَفْعَل]] maf'al = place: maktab, [[مَدْرَسَة]] madrasa (place of studying, root D-R-S), [[مَطْبَخ]] maṭbakh (kitchen, place of cooking)
+- [[مَفْعُول]] mafʿūl = done to: maktūb (written), [[مَعْلُوم]] maʿlūm (known)
+
+You already know many of these from Urdu: [[ur:کاتب]], [[ur:مکتب]], [[ur:معلوم]], [[ur:عالم]].
+
+## Words
+كَتَبَ | kataba | he wrote
+كَاتِب | kātib | writer
+مَكْتُوب | maktūb | written; letter
+مَكْتَبَة | maktaba | library
+دَرَسَ | darasa | he studied
+دَرْس | dars | lesson
+مَدْرَسَة | madrasa | school
+عَلِمَ | ʿalima | he knew
+عِلْم | ʿilm | knowledge
+عَالِم | ʿālim | scholar
+
+## Read
+الْكَاتِبُ فِي الْمَكْتَبَةِ. | al-kātibu fi l-maktaba. | The writer is in the library.
+الطَّالِبُ فِي الْمَدْرَسَةِ. | aṭ-ṭālibu fi l-madrasa. | The student is at school.
+
+## Quiz
+? Root of [[مَكْتَبَة]]
++ K-T-B
+- M-K-T
+- T-B-H
+= m- and -a are pattern letters; the root is K-T-B.
+? Pattern [[فَاعِل]] means
++ the doer
+- the place
+- the thing done
+= kātib = writer.
+? [[مَدْرَسَة]] literally means
+- teacher
++ place of studying
+- lesson
+= ma-…-a place pattern on D-R-S.
+? [[عِلْم]] means
++ knowledge
+- scholar
+- known
+= ʿilm.
+? Which word means "writer"?
+- [[مَكْتُوب]]
++ [[كَاتِب]]
+- [[مَكْتَب]]
+= kātib.

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="liquid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1b1f3b">
+<meta name="description" content="Learn to read, write and speak Urdu and Arabic in 60 days, with one Quran ayah a day: tarjama, word by word and recitation.">
+<title>Zabaan · Urdu & Arabic</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/NotoNaskhArabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="top">
+  <button class="iconbtn" id="back" aria-label="Back" hidden>←</button>
+  <h1 id="title">Zabaan</h1>
+</header>
+<main id="view" tabindex="-1"><p class="loading">Loading…</p></main>
+<nav class="tabs" aria-label="Sections">
+  <a href="#/today" data-tab="today"><span>◉</span>Today</a>
+  <a href="#/lessons" data-tab="lessons"><span>▦</span>Lessons</a>
+  <a href="#/quran" data-tab="quran"><span>۞</span>Quran</a>
+  <a href="#/letters" data-tab="letters"><span>ب</span>Letters</a>
+  <a href="#/cards" data-tab="cards"><span>❏</span>Cards</a>
+  <a href="#/settings" data-tab="settings"><span>⚙</span>More</a>
+</nav>
+<noscript><p class="loading">Zabaan needs JavaScript to run.</p></noscript>
+</body>
+</html>

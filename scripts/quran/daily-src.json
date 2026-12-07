@@ -1,0 +1,2169 @@
+{
+ "days": [
+  {
+   "d": 1,
+   "s": 1,
+   "a": 1,
+   "ur": "شروع الله کا نام لے کر جو بڑا مہربان نہایت رحم والا ہے",
+   "hi": "अल्लाह के नाम से जो रहमान व रहीम है।",
+   "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+   "tl": "Bismillaahir Rahmaanir Raheem",
+   "words": [
+    {
+     "ur": "ساتھ نام",
+     "en": "In (the) name",
+     "tr": "bis'mi"
+    },
+    {
+     "ur": "اللہ کے",
+     "en": "(of) Allah",
+     "tr": "l-lahi"
+    },
+    {
+     "ur": "جو بے حد مہربان ہے",
+     "en": "the Most Gracious",
+     "tr": "l-raḥmāni"
+    },
+    {
+     "ur": "بار بار رحم فرمانے والا ہے",
+     "en": "the Most Merciful",
+     "tr": "l-raḥīmi"
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "s": 1,
+   "a": 2,
+   "ur": "سب طرح کی تعریف خدا ہی کو (سزاوار) ہے جو تمام مخلوقات کا پروردگار ہے",
+   "hi": "तारीफ़ अल्लाह ही के लिये है जो तमाम क़ायनात का रब है।",
+   "en": "[All] praise is [due] to Allah, Lord of the worlds -",
+   "tl": "Alhamdu lillaahi Rabbil 'aalameen",
+   "words": [
+    {
+     "ur": "سب تعریف",
+     "en": "All praises and thanks",
+     "tr": "al-ḥamdu"
+    },
+    {
+     "ur": "اللہ کے لیے ہے",
+     "en": "(be) to Allah",
+     "tr": "lillahi"
+    },
+    {
+     "ur": "جو رب ہے",
+     "en": "the Lord",
+     "tr": "rabbi"
+    },
+    {
+     "ur": "تمام جہانوں کا",
+     "en": "of the universe",
+     "tr": "l-ʿālamīna"
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "s": 1,
+   "a": 3,
+   "ur": "بڑا مہربان نہایت رحم والا",
+   "hi": "रहमान और रहीम है।",
+   "en": "The Entirely Merciful, the Especially Merciful,",
+   "tl": "Ar-Rahmaanir-Raheem",
+   "words": [
+    {
+     "ur": "جو بہت مہربان",
+     "en": "The Most Gracious",
+     "tr": "al-raḥmāni"
+    },
+    {
+     "ur": "بار بار رحم فرمانے والا ہے",
+     "en": "the Most Merciful",
+     "tr": "l-raḥīmi"
+    }
+   ]
+  },
+  {
+   "d": 4,
+   "s": 1,
+   "a": 4,
+   "ur": "انصاف کے دن کا حاکم",
+   "hi": "रोज़े जज़ा का मालिक है।",
+   "en": "Sovereign of the Day of Recompense.",
+   "tl": "Maaliki Yawmid-Deen",
+   "words": [
+    {
+     "ur": "مالک ہے",
+     "en": "(The) Master",
+     "tr": "māliki"
+    },
+    {
+     "ur": "دن کا",
+     "en": "(of the) Day",
+     "tr": "yawmi"
+    },
+    {
+     "ur": "بدلے کے",
+     "en": "(of the) Judgment",
+     "tr": "l-dīni"
+    }
+   ]
+  },
+  {
+   "d": 5,
+   "s": 1,
+   "a": 5,
+   "ur": "(اے پروردگار) ہم تیری ہی عبادت کرتے ہیں اور تجھ ہی سے مدد مانگتے ہیں",
+   "hi": "हम तेरी ही इबादत करते हैं, और तुझ ही से मदद मांगते है।",
+   "en": "It is You we worship and You we ask for help.",
+   "tl": "Iyyaaka na'budu wa lyyaaka nasta'een",
+   "words": [
+    {
+     "ur": "صرف تیری",
+     "en": "You Alone",
+     "tr": "iyyāka"
+    },
+    {
+     "ur": "ہم عبادت کرتے ہیں",
+     "en": "we worship",
+     "tr": "naʿbudu"
+    },
+    {
+     "ur": "اور صرف تجھ سے",
+     "en": "and You Alone",
+     "tr": "wa-iyyāka"
+    },
+    {
+     "ur": "ہم مدد چاہتے ہیں",
+     "en": "we ask for help",
+     "tr": "nastaʿīnu"
+    }
+   ]
+  },
+  {
+   "d": 6,
+   "s": 1,
+   "a": 6,
+   "ur": "ہم کو سیدھے رستے چلا",
+   "hi": "हमें सीधा रास्ता दिखा।",
+   "en": "Guide us to the straight path -",
+   "tl": "Ihdinas-Siraatal-Mustaqeem",
+   "words": [
+    {
+     "ur": "دکھا ہم کو",
+     "en": "Guide us",
+     "tr": "ih'dinā"
+    },
+    {
+     "ur": "راستہ",
+     "en": "(to) the path",
+     "tr": "l-ṣirāṭa"
+    },
+    {
+     "ur": "سیدھا",
+     "en": "the straight",
+     "tr": "l-mus'taqīma"
+    }
+   ]
+  },
+  {
+   "d": 7,
+   "s": 1,
+   "a": 7,
+   "ur": "ان لوگوں کے رستے جن پر تو اپنا فضل وکرم کرتا رہا نہ ان کے جن پر غصے ہوتا رہا اور نہ گمراہوں کے",
+   "hi": "उन लोगों का रास्ता जिन पर तूने इनाम फ़रमाया, जो माअतूब नहीं हुए, जो भटके हुए नहीं है।",
+   "en": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.",
+   "tl": "Siraatal-lazeena an'amta 'alaihim ghayril-maghdoobi 'alaihim wa lad-daaalleen",
+   "words": [
+    {
+     "ur": "راستہ",
+     "en": "(The) path",
+     "tr": "ṣirāṭa"
+    },
+    {
+     "ur": "ان لوگوں کا",
+     "en": "(of) those",
+     "tr": "alladhīna"
+    },
+    {
+     "ur": "انعام کیا تو نے",
+     "en": "You have bestowed (Your) Favors",
+     "tr": "anʿamta"
+    },
+    {
+     "ur": "اوپر ان کے",
+     "en": "on them",
+     "tr": "ʿalayhim"
+    },
+    {
+     "ur": "نہ ان (لوگوں) کا",
+     "en": "not (of)",
+     "tr": "ghayri"
+    },
+    {
+     "ur": "غضب کیا گیا",
+     "en": "those who earned (Your) wrath",
+     "tr": "l-maghḍūbi"
+    },
+    {
+     "ur": "اوپر ان کے",
+     "en": "on themselves",
+     "tr": "ʿalayhim"
+    },
+    {
+     "ur": "اور نہ",
+     "en": "and not",
+     "tr": "walā"
+    },
+    {
+     "ur": "ان (لوگوں) کا جو گمراہ ہیں / گم کردہ راہ ہیں",
+     "en": "(of) those who go astray",
+     "tr": "l-ḍālīna"
+    }
+   ]
+  },
+  {
+   "d": 8,
+   "s": 112,
+   "a": 1,
+   "ur": "کہو کہ وہ (ذات پاک جس کا نام) الله (ہے) ایک ہے",
+   "hi": "(ऐ रसूल) तुम कह दो कि ख़ुदा एक है",
+   "en": "Say, \"He is Allah, [who is] One,",
+   "tl": "Qul huwal laahu ahad",
+   "words": [
+    {
+     "ur": "کہہ دیجئے",
+     "en": "Say",
+     "tr": "qul"
+    },
+    {
+     "ur": "وہ",
+     "en": "He",
+     "tr": "huwa"
+    },
+    {
+     "ur": "اللہ",
+     "en": "(is) Allah",
+     "tr": "l-lahu"
+    },
+    {
+     "ur": "ایک ہے",
+     "en": "the One",
+     "tr": "aḥadun"
+    }
+   ]
+  },
+  {
+   "d": 9,
+   "s": 112,
+   "a": 2,
+   "ur": "معبود برحق جو بےنیاز ہے",
+   "hi": "ख़ुदा बरहक़ बेनियाज़ है",
+   "en": "Allah, the Eternal Refuge.",
+   "tl": "Allah hus-samad",
+   "words": [
+    {
+     "ur": "اللہ",
+     "en": "Allah",
+     "tr": "al-lahu"
+    },
+    {
+     "ur": "بےنیاز ہے",
+     "en": "the Eternal, the Absolute",
+     "tr": "l-ṣamadu"
+    }
+   ]
+  },
+  {
+   "d": 10,
+   "s": 112,
+   "a": 3,
+   "ur": "نہ کسی کا باپ ہے اور نہ کسی کا بیٹا",
+   "hi": "न उसने किसी को जना न उसको किसी ने जना,",
+   "en": "He neither begets nor is born,",
+   "tl": "Lam yalid wa lam yoolad",
+   "words": [
+    {
+     "ur": "نہ",
+     "en": "Not",
+     "tr": "lam"
+    },
+    {
+     "ur": "اس نے جنا",
+     "en": "He begets",
+     "tr": "yalid"
+    },
+    {
+     "ur": "اور نہ",
+     "en": "and not",
+     "tr": "walam"
+    },
+    {
+     "ur": "وہ جنا گیا",
+     "en": "He is begotten",
+     "tr": "yūlad"
+    }
+   ]
+  },
+  {
+   "d": 11,
+   "s": 112,
+   "a": 4,
+   "ur": "اور کوئی اس کا ہمسر نہیں",
+   "hi": "और उसका कोई हमसर नहीं",
+   "en": "Nor is there to Him any equivalent.\"",
+   "tl": "Wa lam yakul-lahu kufuwan ahad",
+   "words": [
+    {
+     "ur": "اور نہیں",
+     "en": "And not",
+     "tr": "walam"
+    },
+    {
+     "ur": "ہے",
+     "en": "is",
+     "tr": "yakun"
+    },
+    {
+     "ur": "اس کے لئے",
+     "en": "for Him",
+     "tr": "lahu"
+    },
+    {
+     "ur": "برابر کا",
+     "en": "equivalent",
+     "tr": "kufuwan"
+    },
+    {
+     "ur": "کوئی ایک بھی",
+     "en": "any [one]",
+     "tr": "aḥadun"
+    }
+   ]
+  },
+  {
+   "d": 12,
+   "s": 113,
+   "a": 1,
+   "ur": "کہو کہ میں صبح کے پروردگار کی پناہ مانگتا ہوں",
+   "hi": "(ऐ रसूल) तुम कह दो कि मैं सुबह के मालिक की",
+   "en": "Say, \"I seek refuge in the Lord of daybreak",
+   "tl": "Qul a'uzoo bi rabbil-falaq",
+   "words": [
+    {
+     "ur": "کہہ دیجئے",
+     "en": "Say",
+     "tr": "qul"
+    },
+    {
+     "ur": "میں پناہ چاہتا ہوں",
+     "en": "I seek refuge",
+     "tr": "aʿūdhu"
+    },
+    {
+     "ur": "رب کی",
+     "en": "in (the) Lord",
+     "tr": "birabbi"
+    },
+    {
+     "ur": "صبح کے",
+     "en": "(of) the dawn",
+     "tr": "l-falaqi"
+    }
+   ]
+  },
+  {
+   "d": 13,
+   "s": 113,
+   "a": 2,
+   "ur": "ہر چیز کی بدی سے جو اس نے پیدا کی",
+   "hi": "हर चीज़ की बुराई से जो उसने पैदा की पनाह माँगता हूँ",
+   "en": "From the evil of that which He created",
+   "tl": "Min sharri ma khalaq",
+   "words": [
+    {
+     "ur": "سے",
+     "en": "From",
+     "tr": "min"
+    },
+    {
+     "ur": "شر",
+     "en": "(the) evil",
+     "tr": "sharri"
+    },
+    {
+     "ur": "ہر اس چیز کے  جو",
+     "en": "(of) what",
+     "tr": "mā"
+    },
+    {
+     "ur": "اس نے پیدا کی",
+     "en": "He created",
+     "tr": "khalaqa"
+    }
+   ]
+  },
+  {
+   "d": 14,
+   "s": 113,
+   "a": 3,
+   "ur": "اور شب تاریکی کی برائی سے جب اس کااندھیرا چھا جائے",
+   "hi": "और अंधेरीरात की बुराई से जब उसका अंधेरा छा जाए",
+   "en": "And from the evil of darkness when it settles",
+   "tl": "Wa min sharri ghasiqin iza waqab",
+   "words": [
+    {
+     "ur": "اور سے",
+     "en": "And from",
+     "tr": "wamin"
+    },
+    {
+     "ur": "شر",
+     "en": "(the) evil",
+     "tr": "sharri"
+    },
+    {
+     "ur": "اندھیرا کرنے والی کے",
+     "en": "(of) darkness",
+     "tr": "ghāsiqin"
+    },
+    {
+     "ur": "جب",
+     "en": "when",
+     "tr": "idhā"
+    },
+    {
+     "ur": "وہ داخل ہوجائے",
+     "en": "it spreads",
+     "tr": "waqaba"
+    }
+   ]
+  },
+  {
+   "d": 15,
+   "s": 113,
+   "a": 4,
+   "ur": "اور گنڈوں پر (پڑھ پڑھ کر) پھونکنے والیوں کی برائی سے",
+   "hi": "और गन्डों पर फूँकने वालियों की बुराई से",
+   "en": "And from the evil of the blowers in knots",
+   "tl": "Wa min sharrin-naffaa-thaati fil 'uqad",
+   "words": [
+    {
+     "ur": "اور سے",
+     "en": "And from",
+     "tr": "wamin"
+    },
+    {
+     "ur": "شر",
+     "en": "(the) evil",
+     "tr": "sharri"
+    },
+    {
+     "ur": "پھونکنے والیوں کے",
+     "en": "(of) the blowers",
+     "tr": "l-nafāthāti"
+    },
+    {
+     "ur": "میں",
+     "en": "in",
+     "tr": "fī"
+    },
+    {
+     "ur": "گرہوں (میں)",
+     "en": "the knots",
+     "tr": "l-ʿuqadi"
+    }
+   ]
+  },
+  {
+   "d": 16,
+   "s": 113,
+   "a": 5,
+   "ur": "اور حسد کرنے والے کی برائی سے جب حسد کرنے لگے",
+   "hi": "(जब फूँके) और हसद करने वाले की बुराई से",
+   "en": "And from the evil of an envier when he envies.\"",
+   "tl": "Wa min shar ri haasidin iza hasad",
+   "words": [
+    {
+     "ur": "اور سے",
+     "en": "And from",
+     "tr": "wamin"
+    },
+    {
+     "ur": "شر",
+     "en": "(the) evil",
+     "tr": "sharri"
+    },
+    {
+     "ur": "حاسد کے",
+     "en": "(of) an envier",
+     "tr": "ḥāsidin"
+    },
+    {
+     "ur": "جب",
+     "en": "when",
+     "tr": "idhā"
+    },
+    {
+     "ur": "وہ حسد کرے",
+     "en": "he envies",
+     "tr": "ḥasada"
+    }
+   ]
+  },
+  {
+   "d": 17,
+   "s": 114,
+   "a": 1,
+   "ur": "کہو کہ میں لوگوں کے پروردگار کی پناہ مانگتا ہوں",
+   "hi": "(ऐ रसूल) तुम कह दो मैं लोगों के परवरदिगार",
+   "en": "Say, \"I seek refuge in the Lord of mankind,",
+   "tl": "Qul a'uzu birabbin naas",
+   "words": [
+    {
+     "ur": "کہہ دیجئے",
+     "en": "Say",
+     "tr": "qul"
+    },
+    {
+     "ur": "میں پناہ چاہتا ہوں",
+     "en": "I seek refuge",
+     "tr": "aʿūdhu"
+    },
+    {
+     "ur": "رب کی",
+     "en": "in (the) Lord",
+     "tr": "birabbi"
+    },
+    {
+     "ur": "انسانوں کے",
+     "en": "(of) mankind",
+     "tr": "l-nāsi"
+    }
+   ]
+  },
+  {
+   "d": 18,
+   "s": 114,
+   "a": 2,
+   "ur": "(یعنی) لوگوں کے حقیقی بادشاہ کی",
+   "hi": "लोगों के बादशाह",
+   "en": "The Sovereign of mankind.",
+   "tl": "Malikin naas",
+   "words": [
+    {
+     "ur": "بادشاہ",
+     "en": "(The) King",
+     "tr": "maliki"
+    },
+    {
+     "ur": "انسانوں کے",
+     "en": "(of) mankind",
+     "tr": "l-nāsi"
+    }
+   ]
+  },
+  {
+   "d": 19,
+   "s": 114,
+   "a": 3,
+   "ur": "لوگوں کے معبود برحق کی",
+   "hi": "लोगों के माबूद की (शैतानी)",
+   "en": "The God of mankind,",
+   "tl": "Ilaahin naas",
+   "words": [
+    {
+     "ur": "الٰہ کی/معبود کی",
+     "en": "(The) God",
+     "tr": "ilāhi"
+    },
+    {
+     "ur": "انسانوں کے",
+     "en": "(of) mankind",
+     "tr": "l-nāsi"
+    }
+   ]
+  },
+  {
+   "d": 20,
+   "s": 114,
+   "a": 4,
+   "ur": "(شیطان) وسوسہ انداز کی برائی سے جو (خدا کا نام سن کر) پیچھے ہٹ جاتا ہے",
+   "hi": "वसवसे की बुराई से पनाह माँगता हूँ",
+   "en": "From the evil of the retreating whisperer -",
+   "tl": "Min sharril was waasil khannaas",
+   "words": [
+    {
+     "ur": "سے",
+     "en": "From",
+     "tr": "min"
+    },
+    {
+     "ur": "شر",
+     "en": "(the) evil",
+     "tr": "sharri"
+    },
+    {
+     "ur": "وسوسہ ڈالنے والے",
+     "en": "(of) the whisperer",
+     "tr": "l-waswāsi"
+    },
+    {
+     "ur": "بار بار پلٹ کر آنے والے کے",
+     "en": "the one who withdraws",
+     "tr": "l-khanāsi"
+    }
+   ]
+  },
+  {
+   "d": 21,
+   "s": 114,
+   "a": 5,
+   "ur": "جو لوگوں کے دلوں میں وسوسے ڈالتا ہے",
+   "hi": "जो (ख़ुदा के नाम से) पीछे हट जाता है जो लोगों के दिलों में वसवसे डाला करता है",
+   "en": "Who whispers [evil] into the breasts of mankind -",
+   "tl": "Al lazee yuwas wisu fee sudoorin naas",
+   "words": [
+    {
+     "ur": "وہ جو",
+     "en": "The one who",
+     "tr": "alladhī"
+    },
+    {
+     "ur": "وسوسہ ڈالتا ہے",
+     "en": "whispers",
+     "tr": "yuwaswisu"
+    },
+    {
+     "ur": "میں",
+     "en": "in",
+     "tr": "fī"
+    },
+    {
+     "ur": "سینوں",
+     "en": "(the) breasts",
+     "tr": "ṣudūri"
+    },
+    {
+     "ur": "انسانوں کے",
+     "en": "(of) mankind",
+     "tr": "l-nāsi"
+    }
+   ]
+  },
+  {
+   "d": 22,
+   "s": 114,
+   "a": 6,
+   "ur": "وہ جنّات میں سے (ہو) یا انسانوں میں سے",
+   "hi": "जिन्नात में से ख्वाह आदमियों में से",
+   "en": "From among the jinn and mankind.\"",
+   "tl": "Minal jinnati wan naas",
+   "words": [
+    {
+     "ur": "سے",
+     "en": "From",
+     "tr": "mina"
+    },
+    {
+     "ur": "جنوں میں",
+     "en": "the jinn",
+     "tr": "l-jinati"
+    },
+    {
+     "ur": "اور انسانوں میں",
+     "en": "and men",
+     "tr": "wal-nāsi"
+    }
+   ]
+  },
+  {
+   "d": 23,
+   "s": 108,
+   "a": 1,
+   "ur": "(اے محمدﷺ) ہم نے تم کو کوثر عطا فرمائی ہے",
+   "hi": "(ऐ रसूल) हमनें तुमको को कौसर अता किया,",
+   "en": "Indeed, We have granted you, [O Muhammad], al-Kawthar.",
+   "tl": "Innaa a'taina kal kauthar",
+   "words": [
+    {
+     "ur": "بیشک ہم نے",
+     "en": "Indeed, We",
+     "tr": "innā"
+    },
+    {
+     "ur": "عطا کی ہم نے آپ کو",
+     "en": "We have given you",
+     "tr": "aʿṭaynāka"
+    },
+    {
+     "ur": "خیر کثیر",
+     "en": "Al-Kauthar",
+     "tr": "l-kawthara"
+    }
+   ]
+  },
+  {
+   "d": 24,
+   "s": 108,
+   "a": 2,
+   "ur": "تو اپنے پروردگار کے لیے نماز پڑھا کرو اور قربانی دیا کرو",
+   "hi": "तो तुम अपने परवरदिगार की नमाज़ पढ़ा करो",
+   "en": "So pray to your Lord and sacrifice [to Him alone].",
+   "tl": "Fa salli li rabbika wanhar",
+   "words": [
+    {
+     "ur": "پس نماز پڑھو",
+     "en": "So pray",
+     "tr": "faṣalli"
+    },
+    {
+     "ur": "اپنے رب کے لئے",
+     "en": "to your Lord",
+     "tr": "lirabbika"
+    },
+    {
+     "ur": "اور قربانی کرو",
+     "en": "and sacrifice",
+     "tr": "wa-in'ḥar"
+    }
+   ]
+  },
+  {
+   "d": 25,
+   "s": 108,
+   "a": 3,
+   "ur": "کچھ شک نہیں کہ تمہارا دشمن ہی بےاولاد رہے گا",
+   "hi": "और क़ुर्बानी दिया करो बेशक तुम्हारा दुश्मन बे औलाद रहेगा",
+   "en": "Indeed, your enemy is the one cut off.",
+   "tl": "Inna shani-aka huwal abtar",
+   "words": [
+    {
+     "ur": "بیشک",
+     "en": "Indeed",
+     "tr": "inna"
+    },
+    {
+     "ur": "دشمن تیرا",
+     "en": "your enemy ",
+     "tr": "shāni-aka"
+    },
+    {
+     "ur": "وہی",
+     "en": "he (is)",
+     "tr": "huwa"
+    },
+    {
+     "ur": "جڑ کٹا ہے",
+     "en": "the one cut off",
+     "tr": "l-abtaru"
+    }
+   ]
+  },
+  {
+   "d": 26,
+   "s": 103,
+   "a": 1,
+   "ur": "عصر کی قسم",
+   "hi": "नमाज़े अस्र की क़सम",
+   "en": "By time,",
+   "tl": "Wal' asr",
+   "words": [
+    {
+     "ur": "قسم ہے زمانے کی",
+     "en": "By the time",
+     "tr": "wal-ʿaṣri"
+    }
+   ]
+  },
+  {
+   "d": 27,
+   "s": 103,
+   "a": 2,
+   "ur": "کہ انسان نقصان میں ہے",
+   "hi": "बेशक इन्सान घाटे में है",
+   "en": "Indeed, mankind is in loss,",
+   "tl": "Innal insaana lafee khusr",
+   "words": [
+    {
+     "ur": "بیشک",
+     "en": "Indeed",
+     "tr": "inna"
+    },
+    {
+     "ur": "تمام انسان",
+     "en": "mankind",
+     "tr": "l-insāna"
+    },
+    {
+     "ur": "البتہ میں",
+     "en": "(is) surely, in",
+     "tr": "lafī"
+    },
+    {
+     "ur": "نقصان میں ہیں/ خسارے میں ہیں",
+     "en": "loss",
+     "tr": "khus'rin"
+    }
+   ]
+  },
+  {
+   "d": 28,
+   "s": 103,
+   "a": 3,
+   "ur": "مگر وہ لوگ جو ایمان لائے اور نیک عمل کرتے رہے اور آپس میں حق (بات) کی تلقین اور صبر کی تاکید کرتے رہے",
+   "hi": "मगर जो लोग ईमान लाए, और अच्छे काम करते रहे और आपस में हक़ का हुक्म और सब्र की वसीयत करते रहे",
+   "en": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+   "tl": "Il lal lazeena aamanu wa 'amilus saali haati wa tawa saw bil haqqi wa tawa saw bis sabr",
+   "words": [
+    {
+     "ur": "سوائے",
+     "en": "Except",
+     "tr": "illā"
+    },
+    {
+     "ur": "ان لوگوں کے",
+     "en": "those who",
+     "tr": "alladhīna"
+    },
+    {
+     "ur": "جو ایمان لائے",
+     "en": "believe",
+     "tr": "āmanū"
+    },
+    {
+     "ur": "اور انہوں نے ے کام کئے",
+     "en": "and do",
+     "tr": "waʿamilū"
+    },
+    {
+     "ur": "اچھے",
+     "en": "righteous deeds",
+     "tr": "l-ṣāliḥāti"
+    },
+    {
+     "ur": "اور ایک دوسرے کو  تلقین کی",
+     "en": "and enjoin (each other)",
+     "tr": "watawāṣaw"
+    },
+    {
+     "ur": "حق کی",
+     "en": "to the truth",
+     "tr": "bil-ḥaqi"
+    },
+    {
+     "ur": "اور ایک دوسرے کو  تلقین کی",
+     "en": "and enjoin (each other)",
+     "tr": "watawāṣaw"
+    },
+    {
+     "ur": "صبر کی",
+     "en": "to [the] patience",
+     "tr": "bil-ṣabri"
+    }
+   ]
+  },
+  {
+   "d": 29,
+   "s": 106,
+   "a": 1,
+   "ur": "قریش کے مانوس کرنے کے سبب",
+   "hi": "चूँकि क़ुरैश को जाड़े और गर्मी के सफ़र से मानूस कर दिया है",
+   "en": "For the accustomed security of the Quraysh -",
+   "tl": "Li-ilaafi quraish",
+   "words": [
+    {
+     "ur": "مانوس کرنے کے لئے",
+     "en": "For (the) familiarity",
+     "tr": "liīlāfi"
+    },
+    {
+     "ur": "قریش کو",
+     "en": "(of the) Quraish",
+     "tr": "qurayshin"
+    }
+   ]
+  },
+  {
+   "d": 30,
+   "s": 106,
+   "a": 2,
+   "ur": "(یعنی) ان کو جاڑے اور گرمی کے سفر سے مانوس کرنے کے سبب",
+   "hi": "तो उनको मानूस कर देने की वजह से",
+   "en": "Their accustomed security [in] the caravan of winter and summer -",
+   "tl": "Elaafihim rihlatash shitaa-i wass saif",
+   "words": [
+    {
+     "ur": "مانوس کرنا ان کو",
+     "en": "Their familiarity",
+     "tr": "īlāfihim"
+    },
+    {
+     "ur": "سفر میں",
+     "en": "(with the) journey",
+     "tr": "riḥ'lata"
+    },
+    {
+     "ur": "سردی کے",
+     "en": "(of) winter",
+     "tr": "l-shitāi"
+    },
+    {
+     "ur": "اور گرمی کے",
+     "en": "and summer",
+     "tr": "wal-ṣayfi"
+    }
+   ]
+  },
+  {
+   "d": 31,
+   "s": 106,
+   "a": 3,
+   "ur": "لوگوں کو چاہیئے کہ (اس نعمت کے شکر میں) اس گھر کے مالک کی عبادت کریں",
+   "hi": "इस घर (काबा) के मालिक की इबादत करनी चाहिए",
+   "en": "Let them worship the Lord of this House,",
+   "tl": "Fal y'abudu rabba haazal-bait",
+   "words": [
+    {
+     "ur": "پس چاہیے کہ وہ عبادت کریں",
+     "en": "So let them worship",
+     "tr": "falyaʿbudū"
+    },
+    {
+     "ur": "رب کی",
+     "en": "(the) Lord",
+     "tr": "rabba"
+    },
+    {
+     "ur": "اس",
+     "en": "(of) this",
+     "tr": "hādhā"
+    },
+    {
+     "ur": "گھر کے",
+     "en": "House",
+     "tr": "l-bayti"
+    }
+   ]
+  },
+  {
+   "d": 32,
+   "s": 106,
+   "a": 4,
+   "ur": "جس نے ان کو بھوک میں کھانا کھلایا اور خوف سے امن بخشا",
+   "hi": "जिसने उनको भूख में खाना दिया और उनको खौफ़ से अमन अता किया",
+   "en": "Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear.",
+   "tl": "Allazi at'amahum min ju'inw-wa-aamana hum min khawf",
+   "words": [
+    {
+     "ur": "جس نے",
+     "en": "The One Who",
+     "tr": "alladhī"
+    },
+    {
+     "ur": "کھلایا ان کو",
+     "en": "feeds them",
+     "tr": "aṭʿamahum"
+    },
+    {
+     "ur": "سے",
+     "en": "[from]",
+     "tr": "min"
+    },
+    {
+     "ur": "بھوک (سے)",
+     "en": "(against) hunger",
+     "tr": "jūʿin"
+    },
+    {
+     "ur": "اور امن دیا ان کو",
+     "en": "and gives them security",
+     "tr": "waāmanahum"
+    },
+    {
+     "ur": "سے",
+     "en": "from",
+     "tr": "min"
+    },
+    {
+     "ur": "خوف (سے)",
+     "en": "fear",
+     "tr": "khawfin"
+    }
+   ]
+  },
+  {
+   "d": 33,
+   "s": 110,
+   "a": 1,
+   "ur": "جب خدا کی مدد آ پہنچی اور فتح (حاصل ہو گئی)",
+   "hi": "ऐ रसूल जब ख़ुदा की मदद आ पहँचेगी",
+   "en": "When the victory of Allah has come and the conquest,",
+   "tl": "Iza jaa-a nas rullahi walfath",
+   "words": [
+    {
+     "ur": "جب",
+     "en": "When",
+     "tr": "idhā"
+    },
+    {
+     "ur": "آگئی",
+     "en": "comes",
+     "tr": "jāa"
+    },
+    {
+     "ur": "مدد",
+     "en": "(the) Help",
+     "tr": "naṣru"
+    },
+    {
+     "ur": "اللہ کی",
+     "en": "(of) Allah",
+     "tr": "l-lahi"
+    },
+    {
+     "ur": "اور فتح",
+     "en": "and the Victory",
+     "tr": "wal-fatḥu"
+    }
+   ]
+  },
+  {
+   "d": 34,
+   "s": 110,
+   "a": 2,
+   "ur": "اور تم نے دیکھ لیا کہ لوگ غول کے غول خدا کے دین میں داخل ہو رہے ہیں",
+   "hi": "और फतेह (मक्का) हो जाएगी और तुम लोगों को देखोगे कि गोल के गोल ख़ुदा के दीन में दाख़िल हो रहे हैं",
+   "en": "And you see the people entering into the religion of Allah in multitudes,",
+   "tl": "Wa ra-aitan naasa yadkhuloona fee deenil laahi afwajah",
+   "words": [
+    {
+     "ur": "اور تم نے دیکھا",
+     "en": "And you see",
+     "tr": "wara-ayta"
+    },
+    {
+     "ur": "لوگوں کو",
+     "en": "the people",
+     "tr": "l-nāsa"
+    },
+    {
+     "ur": "داخل ہو رہے ہیں",
+     "en": "entering",
+     "tr": "yadkhulūna"
+    },
+    {
+     "ur": "میں",
+     "en": "into",
+     "tr": "fī"
+    },
+    {
+     "ur": "دین (میں)",
+     "en": "(the) religion",
+     "tr": "dīni"
+    },
+    {
+     "ur": "اللہ کے",
+     "en": "(of) Allah",
+     "tr": "l-lahi"
+    },
+    {
+     "ur": "فوج در فوج",
+     "en": "(in) multitudes",
+     "tr": "afwājan"
+    }
+   ]
+  },
+  {
+   "d": 35,
+   "s": 110,
+   "a": 3,
+   "ur": "تو اپنے پروردگار کی تعریف کے ساتھ تسبیح کرو اور اس سے مغفرت مانگو، بے شک وہ معاف کرنے والا ہے",
+   "hi": "तो तुम अपने परवरदिगार की तारीफ़ के साथ तसबीह करना और उसी से मग़फेरत की दुआ माँगना वह बेशक बड़ा माफ़ करने वाला है",
+   "en": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.",
+   "tl": "Fa sab bih bihamdi rabbika was taghfir, innahu kaana tawwaaba",
+   "words": [
+    {
+     "ur": "تو تسبیح کرو",
+     "en": "Then glorify",
+     "tr": "fasabbiḥ"
+    },
+    {
+     "ur": "حمد کے ساتھ",
+     "en": "with (the) praises",
+     "tr": "biḥamdi"
+    },
+    {
+     "ur": "اپنے رب کی",
+     "en": "(of) your Lord",
+     "tr": "rabbika"
+    },
+    {
+     "ur": "اور بخشش مانگو اس سے",
+     "en": "and ask His forgiveness",
+     "tr": "wa-is'taghfir'hu"
+    },
+    {
+     "ur": "بیشک وہ",
+     "en": "Indeed, He",
+     "tr": "innahu"
+    },
+    {
+     "ur": "ہے",
+     "en": "is",
+     "tr": "kāna"
+    },
+    {
+     "ur": "توبہ قبول کرنے والا",
+     "en": "Oft-Returning",
+     "tr": "tawwāban"
+    }
+   ]
+  },
+  {
+   "d": 36,
+   "s": 109,
+   "a": 1,
+   "ur": "(اے پیغمبر ان منکران اسلام سے) کہہ دو کہ اے کافرو!",
+   "hi": "(ऐ रसूल) तुम कह दो कि ऐ काफिरों",
+   "en": "Say, \"O disbelievers,",
+   "tl": "Qul yaa-ai yuhal kaafiroon",
+   "words": [
+    {
+     "ur": "کہہ دیجئے",
+     "en": "Say",
+     "tr": "qul"
+    },
+    {
+     "ur": "اے",
+     "en": "O",
+     "tr": "yāayyuhā"
+    },
+    {
+     "ur": "کافرو",
+     "en": "disbelievers",
+     "tr": "l-kāfirūna"
+    }
+   ]
+  },
+  {
+   "d": 37,
+   "s": 109,
+   "a": 2,
+   "ur": "جن (بتوں) کو تم پوچتے ہو ان کو میں نہیں پوجتا",
+   "hi": "तुम जिन चीज़ों को पूजते हो, मैं उनको नहीं पूजता",
+   "en": "I do not worship what you worship.",
+   "tl": "Laa a'budu ma t'abudoon",
+   "words": [
+    {
+     "ur": "نہیں",
+     "en": "Not",
+     "tr": "lā"
+    },
+    {
+     "ur": "میں عبادت کرتا",
+     "en": "I worship",
+     "tr": "aʿbudu"
+    },
+    {
+     "ur": "جس کی",
+     "en": "what",
+     "tr": "mā"
+    },
+    {
+     "ur": "تم عبادت کرتے ہو",
+     "en": "you worship",
+     "tr": "taʿbudūna"
+    }
+   ]
+  },
+  {
+   "d": 38,
+   "s": 109,
+   "a": 3,
+   "ur": "اور جس (خدا) کی میں عبادت کرتا ہوں اس کی تم عبادت نہیں کرتے",
+   "hi": "और जिस (ख़ुदा) की मैं इबादत करता हूँ उसकी तुम इबादत नहीं करते",
+   "en": "Nor are you worshippers of what I worship.",
+   "tl": "Wa laa antum 'aabidoona maa a'bud",
+   "words": [
+    {
+     "ur": "اور نہ",
+     "en": "And not",
+     "tr": "walā"
+    },
+    {
+     "ur": "تم",
+     "en": "you",
+     "tr": "antum"
+    },
+    {
+     "ur": "عبادت کرنے والے ہو",
+     "en": "(are) worshippers",
+     "tr": "ʿābidūna"
+    },
+    {
+     "ur": "جس کی",
+     "en": "(of) what",
+     "tr": "mā"
+    },
+    {
+     "ur": "میں عبادت کرتا ہوں",
+     "en": "I worship",
+     "tr": "aʿbudu"
+    }
+   ]
+  },
+  {
+   "d": 39,
+   "s": 109,
+   "a": 4,
+   "ur": "اور (میں پھر کہتا ہوں کہ) جن کی تم پرستش کرتے ہوں ان کی میں پرستش کرنے والا نہیں ہوں",
+   "hi": "और जिन्हें तुम पूजते हो मैं उनका पूजने वाला नहीं",
+   "en": "Nor will I be a worshipper of what you worship.",
+   "tl": "Wa laa ana 'abidum maa 'abattum",
+   "words": [
+    {
+     "ur": "اور نہ",
+     "en": "And not",
+     "tr": "walā"
+    },
+    {
+     "ur": "میں",
+     "en": "I am",
+     "tr": "anā"
+    },
+    {
+     "ur": "عبادت کرنے والا ہوں",
+     "en": "a worshipper",
+     "tr": "ʿābidun"
+    },
+    {
+     "ur": "جس کی",
+     "en": "(of) what",
+     "tr": "mā"
+    },
+    {
+     "ur": "تم نے عبادت کی",
+     "en": "you worship",
+     "tr": "ʿabadttum"
+    }
+   ]
+  },
+  {
+   "d": 40,
+   "s": 109,
+   "a": 5,
+   "ur": "اور نہ تم اس کی بندگی کرنے والے (معلوم ہوتے) ہو جس کی میں بندگی کرتا ہوں",
+   "hi": "और जिसकी मैं इबादत करता हूँ उसकी तुम इबादत करने वाले नहीं",
+   "en": "Nor will you be worshippers of what I worship.",
+   "tl": "Wa laa antum 'aabidoona ma a'bud",
+   "words": [
+    {
+     "ur": "اور نہ",
+     "en": "And not",
+     "tr": "walā"
+    },
+    {
+     "ur": "تم",
+     "en": "you",
+     "tr": "antum"
+    },
+    {
+     "ur": "عبادت کرنے والے ہو",
+     "en": "(are) worshippers",
+     "tr": "ʿābidūna"
+    },
+    {
+     "ur": "جس کی",
+     "en": "(of) what",
+     "tr": "mā"
+    },
+    {
+     "ur": "میں عبادت کرتا ہوں",
+     "en": "I worship",
+     "tr": "aʿbudu"
+    }
+   ]
+  },
+  {
+   "d": 41,
+   "s": 109,
+   "a": 6,
+   "ur": "تم اپنے دین پر میں اپنے دین پر",
+   "hi": "तुम्हारे लिए तुम्हारा दीन मेरे लिए मेरा दीन",
+   "en": "For you is your religion, and for me is my religion.\"",
+   "tl": "Lakum deenukum wa liya deen.",
+   "words": [
+    {
+     "ur": "تمہارے لئے",
+     "en": "For you",
+     "tr": "lakum"
+    },
+    {
+     "ur": "تمہارا دین ہے",
+     "en": "(is) your religion",
+     "tr": "dīnukum"
+    },
+    {
+     "ur": "اور میرے لئے",
+     "en": "and for me",
+     "tr": "waliya"
+    },
+    {
+     "ur": "میرا دین ہے",
+     "en": "(is) my religion",
+     "tr": "dīni"
+    }
+   ]
+  },
+  {
+   "d": 42,
+   "s": 2,
+   "a": 255,
+   "ur": "خدا (وہ معبود برحق ہے کہ) اس کے سوا کوئی عبادت کے لائق نہیں زندہ ہمیشہ رہنے والا اسے نہ اونگھ آتی ہے نہ نیند جو کچھ آسمانوں میں اور جو کچھ زمین میں ہیں سب اسی کا ہے کون ہے جو اس کی اجازت کے بغیر اس سے (کسی کی) سفارش کر سکے جو کچھ لوگوں کے روبرو ہو رہا ہے اور جو کچھ ان کے پیچھے ہوچکا ہے اسے سب معلوم ہے اور وہ اس کی معلومات میں سے کسی چیز پر دسترس حاصل نہیں کر سکتے ہاں جس قدر وہ چاہتا ہے (اسی قدر معلوم کرا دیتا ہے) اس کی بادشاہی (اور علم) آسمان اور زمین سب پر حاوی ہے اور اسے ان کی حفاظت کچھ بھی دشوار نہیں وہ بڑا عالی رتبہ اور جلیل القدر ہے",
+   "hi": "ख़ुदा ही वो ज़ाते पाक है कि उसके सिवा कोई माबूद नहीं (वह) ज़िन्दा है (और) सारे जहान का संभालने वाला है उसको न ऊँघ आती है न नींद जो कुछ आसमानो में है और जो कुछ ज़मीन में है (गरज़ सब कुछ) उसी का है कौन ऐसा है जो बग़ैर उसकी इजाज़त के उसके पास किसी की सिफ़ारिश करे जो कुछ उनके सामने मौजूद है (वह) और जो कुछ उनके पीछे (हो चुका) है (खुदा सबको) जानता है और लोग उसके इल्म में से किसी चीज़ पर भी अहाता नहीं कर सकते मगर वह जिसे जितना चाहे (सिखा दे) उसकी कुर्सी सब आसमानॊं और ज़मीनों को घेरे हुये है और उन दोनों (आसमान व ज़मीन) की निगेहदाश्त उसपर कुछ भी मुश्किल नहीं और वह आलीशान बुजुर्ग़ मरतबा है",
+   "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+   "tl": "Allahu laaa ilaaha illaa Huwal Haiyul Qaiyoom; laa taakhuzuhoo sinatunw wa laa nawm; lahoo maa fissamaawaati wa maa fil ard; man zal lazee yashfa'u indahooo illaa bi-iznih; ya'lamu maa baina aydeehim wa mww khalfahum wa laa yuheetoona bishai'im min 'ilmihee illaa bimaa shaaa'; wasi'a Kursiyyuhus samaawaati wal arda wa laa ya'ooduho hifzuhumaa; wa Huwal Aliyyul 'Azeem",
+   "words": [
+    {
+     "ur": "اللہ تعالیٰ وہ ہے",
+     "en": "Allah ",
+     "tr": "al-lahu"
+    },
+    {
+     "ur": "نہیں",
+     "en": "(there is) no",
+     "tr": "lā"
+    },
+    {
+     "ur": "کوئی الہ",
+     "en": "God",
+     "tr": "ilāha"
+    },
+    {
+     "ur": "مگر",
+     "en": "except",
+     "tr": "illā"
+    },
+    {
+     "ur": "وہی",
+     "en": "Him",
+     "tr": "huwa"
+    },
+    {
+     "ur": "جو ہمیشہ سے۔ زندہ ہے",
+     "en": "the Ever-Living",
+     "tr": "l-ḥayu"
+    },
+    {
+     "ur": "جو ہمیشہ سے قائم ہے",
+     "en": "the Sustainer of all that exists",
+     "tr": "l-qayūmu"
+    },
+    {
+     "ur": "نہیں",
+     "en": "Not",
+     "tr": "lā"
+    },
+    {
+     "ur": "پکڑتی اس کو",
+     "en": "overtakes Him",
+     "tr": "takhudhuhu"
+    },
+    {
+     "ur": "اونگھ",
+     "en": "slumber",
+     "tr": "sinatun"
+    },
+    {
+     "ur": "اورنہ",
+     "en": "[and] not",
+     "tr": "walā"
+    },
+    {
+     "ur": "نیند",
+     "en": "sleep",
+     "tr": "nawmun"
+    },
+    {
+     "ur": "اس کے لیے ہے",
+     "en": "To Him (belongs)",
+     "tr": "lahu"
+    },
+    {
+     "ur": "جو",
+     "en": "what(ever)",
+     "tr": "mā"
+    },
+    {
+     "ur": "میں ہے",
+     "en": "(is) in",
+     "tr": "fī"
+    },
+    {
+     "ur": "آسمانوں",
+     "en": "the heavens",
+     "tr": "l-samāwāti"
+    },
+    {
+     "ur": "اور جو",
+     "en": "and what(ever)",
+     "tr": "wamā"
+    },
+    {
+     "ur": "میں ہے",
+     "en": "(is) in",
+     "tr": "fī"
+    },
+    {
+     "ur": "زمین",
+     "en": "the earth",
+     "tr": "l-arḍi"
+    },
+    {
+     "ur": "کون",
+     "en": "Who",
+     "tr": "man"
+    },
+    {
+     "ur": "(ہے) ایک",
+     "en": "(is) the one",
+     "tr": "dhā"
+    },
+    {
+     "ur": "وہ جو",
+     "en": "who",
+     "tr": "alladhī"
+    },
+    {
+     "ur": "سفارش کرے",
+     "en": "can intercede",
+     "tr": "yashfaʿu"
+    },
+    {
+     "ur": "اس کے پاس",
+     "en": "with Him",
+     "tr": "ʿindahu"
+    },
+    {
+     "ur": "مگر",
+     "en": "except",
+     "tr": "illā"
+    },
+    {
+     "ur": "اُس کی اجازت سے",
+     "en": "by His permission",
+     "tr": "bi-idh'nihi"
+    },
+    {
+     "ur": "وہ جانتا ہے",
+     "en": "He knows",
+     "tr": "yaʿlamu"
+    },
+    {
+     "ur": "جو",
+     "en": "what",
+     "tr": "mā"
+    },
+    {
+     "ur": "درمیان",
+     "en": "(is)",
+     "tr": "bayna"
+    },
+    {
+     "ur": "ان سے پہلے",
+     "en": "before them",
+     "tr": "aydīhim"
+    },
+    {
+     "ur": "اورجو",
+     "en": "and what",
+     "tr": "wamā"
+    },
+    {
+     "ur": "ان کے پیچھے ہے",
+     "en": "(is) behind them",
+     "tr": "khalfahum"
+    },
+    {
+     "ur": "اور  نہیں",
+     "en": "And not",
+     "tr": "walā"
+    },
+    {
+     "ur": "احاطہ کرسکتے ہیں",
+     "en": "they encompass",
+     "tr": "yuḥīṭūna"
+    },
+    {
+     "ur": "کچھ بھی",
+     "en": "anything",
+     "tr": "bishayin"
+    },
+    {
+     "ur": "میں سے",
+     "en": "of",
+     "tr": "min"
+    },
+    {
+     "ur": "اس کے علم",
+     "en": "His Knowledge",
+     "tr": "ʿil'mihi"
+    },
+    {
+     "ur": "مگر",
+     "en": "except",
+     "tr": "illā"
+    },
+    {
+     "ur": "ساتھ اس کے جو",
+     "en": "[of] what",
+     "tr": "bimā"
+    },
+    {
+     "ur": "وہ چاہے",
+     "en": "He willed",
+     "tr": "shāa"
+    },
+    {
+     "ur": "وسیع ہے",
+     "en": "Extends",
+     "tr": "wasiʿa"
+    },
+    {
+     "ur": "اس کی کرسی",
+     "en": "His Seat",
+     "tr": "kur'siyyuhu"
+    },
+    {
+     "ur": "آسمانوں پر",
+     "en": "(to) the heavens",
+     "tr": "l-samāwāti"
+    },
+    {
+     "ur": "اور زمین پر",
+     "en": "and the earth",
+     "tr": "wal-arḍa"
+    },
+    {
+     "ur": "اور نہیں",
+     "en": "And not",
+     "tr": "walā"
+    },
+    {
+     "ur": "تھکاتی اس کو",
+     "en": "tires Him",
+     "tr": "yaūduhu"
+    },
+    {
+     "ur": "ان دونوں کی حفاظت",
+     "en": "(the) guarding of both of them",
+     "tr": "ḥif'ẓuhumā"
+    },
+    {
+     "ur": "اور وہ",
+     "en": "And He",
+     "tr": "wahuwa"
+    },
+    {
+     "ur": "بلند ہے",
+     "en": "(is) the Most High",
+     "tr": "l-ʿaliyu"
+    },
+    {
+     "ur": "بہت بڑا",
+     "en": "the Most Great",
+     "tr": "l-ʿaẓīmu"
+    }
+   ]
+  },
+  {
+   "d": 43,
+   "s": 105,
+   "a": 1,
+   "ur": "کیا تم نے نہیں دیکھا کہ تمہارے پروردگار نے ہاتھی والوں کے ساتھ کیا کیا",
+   "hi": "ऐ रसूल क्या तुमने नहीं देखा कि तुम्हारे परवरदिगार ने हाथी वालों के साथ क्या किया",
+   "en": "Have you not considered, [O Muhammad], how your Lord dealt with the companions of the elephant?",
+   "tl": "Alam tara kaifa fa'ala rabbuka bi ashaabil feel",
+   "words": [
+    {
+     "ur": "کیا نہیں",
+     "en": "Have not",
+     "tr": "alam"
+    },
+    {
+     "ur": "تم نے دیکھا",
+     "en": "you seen",
+     "tr": "tara"
+    },
+    {
+     "ur": "کس طرح",
+     "en": "how",
+     "tr": "kayfa"
+    },
+    {
+     "ur": "کیا",
+     "en": "dealt",
+     "tr": "faʿala"
+    },
+    {
+     "ur": "تیرے رب نے",
+     "en": "your Lord",
+     "tr": "rabbuka"
+    },
+    {
+     "ur": "والوں کے ساتھ",
+     "en": "with (the) Companions",
+     "tr": "bi-aṣḥābi"
+    },
+    {
+     "ur": "ہاتھی (والوں کےساتھ)",
+     "en": "(of the) Elephant",
+     "tr": "l-fīli"
+    }
+   ]
+  },
+  {
+   "d": 44,
+   "s": 105,
+   "a": 2,
+   "ur": "کیا ان کا داؤں غلط نہیں کیا؟ (گیا)",
+   "hi": "क्या उसने उनकी तमाम तद्बीरें ग़लत नहीं कर दीं (ज़रूर)",
+   "en": "Did He not make their plan into misguidance?",
+   "tl": "Alam yaj'al kai dahum fee tad leel",
+   "words": [
+    {
+     "ur": "کیا نہیں",
+     "en": "Did not",
+     "tr": "alam"
+    },
+    {
+     "ur": "کردیا",
+     "en": "He make",
+     "tr": "yajʿal"
+    },
+    {
+     "ur": "ان کی چال کو",
+     "en": "their plan",
+     "tr": "kaydahum"
+    },
+    {
+     "ur": "میں",
+     "en": "go",
+     "tr": "fī"
+    },
+    {
+     "ur": "گمراہی میں (اکارت)",
+     "en": "astray",
+     "tr": "taḍlīlin"
+    }
+   ]
+  },
+  {
+   "d": 45,
+   "s": 105,
+   "a": 3,
+   "ur": "اور ان پر جھلڑ کے جھلڑ جانور بھیجے",
+   "hi": "और उन पर झुन्ड की झुन्ड चिड़ियाँ भेज दीं",
+   "en": "And He sent against them birds in flocks,",
+   "tl": "Wa arsala 'alaihim tairan abaabeel",
+   "words": [
+    {
+     "ur": "اور بھیجے",
+     "en": "And He sent",
+     "tr": "wa-arsala"
+    },
+    {
+     "ur": "ان پر",
+     "en": "against them",
+     "tr": "ʿalayhim"
+    },
+    {
+     "ur": "پرندے",
+     "en": "birds",
+     "tr": "ṭayran"
+    },
+    {
+     "ur": "جھنڈ کے جھنڈ",
+     "en": "(in) flocks",
+     "tr": "abābīla"
+    }
+   ]
+  },
+  {
+   "d": 46,
+   "s": 105,
+   "a": 4,
+   "ur": "جو ان پر کھنگر کی پتھریاں پھینکتے تھے",
+   "hi": "जो उन पर खरन्जों की कंकरियाँ फेकती थीं",
+   "en": "Striking them with stones of hard clay,",
+   "tl": "Tar meehim bi hi jaaratim min sij jeel",
+   "words": [
+    {
+     "ur": "پھینکتے تھے ان پر",
+     "en": "Striking them",
+     "tr": "tarmīhim"
+    },
+    {
+     "ur": "پتھر",
+     "en": "with stones",
+     "tr": "biḥijāratin"
+    },
+    {
+     "ur": "کے",
+     "en": "of",
+     "tr": "min"
+    },
+    {
+     "ur": "کنکر کی قسم کے",
+     "en": "baked clay",
+     "tr": "sijjīlin"
+    }
+   ]
+  },
+  {
+   "d": 47,
+   "s": 105,
+   "a": 5,
+   "ur": "تو ان کو ایسا کر دیا جیسے کھایا ہوا بھس",
+   "hi": "तो उन्हें चबाए हुए भूस की (तबाह) कर दिया",
+   "en": "And He made them like eaten straw.",
+   "tl": "Faja 'alahum ka'asfim m'akool",
+   "words": [
+    {
+     "ur": "تو کردیا ان کو",
+     "en": "Then He made them",
+     "tr": "fajaʿalahum"
+    },
+    {
+     "ur": "بھوسے کی طرح",
+     "en": "like straw",
+     "tr": "kaʿaṣfin"
+    },
+    {
+     "ur": "جو کھایا ہوا ہو",
+     "en": "eaten up",
+     "tr": "makūlin"
+    }
+   ]
+  },
+  {
+   "d": 48,
+   "s": 94,
+   "a": 1,
+   "ur": "(اے محمدﷺ) کیا ہم نے تمہارا سینہ کھول نہیں دیا؟ (بےشک کھول دیا)",
+   "hi": "(ऐ रसूल) क्या हमने तुम्हारा सीना इल्म से कुशादा नहीं कर दिया (जरूर किया)",
+   "en": "Did We not expand for you, [O Muhammad], your breast?",
+   "tl": "Alam nashrah laka sadrak",
+   "words": [
+    {
+     "ur": "کیا نہیں",
+     "en": "Have not",
+     "tr": "alam"
+    },
+    {
+     "ur": "ہم نے کھول دیا",
+     "en": "We expanded",
+     "tr": "nashraḥ"
+    },
+    {
+     "ur": "تیرے لئے",
+     "en": "for you",
+     "tr": "laka"
+    },
+    {
+     "ur": "سینہ تیرا",
+     "en": "your breast",
+     "tr": "ṣadraka"
+    }
+   ]
+  },
+  {
+   "d": 49,
+   "s": 94,
+   "a": 2,
+   "ur": "اور تم پر سے بوجھ بھی اتار دیا",
+   "hi": "और तुम पर से वह बोझ उतार दिया",
+   "en": "And We removed from you your burden",
+   "tl": "Wa wa d'ana 'anka wizrak",
+   "words": [
+    {
+     "ur": "اور اٹھالیا ہم نے",
+     "en": "And We removed",
+     "tr": "wawaḍaʿnā"
+    },
+    {
+     "ur": "تجھ سے",
+     "en": "from you",
+     "tr": "ʿanka"
+    },
+    {
+     "ur": "بوجھ تیرا",
+     "en": "your burden",
+     "tr": "wiz'raka"
+    }
+   ]
+  },
+  {
+   "d": 50,
+   "s": 94,
+   "a": 3,
+   "ur": "جس نے تمہاری پیٹھ توڑ رکھی تھی",
+   "hi": "जिसने तुम्हारी कमर तोड़ रखी थी",
+   "en": "Which had weighed upon your back",
+   "tl": "Allazee anqada zahrak",
+   "words": [
+    {
+     "ur": "وہ جس نے",
+     "en": "Which",
+     "tr": "alladhī"
+    },
+    {
+     "ur": "توڑ دی تھی",
+     "en": "weighed upon",
+     "tr": "anqaḍa"
+    },
+    {
+     "ur": "تیری کمر",
+     "en": "your back",
+     "tr": "ẓahraka"
+    }
+   ]
+  },
+  {
+   "d": 51,
+   "s": 94,
+   "a": 4,
+   "ur": "اور تمہارا ذکر بلند کیا",
+   "hi": "और तुम्हारा ज़िक्र भी बुलन्द कर दिया",
+   "en": "And raised high for you your repute.",
+   "tl": "Wa raf 'ana laka zikrak",
+   "words": [
+    {
+     "ur": "اور بلند کیا ہم نے",
+     "en": "And We raised high",
+     "tr": "warafaʿnā"
+    },
+    {
+     "ur": "تیرے لئے",
+     "en": "for you",
+     "tr": "laka"
+    },
+    {
+     "ur": "تیرا ذکر",
+     "en": "your reputation",
+     "tr": "dhik'raka"
+    }
+   ]
+  },
+  {
+   "d": 52,
+   "s": 94,
+   "a": 5,
+   "ur": "ہاں ہاں مشکل کے ساتھ آسانی بھی ہے",
+   "hi": "तो (हाँ) पस बेशक दुशवारी के साथ ही आसानी है",
+   "en": "For indeed, with hardship [will be] ease.",
+   "tl": "Fa inna ma'al usri yusra",
+   "words": [
+    {
+     "ur": "پس یقیناً",
+     "en": "So indeed",
+     "tr": "fa-inna"
+    },
+    {
+     "ur": "ساتھ",
+     "en": "with",
+     "tr": "maʿa"
+    },
+    {
+     "ur": "تنگی کے",
+     "en": "the hardship",
+     "tr": "l-ʿus'ri"
+    },
+    {
+     "ur": "آسانی ہے",
+     "en": "(is) ease",
+     "tr": "yus'ran"
+    }
+   ]
+  },
+  {
+   "d": 53,
+   "s": 94,
+   "a": 6,
+   "ur": "(اور) بے شک مشکل کے ساتھ آسانی ہے",
+   "hi": "यक़ीनन दुश्वारी के साथ आसानी है",
+   "en": "Indeed, with hardship [will be] ease.",
+   "tl": "Inna ma'al 'usri yusra",
+   "words": [
+    {
+     "ur": "بیشک",
+     "en": "Indeed",
+     "tr": "inna"
+    },
+    {
+     "ur": "ساتھ",
+     "en": "with",
+     "tr": "maʿa"
+    },
+    {
+     "ur": "تنگی کے",
+     "en": "the hardship",
+     "tr": "l-ʿus'ri"
+    },
+    {
+     "ur": "آسانی ہے",
+     "en": "(is) ease",
+     "tr": "yus'ran"
+    }
+   ]
+  },
+  {
+   "d": 54,
+   "s": 94,
+   "a": 7,
+   "ur": "تو جب فارغ ہوا کرو تو (عبادت میں) محنت کیا کرو",
+   "hi": "तो जब तुम फारिग़ हो जाओ तो मुक़र्रर कर दो",
+   "en": "So when you have finished [your duties], then stand up [for worship].",
+   "tl": "Fa iza faragh ta fansab",
+   "words": [
+    {
+     "ur": "پس جب",
+     "en": "So when",
+     "tr": "fa-idhā"
+    },
+    {
+     "ur": "تم فارغ ہوجاؤ",
+     "en": "you have finished",
+     "tr": "faraghta"
+    },
+    {
+     "ur": "تو محنت کرو/ کھڑے ہوجاؤ",
+     "en": "then labor hard",
+     "tr": "fa-inṣab"
+    }
+   ]
+  },
+  {
+   "d": 55,
+   "s": 94,
+   "a": 8,
+   "ur": "اور اپنے پروردگار کی طرف متوجہ ہو جایا کرو",
+   "hi": "और फिर अपने परवरदिगार की तरफ रग़बत करो",
+   "en": "And to your Lord direct [your] longing.",
+   "tl": "Wa ilaa rabbika far ghab",
+   "words": [
+    {
+     "ur": "اور  طرف",
+     "en": "And to",
+     "tr": "wa-ilā"
+    },
+    {
+     "ur": "اپنے رب کی",
+     "en": "your Lord",
+     "tr": "rabbika"
+    },
+    {
+     "ur": "پس راغب ہوجاؤ/ رغبت کرو",
+     "en": "turn your attention",
+     "tr": "fa-ir'ghab"
+    }
+   ]
+  },
+  {
+   "d": 56,
+   "s": 20,
+   "a": 25,
+   "ur": "کہا میرے پروردگار (اس کام کے لئے) میرا سینہ کھول دے",
+   "hi": "मूसा ने अर्ज़ की परवरदिगार (मैं जाता तो हूँ)",
+   "en": "[Moses] said, \"My Lord, expand for me my breast [with assurance]",
+   "tl": "Qaala Rabbish rah lee sadree",
+   "words": [
+    {
+     "ur": "کہا",
+     "en": "He said",
+     "tr": "qāla"
+    },
+    {
+     "ur": "اے میرے رب",
+     "en": "My Lord",
+     "tr": "rabbi"
+    },
+    {
+     "ur": "کھول دے",
+     "en": "Expand",
+     "tr": "ish'raḥ"
+    },
+    {
+     "ur": "میرے لیے",
+     "en": "for me",
+     "tr": "lī"
+    },
+    {
+     "ur": "میرا سینہ",
+     "en": "my breast",
+     "tr": "ṣadrī"
+    }
+   ]
+  },
+  {
+   "d": 57,
+   "s": 20,
+   "a": 26,
+   "ur": "اور میرا کام آسان کردے",
+   "hi": "मगर तू मेरे लिए मेरे सीने को कुशादा फरमा",
+   "en": "And ease for me my task",
+   "tl": "Wa yassir leee amree",
+   "words": [
+    {
+     "ur": "اور آسان کردے",
+     "en": "And ease",
+     "tr": "wayassir"
+    },
+    {
+     "ur": "میرے لیے",
+     "en": "for me",
+     "tr": "lī"
+    },
+    {
+     "ur": "کام میرا",
+     "en": "my task",
+     "tr": "amrī"
+    }
+   ]
+  },
+  {
+   "d": 58,
+   "s": 20,
+   "a": 27,
+   "ur": "اور میری زبان کی گرہ کھول دے",
+   "hi": "और दिलेर बना और मेरा काम मेरे लिए आसान कर दे और मेरी ज़बान से लुक़नत की गिरह खोल दे",
+   "en": "And untie the knot from my tongue",
+   "tl": "Wahlul 'uqdatam milli saanee",
+   "words": [
+    {
+     "ur": "اور کھول دے",
+     "en": "And untie",
+     "tr": "wa-uḥ'lul"
+    },
+    {
+     "ur": "گرہ",
+     "en": "(the) knot",
+     "tr": "ʿuq'datan"
+    },
+    {
+     "ur": "کی",
+     "en": "from",
+     "tr": "min"
+    },
+    {
+     "ur": "میری زبان کی",
+     "en": "my tongue",
+     "tr": "lisānī"
+    }
+   ]
+  },
+  {
+   "d": 59,
+   "s": 20,
+   "a": 28,
+   "ur": "تاکہ وہ بات سمجھ لیں",
+   "hi": "ताकि लोग मेरी बात अच्छी तरह समझें और",
+   "en": "That they may understand my speech.",
+   "tl": "Yafqahoo qawlee",
+   "words": [
+    {
+     "ur": "کہ وہ سمجھ جائیں",
+     "en": "That they may understand",
+     "tr": "yafqahū"
+    },
+    {
+     "ur": "میری بات کو",
+     "en": "my speech",
+     "tr": "qawlī"
+    }
+   ]
+  },
+  {
+   "d": 60,
+   "s": 2,
+   "a": 201,
+   "ur": "اور بعضے ایسے ہیں کہ دعا کرتے ہیں کہ پروردگار ہم کو دنیا میں بھی نعمت عطا فرما اور آخرت میں بھی نعمت بخشیو اور دوزخ کے عذاب سے محفوظ رکھیو",
+   "hi": "और बाज़ बन्दे ऐसे हैं कि जो दुआ करते हैं कि ऐ मेरे पालने वाले मुझे दुनिया में नेअमत दे और आख़िरत में सवाब दे और दोज़ख़ की बाग से बचा",
+   "en": "But among them is he who says, \"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.\"",
+   "tl": "Wa minhum mai yaqoolu rabbanaaa aatina fid dunyaa hasanatawn wa fil aakhirati hasanatanw wa qinaa azaaban Naar",
+   "words": [
+    {
+     "ur": "اور ان میں سے",
+     "en": "And from those",
+     "tr": "wamin'hum"
+    },
+    {
+     "ur": "کوئی",
+     "en": "who",
+     "tr": "man"
+    },
+    {
+     "ur": "کہتا ہے",
+     "en": "say",
+     "tr": "yaqūlu"
+    },
+    {
+     "ur": "اے ہمارے رب",
+     "en": "Our Lord",
+     "tr": "rabbanā"
+    },
+    {
+     "ur": "دے ہم کو",
+     "en": "Grant us",
+     "tr": "ātinā"
+    },
+    {
+     "ur": "میں",
+     "en": "in",
+     "tr": "fī"
+    },
+    {
+     "ur": "دنیا",
+     "en": "the world",
+     "tr": "l-dun'yā"
+    },
+    {
+     "ur": "بھلائی",
+     "en": "good",
+     "tr": "ḥasanatan"
+    },
+    {
+     "ur": "اور میں",
+     "en": "and in",
+     "tr": "wafī"
+    },
+    {
+     "ur": "آخرت",
+     "en": "the Hereafter",
+     "tr": "l-ākhirati"
+    },
+    {
+     "ur": "بھلائی",
+     "en": "good",
+     "tr": "ḥasanatan"
+    },
+    {
+     "ur": "اور تو بچا ہم کو",
+     "en": "and save us",
+     "tr": "waqinā"
+    },
+    {
+     "ur": "عذاب سے",
+     "en": "(from the) punishment",
+     "tr": "ʿadhāba"
+    },
+    {
+     "ur": "آگ کے",
+     "en": "(of) the Fire",
+     "tr": "l-nāri"
+    }
+   ]
+  }
+ ]
+}

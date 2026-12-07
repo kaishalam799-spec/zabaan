@@ -1,0 +1,31 @@
+/* Offline support: pages and data are network-first (so updates arrive); fonts, icons and audio cache-first. */
+"use strict";
+const CACHE = "zabaan-v1";
+const CORE = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
+  "data/lessons.json", "data/plan.json", "data/ayah.json", "fonts/NotoNaskhArabic.woff2", "fonts/NotoNastaliqUrdu.woff2"];
+
+self.addEventListener("install", (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", (e) => {
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener("fetch", (e) => {
+  const req = e.request;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;          // never touch third-party requests
+  if (req.headers.get("range")) return;                     // let audio range requests go straight to the network
+  const fresh = req.mode === "navigate" || /\.(json|html|js|css)$/.test(url.pathname) || url.pathname.endsWith("/");
+  if (fresh) {
+    e.respondWith(fetch(req).then((res) => {
+      if (res.ok && res.type === "basic") { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+      return res;
+    }).catch(() => caches.match(req, { ignoreSearch: true }).then((r) => r || caches.match("index.html"))));
+  } else {
+    e.respondWith(caches.match(req).then((r) => r || fetch(req).then((res) => {
+      if (res.ok && res.status === 200 && res.type === "basic") { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+      return res;
+    })));
+  }
+});

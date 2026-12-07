@@ -1,0 +1,362 @@
+=== LESSON a07 | A | Prepositions and "I have"
+> In, on, from, to, with: plus the Arabic way of saying "I have" (literally "with me").
+
+## Words
+فِي | fī | in
+عَلَى | ʿalā | on
+مِنْ | min | from
+إِلَى | ilā | to
+مَعَ | maʿa | with
+عِنْدَ | ʿinda | at, by (someone)
+تَحْتَ | taḥta | under
+فَوْقَ | fawqa | above
+بَيْنَ | bayna | between
+أَمَامَ | amāma | in front of
+وَرَاءَ | warāʾa | behind
+بِ | bi- | with, by (attached)
+
+## Learn
+**Arabic has no verb "to have".** It uses [[عِنْدَ]] ʿinda (at) + ending:
+- [[عِنْدِي]] ʿindī = I have · [[عِنْدَكَ]] ʿindaka = you have · [[عِنْدَهُ]] ʿindahu = he has
+- [[عِنْدِي سَيَّارَةٌ]] = I have a car. [[لَيْسَ عِنْدِي]] laysa ʿindī = I don't have.
+
+## Phrases
+الْكِتَابُ عَلَى الطَّاوِلَةِ. | al-kitābu ʿala ṭ-ṭāwila. | The book is on the table.
+أَنَا مِنَ الْهِنْدِ. | anā mina l-hind. | I am from India.
+أَذْهَبُ إِلَى الْجَامِعَةِ. | adhhabu ila l-jāmiʿa. | I go to the university.
+عِنْدِي سُؤَالٌ. | ʿindī suʾālun. | I have a question.
+هَلْ عِنْدَكَ وَقْتٌ؟ | hal ʿindaka waqtun? | Do you have time?
+
+## Grammar
+[[فِي]] + [[ال]] is read "fi l-": the vowel of al- drops after a vowel. [[فِي الْبَيْتِ]] fi l-bayt (in the house).
+
+## Read
+الْقِطَّةُ تَحْتَ السَّيَّارَةِ. | al-qiṭṭatu taḥta s-sayyāra. | The cat is under the car.
+
+## Quiz
+? [[عِنْدِي]] means
++ I have
+- with me (walking)
+- my house
+= ʿinda + -ī.
+? [[تَحْتَ]] means
+- above
++ under
+- behind
+= taḥta.
+? "I have a question"
++ [[عِنْدِي سُؤَالٌ]]
+- [[أَنَا سُؤَالٌ]]
+- [[سُؤَالِي]]
+= ʿindī suʾālun.
+? [[إِلَى]] means
+- from
++ to
+- in
+= ilā.
+? [[مَعَ]] means
++ with
+- between
+- on
+= maʿa.
+
+=== LESSON a08 | A | Adjectives and "the X of Y" (iḍāfa)
+> Describe things (a big house) and link nouns (the door of the house).
+
+## Learn
+**Adjectives come after the noun** and match it in gender and in "the":
+- [[بَيْتٌ كَبِيرٌ]] baytun kabīrun = a big house
+- [[الْبَيْتُ الْكَبِيرُ]] al-baytu l-kabīru = the big house
+- [[الْبَيْتُ كَبِيرٌ]] al-baytu kabīrun = the house **is** big (only the noun has al-: that makes a sentence)
+- [[سَيَّارَةٌ جَدِيدَةٌ]] = a new car (feminine adjective)
+
+**Iḍāfa ("of")**: put two nouns side by side; only the last can have al-:
+- [[بَابُ الْبَيْتِ]] bābu l-bayt = the door of the house
+- [[كِتَابُ الطَّالِبِ]] kitābu ṭ-ṭālib = the student's book
+Urdu got its izāfat idea from Persian, but this Arabic "of" works by word order.
+
+## Words
+كَبِير | kabīr | big
+صَغِير | ṣaghīr | small
+جَدِيد | jadīd | new
+قَدِيم | qadīm | old
+جَمِيل | jamīl | beautiful
+طَوِيل | ṭawīl | tall, long
+قَصِير | qaṣīr | short
+سَهْل | sahl | easy
+صَعْب | ṣaʿb | difficult
+حَارّ | ḥārr | hot
+بَارِد | bārid | cold
+
+## Phrases
+الْعَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ. | al-ʿarabiyyatu lughatun jamīlatun. | Arabic is a beautiful language.
+الْجَوُّ حَارٌّ الْيَوْمَ. | al-jawwu ḥārrun al-yawm. | The weather is hot today.
+مَدِينَةُ دِلْهِي كَبِيرَةٌ. | madīnatu dilhī kabīratun. | The city of Delhi is big.
+
+## Quiz
+? "A big house"
++ [[بَيْتٌ كَبِيرٌ]]
+- [[كَبِيرٌ بَيْتٌ]]
+- [[الْبَيْتُ كَبِيرٌ]]
+= The adjective follows the noun.
+? [[الْبَيْتُ كَبِيرٌ]] means
+- the big house
++ the house is big
+- a big house
+= Noun with al-, adjective without = a sentence.
+? [[بَابُ الْبَيْتِ]] means
++ the door of the house
+- the house door is open
+- a big door
+= Iḍāfa: noun + noun.
+? Opposite of [[سَهْل]]
+- [[جَدِيد]]
++ [[صَعْب]]
+- [[بَارِد]]
+= ṣaʿb = difficult.
+? "A new car" ([[سَيَّارَة]] f.)
+- [[سَيَّارَةٌ جَدِيدٌ]]
++ [[سَيَّارَةٌ جَدِيدَةٌ]]
+- [[جَدِيدَةٌ سَيَّارَةٌ]]
+= Feminine noun, feminine adjective.
+
+=== LESSON a09 | A | Past tense verbs
+> Arabic verbs change their ending for each person. Learn the past tense of one verb and you know them all.
+
+## Learn
+The basic verb form is "he did": [[كَتَبَ]] kataba (he wrote), [[دَرَسَ]] darasa (he studied), [[ذَهَبَ]] dhahaba (he went). Endings show who did it:
+
+- [[كَتَبْتُ]] katabtu = I wrote
+- [[كَتَبْتَ]] katabta = you (m.) wrote
+- [[كَتَبْتِ]] katabti = you (f.) wrote
+- [[كَتَبَ]] kataba = he wrote
+- [[كَتَبَتْ]] katabat = she wrote
+- [[كَتَبْنَا]] katabnā = we wrote
+- [[كَتَبْتُمْ]] katabtum = you (pl.) wrote
+- [[كَتَبُوا]] katabū = they wrote
+
+Word order is often **verb first**: [[ذَهَبَ الْوَلَدُ]] dhahaba l-waladu = the boy went.
+
+## Words
+كَتَبَ | kataba | he wrote
+ذَهَبَ | dhahaba | he went
+دَرَسَ | darasa | he studied
+أَكَلَ | akala | he ate
+شَرِبَ | shariba | he drank
+جَلَسَ | jalasa | he sat
+فَتَحَ | fataḥa | he opened
+سَمِعَ | samiʿa | he heard
+أَمْسِ | ams | yesterday
+
+## Phrases
+ذَهَبْتُ إِلَى السُّوقِ أَمْسِ. | dhahabtu ila s-sūqi ams. | I went to the market yesterday.
+مَاذَا أَكَلْتَ؟ | mādhā akalta? | What did you eat?
+شَرِبْنَا الشَّايَ. | sharibnā sh-shāy. | We drank tea.
+دَرَسَتْ أُخْتِي الطِّبَّ. | darasat ukhtī ṭ-ṭibb. | My sister studied medicine.
+
+## Quiz
+? [[كَتَبْتُ]] means
++ I wrote
+- you wrote
+- she wrote
+= -tu = I.
+? "She went"
+- [[ذَهَبَ]]
++ [[ذَهَبَتْ]]
+- [[ذَهَبْتُ]]
+= -at = she.
+? [[كَتَبُوا]] means
+- we wrote
++ they wrote
+- you wrote
+= -ū = they.
+? [[أَمْسِ]] means
++ yesterday
+- today
+- tomorrow
+= ams.
+? "We drank"
++ [[شَرِبْنَا]]
+- [[شَرِبُوا]]
+- [[شَرِبْتُمْ]]
+= -nā = we.
+
+=== LESSON a10 | A | Present tense verbs
+> The present tense adds letters at the front. Then you can say what you do every day.
+
+## Learn
+Present tense = prefix + root + (ending). For [[كَتَبَ]] the present stem is -ktub-:
+- [[أَكْتُبُ]] aktubu = I write
+- [[تَكْتُبُ]] taktubu = you (m.) write / she writes
+- [[تَكْتُبِينَ]] taktubīna = you (f.) write
+- [[يَكْتُبُ]] yaktubu = he writes
+- [[نَكْتُبُ]] naktubu = we write
+- [[يَكْتُبُونَ]] yaktubūna = they write
+Prefixes to remember: **a-** I, **ta-** you/she, **ya-** he, **na-** we.
+
+The middle vowel varies per verb and is learned with it: [[يَذْهَبُ]] yadhhabu, [[يَدْرُسُ]] yadrusu, [[يَجْلِسُ]] yajlisu.
+
+## Words
+يَكْتُبُ | yaktubu | he writes
+يَذْهَبُ | yadhhabu | he goes
+يَدْرُسُ | yadrusu | he studies
+يَأْكُلُ | yaʾkulu | he eats
+يَشْرَبُ | yashrabu | he drinks
+يَعْمَلُ | yaʿmalu | he works
+يَسْكُنُ | yaskunu | he lives (resides)
+يَتَكَلَّمُ | yatakallamu | he speaks
+كُلَّ يَوْمٍ | kulla yawmin | every day
+
+## Phrases
+أَدْرُسُ الْعَرَبِيَّةَ كُلَّ يَوْمٍ. | adrusu l-ʿarabiyyata kulla yawm. | I study Arabic every day.
+أَيْنَ تَسْكُنُ؟ | ayna taskunu? | Where do you live?
+أَسْكُنُ فِي بُهُوبَال. | askunu fī bhūpāl. | I live in Bhopal.
+هَلْ تَتَكَلَّمُ الْعَرَبِيَّةَ؟ | hal tatakallamu l-ʿarabiyya? | Do you speak Arabic?
+قَلِيلًا. | qalīlan. | A little.
+
+## Quiz
+? [[أَكْتُبُ]] means
++ I write
+- he writes
+- we write
+= a- = I.
+? "He goes"
+- [[أَذْهَبُ]]
++ [[يَذْهَبُ]]
+- [[نَذْهَبُ]]
+= ya- = he.
+? [[نَدْرُسُ]] means
+- they study
++ we study
+- you study
+= na- = we.
+? [[أَيْنَ تَسْكُنُ؟]] means
++ Where do you live?
+- Where do you work?
+- Where are you going?
+= sakana = to reside.
+? [[قَلِيلًا]] means
++ a little
+- a lot
+- never
+= qalīlan.
+
+=== LESSON a11 | A | Asking questions
+> With these question words you can keep any conversation going.
+
+## Words
+مَا | mā | what (before nouns)
+مَاذَا | mādhā | what (before verbs)
+مَنْ | man | who
+أَيْنَ | ayna | where
+مَتَى | matā | when
+كَيْفَ | kayfa | how
+كَمْ | kam | how many
+لِمَاذَا | limādhā | why
+هَلْ | hal | yes/no question marker
+أَيّ | ayy | which
+
+## Learn
+[[هَلْ]] hal turns a statement into a yes/no question, like Urdu [[ur:کیا]]: [[أَنْتَ طَالِبٌ]] you are a student → [[هَلْ أَنْتَ طَالِبٌ؟]] are you a student?
+
+Arabic writes the question mark mirrored: [[؟]], and the comma [[،]].
+
+## Phrases
+مَا هٰذَا؟ | mā hādhā? | What is this?
+مَاذَا تَفْعَلُ؟ | mādhā tafʿalu? | What are you doing?
+مَنْ هٰذَا؟ | man hādhā? | Who is this?
+أَيْنَ الْحَمَّامُ؟ | ayna l-ḥammām? | Where is the bathroom?
+مَتَى تَبْدَأُ الْمُحَاضَرَةُ؟ | matā tabdaʾu l-muḥāḍara? | When does the lecture start?
+لِمَاذَا تَدْرُسُ الْعَرَبِيَّةَ؟ | limādhā tadrusu l-ʿarabiyya? | Why do you study Arabic?
+هَلْ أَنْتَ جَائِعٌ؟ | hal anta jāʾiʿun? | Are you hungry?
+
+## Quiz
+? [[مَتَى]] means
+- where
++ when
+- how
+= matā.
+? Yes/no questions start with
++ [[هَلْ]]
+- [[مَا]]
+- [[مَنْ]]
+= hal.
+? [[لِمَاذَا]] means
++ why
+- what
+- which
+= limādhā.
+? "What are you doing?"
+- [[مَا هٰذَا؟]]
++ [[مَاذَا تَفْعَلُ؟]]
+- [[مَنْ أَنْتَ؟]]
+= mādhā is used before verbs.
+? [[كَمْ]] means
+- who
++ how many
+- where
+= kam.
+
+=== LESSON a12 | A | Food and shopping
+> Order in a restaurant and buy things in a market (sūq).
+
+## Words
+طَعَام | ṭaʿām | food
+مَاء | māʾ | water
+خُبْز | khubz | bread
+أَرُزّ | aruzz | rice
+لَحْم | laḥm | meat
+دَجَاج | dajāj | chicken
+سَمَك | samak | fish
+فَاكِهَة | fākiha | fruit
+شَاي | shāy | tea
+قَهْوَة | qahwa | coffee
+حَلِيب | ḥalīb | milk
+سُوق | sūq | market
+مَطْعَم | maṭʿam | restaurant
+غَالٍ | ghālin | expensive
+رَخِيص | rakhīṣ | cheap
+
+## Phrases
+أُرِيدُ كُوبَ شَايٍ مِنْ فَضْلِكَ. | urīdu kūba shāyin min faḍlik. | I want a cup of tea, please.
+مِنْ فَضْلِكَ | min faḍlik | please
+الْحِسَابُ مِنْ فَضْلِكَ. | al-ḥisābu min faḍlik. | The bill, please.
+أَنَا جَائِعٌ. | anā jāʾiʿun. | I am hungry.
+هٰذَا غَالٍ جِدًّا! | hādhā ghālin jiddan! | This is very expensive!
+الطَّعَامُ لَذِيذٌ. | aṭ-ṭaʿāmu ladhīdhun. | The food is delicious.
+
+## Dialogue
+Waiter: مَاذَا تُرِيدُ؟ | mādhā turīdu? | What would you like?
+Customer: أُرِيدُ دَجَاجًا وَأَرُزًّا. | urīdu dajājan wa-aruzzan. | I'd like chicken and rice.
+Waiter: وَمَاذَا تَشْرَبُ؟ | wa-mādhā tashrabu? | And to drink?
+Customer: مَاءً، شُكْرًا. | māʾan, shukran. | Water, thanks.
+
+## Learn
+[[أُرِيدُ]] urīdu = I want: the most useful verb for a traveller. [[تُرِيدُ]] turīdu = you want.
+
+## Quiz
+? [[مِنْ فَضْلِكَ]] means
++ please
+- thank you
+- excuse me
+= min faḍlik.
+? [[خُبْز]] means
+- rice
++ bread
+- meat
+= khubz.
+? "I want tea"
++ [[أُرِيدُ شَايًا]]
+- [[عِنْدِي شَايٌ]]
+- [[أَشْرَبُ شَايًا أَمْسِ]]
+= urīdu = I want.
+? [[رَخِيص]] means
+- expensive
++ cheap
+- delicious
+= rakhīṣ.
+? [[مَطْعَم]] means
++ restaurant
+- market
+- kitchen
+= maṭʿam: place of eating (ṭaʿām).

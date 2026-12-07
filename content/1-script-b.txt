@@ -1,0 +1,404 @@
+=== LESSON s07 | S | ه و ي + ة ء: the alphabet complete
+> With these letters you know all 28 Arabic letters. From today you can sound out any Arabic word.
+
+## Learn
+- [[ه]] hā = soft h (ह). Its shape changes the most: [[ه]] alone, [[هـ]] at the start, a small figure-8 in the middle, and a little loop at the end.
+- [[و]] wāw = w / v (व), and also the long vowels ū and ō. Non-joiner. It is also the Arabic word for "and" ([[و]] wa).
+- [[ي]] yā = y (य), and also the long vowels ī and ē. Two dots below.
+
+Two extra signs:
+- [[ة]] tā marbūṭa: a [[ه]] with two dots, found **only at the end** of Arabic words. It marks most feminine words: [[ar:مدرسة]] madrasa (school). Read it as "a" at a pause, "at" when joined to the next word.
+- [[ء]] hamza: a glottal stop, the little catch in "uh-oh". It sits alone or on a "seat": [[أ إ ؤ ئ]].
+
+**Urdu note.** Urdu writes the h letter as [[ur:ہ]] (gol he) and the y letter as [[ur:ی]] (no dots at the end) or [[ur:ے]] (baṛī ye, "ē"). You meet these on day 10.
+
+**The six non-joiners, complete:** [[ا د ذ ر ز و]].
+
+## Letters
+ه | hā | h (soft) | ह | Many shapes. Urdu style: [[ur:ہ]].
+و | wāw | w / v, ū, ō | व / ऊ / ओ | Non-joiner. Also "and".
+ي | yā | y, ī, ē | य / ई / ए | 2 dots below. Urdu: [[ur:ی]].
+ة | tā marbūṭa | a / at (end of word) | -आ / -अत | Feminine ending in Arabic.
+ء | hamza | glottal stop | ' | Sits on [[أ ؤ ئ]] or alone.
+
+## Words
+ar:بيت | bayt | house (Arabic)
+ar:ولد | walad | boy
+ar:مدرسة | madrasa | school
+ar:هو | huwa | he
+ar:هي | hiya | she
+ur:وقت | waqt | time · वक़्त
+
+## Read
+يوم | yawm | day (Arabic)
+نور | nūr | light (नूर)
+دين | dīn | religion, faith (दीन)
+وطن | watan | homeland (वतन)
+سؤال | suʾāl / sawāl | question (सवाल)
+مدينة | madīna | city
+
+## Tip
+Today write the **whole Arabic alphabet** in order on one page: [[ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي]]. Say each name. Keep this page; you will check it on day 59.
+
+## Quiz
+? What does [[ة]] usually mark?
+- Plural
++ A feminine word
+- A question
+= tā marbūṭa ends most feminine nouns: [[ar:مدرسة]].
+? [[و]] can be
+- only w
++ w, ū or ō, and also "and"
+- only ū
+= wāw is a consonant, a long vowel and the word "and".
+? Which is the full list of non-joiners?
++ [[ا د ذ ر ز و]]
+- [[ا ب ت ث]]
+- [[ل م ن ه]]
+= Six letters never join forward.
+? [[ar:بيت]] (Arabic) means
+- boy
++ house
+- day
+= bayt = house.
+? [[ء]] hamza is
+- a vowel mark
++ a glottal stop
+- a kind of h
+= The short catch in "uh-oh".
+? How many letters in the Arabic alphabet?
+- 26
++ 28
+- 36
+= 28 letters; Urdu adds about 10 more.
+
+=== LESSON s08 | S | Short vowels: zabar, zer, pesh, jazm, shadda
+> The small marks above and below letters tell you the exact pronunciation. Children's books and the Quran use them everywhere.
+
+## Learn
+Short vowels are small marks. Arabic and Urdu names:
+- **Fatha / zabar** [[بَ]]: a slash **above** = a (ब). [[بَ]] ba
+- **Kasra / zer** [[بِ]]: a slash **below** = i (बि). [[بِ]] bi
+- **Damma / pesh** [[بُ]]: a small wāw **above** = u (बु). [[بُ]] bu
+- **Sukun / jazm** [[بْ]]: a small circle = **no vowel** (like the halant ्). [[بَبْ]] bab
+- **Shadda / tashdīd** [[بّ]]: a small "w" = the letter is **doubled** (like द्द). [[ar:حُبّ]] ḥubb
+
+Every consonant in a fully marked word has one of these marks. Read syllable by syllable, right to left:
+[[كَتَبَ]] = ka + ta + ba = **kataba** (he wrote)
+
+Without marks, [[كتب]] could be kataba (he wrote), kutub (books) or kutiba (it was written). Native readers know from context; learners use the marks.
+
+## Words
+ar:كَتَبَ | kataba | he wrote
+ar:كُتُب | kutub | books
+ar:دَرْس | dars | lesson
+ar:حُبّ | ḥubb | love
+ar:قَلَم | qalam | pen
+ar:مُعَلِّم | muʿallim | teacher (male)
+
+## Read
+بِنْت | bint | girl, daughter
+مِن | min | from
+عَمَل | ʿamal | work, deed
+جَمَل | jamal | camel
+سَمَك | samak | fish
+مُدَرِّس | mudarris | teacher
+
+## Tip
+Cover the meanings and read each **Read** word only from its marks. Say each syllable separately, then join them: mu-dar-ris.
+
+## Quiz
+? Which mark is "zer / kasra" (i)?
+- A slash above
++ A slash below
+- A small wāw above
+= Kasra/zer sits below the letter: [[بِ]] bi.
+? What does a shadda [[ّ]] do?
+- Removes the vowel
++ Doubles the letter
+- Makes it long
+= [[ar:حُبّ]] ḥubb: the b is doubled.
+? Read [[كَتَبَ]]
++ kataba
+- kutub
+- kitāb
+= Three fathas: ka-ta-ba.
+? Sukun / jazm means
+- a long vowel
++ no vowel after the letter
+- an n sound
+= Like the Hindi halant: [[دَرْس]] dar-s.
+? [[بُ]] is read
+- ba
+- bi
++ bu
+= Damma / pesh = u.
+
+=== LESSON s09 | S | Long vowels, tanwīn, "al-" and sun letters
+> These rules let you read real Arabic text: almost every noun has "al-" or tanwīn.
+
+## Learn
+**Long vowels** use letters you already know:
+- a + [[ا]] = ā: [[بَا]] bā
+- i + [[ي]] = ī: [[بِي]] bī
+- u + [[و]] = ū: [[بُو]] bū
+- [[آ]] alif madda = ā at the start of a word: [[ar:آمِين]] āmīn
+
+**Tanwīn (nunation)**: a doubled vowel mark adds -n. It marks an indefinite noun ("a book").
+- [[ً]] -an: [[كِتَابًا]] kitāban (usually with an extra alif)
+- [[ٍ]] -in: [[كِتَابٍ]] kitābin
+- [[ٌ]] -un: [[كِتَابٌ]] kitābun = "a book"
+
+**The article [[ال]] al- = "the"**, joined to the word: [[ar:الْكِتَاب]] al-kitāb = the book.
+- **Moon letters** (14): the l is pronounced: al-qamar [[ar:الْقَمَر]] (the moon).
+- **Sun letters** (14): the l **disappears** and the next letter doubles: [[ar:الشَّمْس]] ash-shams (the sun), not al-shams. Sun letters are those made with the tip of the tongue: [[ت ث د ذ ر ز س ش ص ض ط ظ ل ن]].
+
+Urdu uses this too in Arabic phrases: [[ur:فی الحال]] fil-hāl (right now), [[ur:بالکل]] bilkul (completely).
+
+## Words
+ar:الشَّمْس | ash-shams | the sun
+ar:الْقَمَر | al-qamar | the moon
+ar:كِتَابٌ | kitābun | a book
+ar:النُّور | an-nūr | the light
+ar:الْبَيْت | al-bayt | the house
+ar:آمِين | āmīn | amen
+
+## Read
+الرَّجُل | ar-rajul | the man
+الْوَلَد | al-walad | the boy
+السَّلَام | as-salām | the peace
+الدَّرْس | ad-dars | the lesson
+الْبِنْت | al-bint | the girl
+
+## Tip
+Hold up your hand: for each word with [[ال]], ask "does the tongue tip make the next letter?" If yes, it is a sun letter: drop the l and double the letter.
+
+## Quiz
+? How is [[الشَّمْس]] read?
+- al-shams
++ ash-shams
+- a-shams
+= [[ش]] is a sun letter, so the l assimilates: ash-shams.
+? [[كِتَابٌ]] means
++ a book
+- the book
+- books
+= Tanwīn -un marks an indefinite noun.
+? Which is a moon letter?
+- [[ر]]
+- [[س]]
++ [[ق]]
+= [[ق]] is made at the back of the mouth: al-qamar.
+? How is long ī written?
+- [[ا]]
++ kasra + [[ي]]
+- [[و]]
+= [[بِي]] bī.
+? [[ال]] means
+- a / an
++ the
+- and
+= The definite article al-.
+
+=== LESSON s10 | S | Urdu's extra letters: پ ٹ چ ڈ ڑ ژ گ ں ے
+> These letters carry the Hindi sounds Arabic lacks. Learn them and you can read Urdu words you already speak.
+
+## Learn
+Urdu adds letters by putting extra dots or a small [[ur:ط]] (the "ṭoy") on Arabic shapes:
+- [[ur:پ]] pe: [[ب]] with 3 dots below = p (प)
+- [[ur:ٹ]] ṭe: [[ت]] with a small [[ط]] above = ṭ (ट, retroflex)
+- [[ur:چ]] che: [[ج]] with 3 dots = ch (च)
+- [[ur:ڈ]] ḍāl: [[د]] with [[ط]] above = ḍ (ड)
+- [[ur:ڑ]] ṛe: [[ر]] with [[ط]] above = ṛ (ड़)
+- [[ur:ژ]] zhe: [[ز]] with 3 dots = zh (झ़, as in "television"); rare
+- [[ur:گ]] gāf: [[ur:ک]] with an extra stroke on top = g (ग)
+- [[ur:ں]] nūn ghunna: [[ن]] **without** its dot, only at a word's end = nasal sound (ँ). [[ur:میں]] maiñ
+- [[ur:ے]] baṛī ye: the "big ye" with a tail to the left, only at a word's end = ē / ai (ए/ऐ). [[ur:ہے]] hai
+
+Rule of thumb: **the small ṭoy means retroflex** (ट ड ड़), **three dots mean a new sound** (प, च, [[ur:ژ]]).
+
+Urdu also uses its own [[ur:ہ]] (gol he), [[ur:ک]] and [[ur:ی]] (choṭī ye, ī) shapes.
+
+## Letters: ur
+پ | pe | p | प | 3 dots below.
+ٹ | ṭe | ṭ | ट | Small [[ط]] above.
+چ | che | ch | च | 3 dots below the cup.
+ڈ | ḍāl | ḍ | ड | Non-joiner, small [[ط]] above.
+ڑ | ṛe | ṛ | ड़ | Non-joiner, never starts a word.
+ژ | zhe | zh | झ़ | Non-joiner, rare.
+گ | gāf | g | ग | Two strokes on top.
+ں | nūn ghunna | nasal ñ | ँ | Only at word end, no dot.
+ے | baṛī ye | ē / ai | ए / ऐ | Only at word end.
+
+## Words: ur
+پانی | pānī | water · पानी
+ٹوپی | ṭopī | cap · टोपी
+چائے | chāy | tea · चाय
+ڈاک | ḍāk | post, mail · डाक
+بڑا | baṛā | big · बड़ा
+گھر | ghar | house · घर
+میں | maiñ | I · मैं
+ہے | hai | is · है
+
+## Read: ur
+پاکستان | pākistān | Pakistan
+ہندوستان | hindūstān | India
+لڑکا | laṛkā | boy (लड़का)
+لڑکی | laṛkī | girl (लड़की)
+گاڑی | gāṛī | car, train (गाड़ी)
+نہیں | nahīñ | no, not (नहीं)
+
+## Tip
+You speak these words every day. Take five Hindi words you use (पीना, ठीक, चलो, डर, गाना) and try writing them in Urdu script. Check: [[ur:پینا]] [[ur:ٹھیک]] [[ur:چلو]] [[ur:ڈر]] [[ur:گانا]].
+
+## Quiz
+? Which letter is p?
++ [[ur:پ]]
+- [[ب]]
+- [[ur:ٹ]]
+= [[ur:پ]] = [[ب]] shape with 3 dots below.
+? A small [[ط]] above a letter in Urdu means
+- a long vowel
++ a retroflex sound (ट ड ड़)
+- a doubled letter
+= [[ur:ٹ ڈ ڑ]] are ट ड ड़.
+? [[ur:ں]] (nūn without dot) makes
+- n
++ a nasal sound like ँ
+- ng
+= nūn ghunna: [[ur:میں]] maiñ, [[ur:نہیں]] nahīñ.
+? [[ur:گھر]] means
+- water
++ house
+- cap
+= ghar = घर.
+? [[ur:ے]] is used
+- at the start of words
++ only at the end of words
+- anywhere
+= baṛī ye: [[ur:ہے]] hai, [[ur:چائے]] chāy.
+
+=== LESSON s11 | S | Urdu do-chashmī he, vowels and izāfat
+> Hindi's aspirated sounds (भ, फ, थ, घ…) are written with one special letter: ھ.
+
+## Learn
+**Do-chashmī he [[ur:ھ]]** ("two-eyed h") follows a letter to make it **aspirated**:
+[[ur:بھ]] bh · [[ur:پھ]] ph · [[ur:تھ]] th · [[ur:ٹھ]] ṭh · [[ur:جھ]] jh · [[ur:چھ]] chh · [[ur:دھ]] dh · [[ur:ڈھ]] ḍh · [[ur:کھ]] kh · [[ur:گھ]] gh
+
+Use [[ur:ھ]] only for aspiration. The ordinary h is [[ur:ہ]] (gol he): [[ur:ہم]] ham.
+
+**Vowels in Urdu spelling** (marks are usually left out):
+- [[ur:ا]] = ā · [[ur:و]] = ū, ō, au · [[ur:ی]] = ī · [[ur:ے]] = ē, ai
+- [[ur:کو]] ko, [[ur:بولو]] bolo, [[ur:کون]] kaun · [[ur:تیر]] tīr, [[ur:تیرا]] terā, [[ur:ہے]] hai
+
+**Izāfat (of-link)**: a short -e- that joins two Persian words: [[ur:شیرِ پنجاب]] sher-e-panjāb (lion of Punjab). It is written as a zer under the first word, or as [[ur:ۂ]] / [[ur:ئے]] after vowels.
+**-o- (and)**: [[ur:امن و امان]] aman-o-amān (peace and order).
+
+## Words: ur
+بھائی | bhāī | brother · भाई
+پھول | phūl | flower · फूल
+ٹھیک | ṭhīk | fine, okay · ठीक
+کھانا | khānā | food; to eat · खाना
+دودھ | dūdh | milk · दूध
+اچھا | achchhā | good · अच्छा
+مجھے | mujhe | to me · मुझे
+گھنٹہ | ghanṭa | hour · घंटा
+
+## Read: ur
+ہاتھ | hāth | hand (हाथ)
+بھوک | bhūk | hunger (भूख)
+پھر | phir | again, then (फिर)
+سمجھ | samajh | understanding (समझ)
+جشنِ آزادی | jashn-e-āzādī | Independence celebration
+
+## Tip
+Read slowly, and whenever you see [[ur:ھ]], go back one letter and add a breath of air to it.
+
+## Quiz
+? What does [[ur:ھ]] (do-chashmī he) do?
+- makes a nasal sound
++ makes the letter before it aspirated
+- doubles the letter
+= [[ur:ب]] + [[ur:ھ]] = bh (भ).
+? How is "घर" written?
++ [[ur:گھر]]
+- [[ur:گہر]]
+- [[ur:کھر]]
+= g + do-chashmī he = gh: [[ur:گھر]].
+? [[ur:دودھ]] means
+- hand
++ milk
+- flower
+= dūdh = दूध.
+? [[ur:شیرِ پنجاب]] uses
+- a plural
++ izāfat, the "of" link
+- tanwīn
+= sher-e-panjāb = lion of Punjab.
+? [[ur:کھانا]] is
+- gānā
++ khānā
+- ghanā
+= k + ھ = kh: खाना.
+
+=== LESSON s12 | S | Reading Nastaliq, numbers and your name
+> Last script lesson: read real Urdu print, write numbers and write your own name.
+
+## Learn
+**Nastaliq** (Urdu print) differs from **Naskh** (Arabic print):
+- Words **slope down from right to left**, then the next word starts high again.
+- Letters stack: in a long word the start sits above the end.
+- Dots may sit far from their letter. Read the shape first, then match dots.
+In Settings you can switch the Urdu font between Nastaliq and Naskh; practise both.
+
+**Numbers** are written **left to right**, even inside right-to-left text.
+- Arabic-Indic: [[ar:٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩]]
+- Urdu (Eastern) style: [[ur:۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹]]
+- [[ar:٢٠٢٦]] = 2026. Many Urdu and Arabic texts today also use 0–9.
+
+**Your name**: write it by sound. Pavan = [[ur:پَون]] pavan. Rahul = [[ur:راہُل]]. Priya = [[ur:پریا]]. Short vowels are left out, long vowels use [[ا و ی]].
+
+## Words: ur
+اردو | urdū | Urdu · उर्दू
+عربی | arabī | Arabic (the language) · अरबी
+زبان | zabān | language · ज़बान
+کتاب | kitāb | book · किताब
+لفظ | lafz | word · लफ़्ज़
+حرف | harf | letter of the alphabet · हर्फ़
+
+## Read: ur
+میرا نام | merā nām | my name
+خوش آمدید | khush āmdīd | welcome
+شکریہ | shukriya | thank you
+اردو زبان | urdū zabān | the Urdu language
+پڑھنا لکھنا | paṛhnā likhnā | reading and writing
+
+## Tip
+Write your full name and your parents' names in Urdu script on the first page of your notebook. Then write today's date with Urdu digits.
+
+## Quiz
+? Numbers in Urdu and Arabic are written
+- right to left
++ left to right
+- top to bottom
+= Only the digits run left to right.
+? What is [[ar:٥]]?
+- 0
++ 5
+- 6
+= [[ar:٥]] is 5; [[ar:٠]] is 0.
+? Nastaliq words
++ slope down from right to left
+- sit on a flat line
+- are written vertically
+= Nastaliq hangs diagonally; Naskh sits on a flat baseline.
+? [[ur:زبان]] means
+- book
++ language
+- word
+= zabān = language. This app is named after it.
+? [[ur:شکریہ]] means
+- welcome
++ thank you
+- my name
+= shukriya.

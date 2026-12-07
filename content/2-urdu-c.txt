@@ -1,0 +1,349 @@
+=== LESSON u13 | U | Persian and Arabic words in Urdu: plurals and patterns
+> This is where Urdu goes beyond Hindi. Learn the patterns and hundreds of words become clear.
+
+## Learn
+Formal Urdu borrows many words with their **Arabic or Persian plurals**:
+- Persian plural [[ان]] -ān for people: [[بزرگ]] buzurg → [[بزرگان]] buzurgān (elders), [[دوست]] → [[دوستان]] dostān (friends).
+- Arabic plural [[ات]] -āt: [[خیال]] khayāl → [[خیالات]] khayālāt (thoughts), [[سوال]] → [[سوالات]] (questions), [[معلومات]] (information).
+- Arabic "broken" plurals (the inside of the word changes): [[حکم]] hukm → [[احکام]] ahkām (orders), [[خبر]] khabar → [[اخبار]] akhbār (news, newspaper), [[شخص]] shakhs → [[اشخاص]] ashkhās (persons), [[طالب]] tālib → [[طلبا]] talaba (students).
+
+Arabic roots: words sharing three consonants share a meaning. **ʿ-L-M** (knowledge): [[علم]] ilm (knowledge), [[عالم]] ālim (scholar), [[معلوم]] mālūm (known), [[تعلیم]] tālīm (education). You will meet roots again in Arabic lesson a06.
+
+## Words
+خیال | khayāl | thought · ख़याल
+خیالات | khayālāt | thoughts · ख़यालात
+سوالات | sawālāt | questions · सवालात
+اخبار | akhbār | newspaper · अख़बार
+علم | ilm | knowledge · इल्म
+عالم | ālim | scholar · आलिम
+تعلیم | tālīm | education · तालीम
+معلوم | mālūm | known · मालूम
+حالات | hālāt | conditions · हालात
+مسائل | masāil | problems · मसाइल
+
+## Phrases
+مجھے معلوم نہیں۔ | mujhe mālūm nahīñ. | I don't know.
+آج کا اخبار کہاں ہے؟ | āj kā akhbār kahāñ hai? | Where is today's newspaper?
+آپ کے خیالات بہت اچھے ہیں۔ | āp ke khayālāt bahut achchhe haiñ. | Your ideas are very good.
+تعلیم سب کا حق ہے۔ | tālīm sab kā haq hai. | Education is everyone's right.
+
+## Read
+ملک کے حالات | mulk ke hālāt | the country's conditions
+طلبا کے مسائل | talaba ke masāil | students' problems
+
+## Quiz
+? Plural of [[خیال]]
++ [[خیالات]]
+- [[خیالان]]
+- [[اخیال]]
+= Arabic -āt plural.
+? [[اخبار]] means
+- letters
++ newspaper
+- questions
+= akhbār, originally the plural of khabar.
+? [[تعلیم]] shares its root with
++ [[علم]]
+- [[عمر]]
+- [[عرض]]
+= Root ʿ-L-M, knowledge.
+? [[مجھے معلوم نہیں]] means
+- I don't want
++ I don't know
+- I am not well
+= mālūm = known.
+? [[مسائل]] means
+- conditions
++ problems
+- thoughts
+= masāil, plural of masla.
+
+=== LESSON u14 | U | Polite and formal Urdu (adab)
+> Urdu is famous for its courtesy. A few words make you sound cultured.
+
+## Learn
+Urdu politeness (adab/tehzīb) uses special verbs and phrases:
+- [[تشریف]] tashrīf: [[تشریف رکھیے]] tashrīf rakhiye (please be seated), [[تشریف لائیے]] tashrīf lāiye (please come in).
+- [[فرمائیے]] farmāiye: "please say / order" (how may I help).
+- [[ارشاد]] irshād: "please say" (also cheered at poetry recitals).
+- [[جناب]] janāb: sir; [[محترم / محترمہ]] mohtaram / mohtarma: respected (Mr. / Ms.).
+- [[تکلف]] takalluf: formality. [[تکلف نہ کیجیے]] takalluf na kījiye: please don't bother.
+
+## Phrases
+تشریف رکھیے۔ | tashrīf rakhiye. | Please have a seat.
+فرمائیے، میں آپ کی کیا خدمت کر سکتا ہوں؟ | farmāiye, maiñ āp kī kyā khidmat kar saktā hūñ? | Please tell me, how may I serve you?
+آپ کا بہت بہت شکریہ۔ | āp kā bahut bahut shukriya. | Thank you very, very much.
+زحمت کے لیے معذرت۔ | zahmat ke liye mazrat. | Sorry for the trouble.
+آپ سے مل کر بہت خوشی ہوئی۔ | āp se mil kar bahut khushī huī. | I am very happy to meet you.
+مہربانی | meharbānī | kindness / please
+
+## Words
+جناب | janāb | sir · जनाब
+محترم | mohtaram | respected · मोहतरम
+خدمت | khidmat | service · ख़िदमत
+معذرت | mazrat | apology · माज़रत
+مہمان | mehmān | guest · मेहमान
+عزت | izzat | respect, honour · इज़्ज़त
+اجازت | ijāzat | permission · इजाज़त
+
+## Read
+اجازت ہو تو میں چلوں؟ | ijāzat ho to maiñ chalūñ? | With your permission, may I leave?
+مہمان خدا کی رحمت ہے۔ | mehmān khudā kī rahmat hai. | A guest is God's blessing.
+
+## Quiz
+? [[تشریف رکھیے]] means
++ Please sit down
+- Please leave
+- Please eat
+= tashrīf rakhiye.
+? [[معذرت]] means
+- permission
++ apology
+- service
+= mazrat.
+? [[فرمائیے]] is used to say
++ Please tell me (how can I help)
+- Goodbye
+- Thank you
+= farmāiye.
+? [[مہمان]] means
+- host
++ guest
+- friend
+= mehmān.
+? [[اجازت]] means
++ permission
+- respect
+- trouble
+= ijāzat.
+
+=== LESSON u15 | U | Feelings and describing things
+> Say how you feel and describe people and places.
+
+## Words
+خوش | khush | happy · ख़ुश
+اداس | udās | sad · उदास
+پریشان | pareshān | worried · परेशान
+ناراض | nārāz | upset, angry · नाराज़
+تھکا ہوا | thakā huā | tired · थका हुआ
+خوبصورت | khūbsūrat | beautiful · ख़ूबसूरत
+آسان | āsān | easy · आसान
+مشکل | mushkil | difficult · मुश्किल
+نیا | nayā | new · नया
+پرانا | purānā | old (thing) · पुराना
+بڑا | baṛā | big · बड़ा
+چھوٹا | chhoṭā | small · छोटा
+محبت | mohabbat | love · मोहब्बत
+امید | ummīd | hope · उम्मीद
+
+## Phrases
+میں بہت خوش ہوں۔ | maiñ bahut khush hūñ. | I am very happy.
+پریشان مت ہو۔ | pareshān mat ho. | Don't worry.
+اردو آسان ہے! | urdū āsān hai! | Urdu is easy!
+یہ شہر بہت خوبصورت ہے۔ | yeh shahr bahut khūbsūrat hai. | This city is very beautiful.
+مجھے امید ہے۔ | mujhe ummīd hai. | I hope so.
+
+## Learn
+Prefixes from Persian flip meaning: [[نا]] nā- = not: [[ناممکن]] nāmumkin (impossible), [[ناپسند]] nāpasand (disliked). [[بے]] be- = without: [[بے کار]] bekār (useless), [[بے فکر]] befikr (carefree). [[با]] bā- = with: [[باادب]] bā-adab (respectful).
+
+## Read
+مشکل کوئی کام نہیں، بس کوشش چاہیے۔ | mushkil koī kām nahīñ, bas koshish chāhiye. | No task is hard; you just need effort.
+
+## Quiz
+? [[اداس]] means
++ sad
+- tired
+- angry
+= udās.
+? Opposite of [[آسان]]
+- [[نیا]]
++ [[مشکل]]
+- [[بڑا]]
+= mushkil = difficult.
+? [[ناممکن]] means
+- possible
++ impossible
+- easy
+= nā- = not.
+? [[بے فکر]] means
++ carefree
+- worried
+- thoughtful
+= be- = without; fikr = worry.
+? "Don't worry"
++ [[پریشان مت ہو۔]]
+- [[میں خوش ہوں۔]]
+- [[مجھے امید ہے۔]]
+= pareshān mat ho.
+
+=== LESSON u16 | U | Reading a short story
+> Your first full paragraph in Urdu. Read slowly; every word here you have met before or can guess.
+
+## Learn
+How to read a paragraph:
+- Read once aloud slowly, word by word. Don't stop at unknown words.
+- Read again and underline words you don't know; look them up in the Words list.
+- Read a third time at normal speed. Then cover it and retell it in your own words.
+
+## Read
+ایک لڑکا تھا جس کا نام احمد تھا۔ | ek laṛkā thā jis kā nām ahmad thā. | There was a boy whose name was Ahmad.
+وہ ایک چھوٹے گاؤں میں رہتا تھا۔ | woh ek chhoṭe gāoñ meñ rahtā thā. | He lived in a small village.
+اسے پڑھنے کا بہت شوق تھا۔ | use paṛhne kā bahut shauq thā. | He loved to study.
+اس کے گاؤں میں کوئی کتب خانہ نہیں تھا۔ | us ke gāoñ meñ koī kutub-khāna nahīñ thā. | There was no library in his village.
+ہر ہفتے وہ شہر جا کر کتابیں لاتا تھا۔ | har hafte woh shahr jā kar kitābeñ lātā thā. | Every week he went to the city and brought books.
+ایک دن اس نے اپنے گھر میں ایک چھوٹا کتب خانہ کھول دیا۔ | ek din us ne apne ghar meñ ek chhoṭā kutub-khāna khol diyā. | One day he opened a small library in his house.
+اب گاؤں کے سب بچے وہاں پڑھتے ہیں۔ | ab gāoñ ke sab bachche wahāñ paṛhte haiñ. | Now all the village children study there.
+
+## Words
+تھا | thā | was · था
+رہنا | rahnā | to live, stay · रहना
+شوق | shauq | passion, fondness · शौक़
+کتب خانہ | kutub-khāna | library · कुतुबख़ाना
+بچے | bachche | children · बच्चे
+وہاں | wahāñ | there · वहाँ
+کھولنا | kholnā | to open · खोलना
+
+## Grammar
+Past "was": [[تھا]] thā, [[تھی]] thī, [[تھے]] the. Past habitual = stem + tā + thā: [[رہتا تھا]] rahtā thā (used to live).
+
+## Quiz
+? Where did Ahmad live?
++ in a small village
+- in a big city
+- in a library
+= [[ایک چھوٹے گاؤں میں]].
+? [[شوق]] means
+- fear
++ passion, fondness
+- book
+= shauq.
+? [[کتب خانہ]] means
++ library
+- bookshop
+- school
+= kutub (books) + khāna (house).
+? What did Ahmad do every week?
+- He taught children
++ He brought books from the city
+- He wrote stories
+= [[شہر جا کر کتابیں لاتا تھا]].
+? [[رہتا تھا]] means
++ used to live
+- will live
+- is living
+= Past habitual.
+
+=== LESSON u17 | U | Poetry: reading a sher
+> Urdu poetry (shāyrī) is the heart of the language. Read two famous couplets by Ghalib and Iqbal.
+
+## Learn
+A **sher** [[شعر]] is a couplet: two lines (misra) that make one complete thought. A **ghazal** [[غزل]] is a chain of shers with the same rhyme (**qāfiya**) and the same ending word(s) (**radīf**).
+
+- **Mirza Ghalib** (1797–1869), Delhi: the most loved Urdu poet.
+- **Allama Iqbal** (1877–1938): wrote [[ur:سارے جہاں سے اچھا]] (Saare Jahan Se Achha).
+
+## Read
+ہزاروں خواہشیں ایسی کہ ہر خواہش پہ دم نکلے | hazāroñ khwāhisheñ aisī ki har khwāhish pe dam nikle | Thousands of desires, each so strong it could take my breath away (Ghalib)
+بہت نکلے مرے ارمان لیکن پھر بھی کم نکلے | bahut nikle mire armān lekin phir bhī kam nikle | Many of my wishes came true, yet still too few
+سارے جہاں سے اچھا ہندوستاں ہمارا | sāre jahāñ se achchhā hindositāñ hamārā | Better than the whole world is our Hindustan (Iqbal)
+ہم بلبلیں ہیں اس کی یہ گلستاں ہمارا | ham bulbuleñ haiñ is kī yeh gulsitāñ hamārā | We are its nightingales, and it is our garden
+
+## Words
+شعر | sher | couplet · शेर
+شاعر | shāir | poet · शायर
+غزل | ghazal | ghazal · ग़ज़ल
+خواہش | khwāhish | desire · ख़्वाहिश
+ارمان | armān | wish, longing · अरमान
+جہاں | jahāñ | world · जहाँ
+گلستاں | gulsitāñ | garden · गुलिस्ताँ
+دم | dam | breath · दम
+لیکن | lekin | but · लेकिन
+
+## Grammar
+Note [[خواہش]] khwāhish: the [[و]] after [[خ]] is **silent** (khwā). This happens in Persian words: [[خواب]] khwāb (dream), [[خود]] khud (self).
+
+## Quiz
+? A sher has
+- one line
++ two lines
+- four lines
+= A couplet: two misras.
+? Who wrote "Saare jahan se achha"?
+- Ghalib
++ Iqbal
+- Faiz
+= Allama Iqbal.
+? [[خواہش]] means
++ desire
+- dream
+- breath
+= khwāhish.
+? In [[خواب]] the [[و]] is
+- pronounced v
++ silent
+- pronounced ū
+= khwāb: the wāw is silent.
+? [[لیکن]] means
+- and
++ but
+- because
+= lekin.
+
+=== LESSON u18 | U | Writing: a note, a message, a headline
+> Finish the Urdu track by writing: a short message, a leave application and newspaper headlines.
+
+## Learn
+Writing tips:
+- Start each line at the right margin.
+- Urdu letters and applications open with [[محترم]] / [[جناب]] and close with [[آپ کا خیرخواہ]] (your well-wisher) or [[فقط]] (only, i.e. "yours").
+- Headlines drop [[ہے]]: [[ur:ملک میں بارش]] = "Rain in the country".
+
+## Read
+جناب پرنسپل صاحب | janāb prinsipal sāhab | Respected Principal
+گزارش ہے کہ مجھے دو دن کی چھٹی دی جائے۔ | guzārish hai ki mujhe do din kī chhuṭṭī dī jāe. | I request that I be given two days' leave.
+آپ کا فرمانبردار شاگرد | āp kā farmāñbardār shāgird | Your obedient student
+ملک بھر میں شدید بارش | mulk bhar meñ shadīd bārish | Heavy rain across the country
+وزیر اعظم کا دورہ | wazīr-e-āzam kā daura | The Prime Minister's visit
+
+## Words
+گزارش | guzārish | request · गुज़ारिश
+درخواست | darkhwāst | application · दरख़्वास्त
+شاگرد | shāgird | student, pupil · शागिर्द
+بارش | bārish | rain · बारिश
+شدید | shadīd | severe · शदीद
+وزیر اعظم | wazīr-e-āzam | Prime Minister · वज़ीर-ए-आज़म
+خبریں | khabreñ | news items · ख़बरें
+پیغام | paighām | message · पैग़ाम
+
+## Phrases
+میں دیر سے پہنچوں گا۔ | maiñ der se pahuñchūñ gā. | I will arrive late.
+سالگرہ مبارک! | sālgirah mubārak! | Happy birthday!
+عید مبارک! | īd mubārak! | Eid greetings!
+نیا سال مبارک ہو! | nayā sāl mubārak ho! | Happy New Year!
+
+## Quiz
+? [[درخواست]] means
++ application
+- message
+- news
+= darkhwāst (silent w again).
+? [[مبارک]] is used for
+- apologies
++ congratulations / greetings
+- requests
+= mubārak.
+? [[وزیر اعظم]] means
+- President
++ Prime Minister
+- Minister
+= wazīr-e-āzam, izāfat link.
+? [[بارش]] means
++ rain
+- storm
+- heat
+= bārish.
+? A formal Urdu application often starts with
++ [[جناب]] / [[محترم]]
+- [[خدا حافظ]]
+- [[عید مبارک]]
+= Respected sir / madam.
