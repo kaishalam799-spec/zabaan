@@ -1,7 +1,7 @@
 /* Offline support: pages and data are network-first (so updates arrive); fonts, icons and audio cache-first. */
 "use strict";
-const CACHE = "zabaan-v1";
-const CORE = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
+const CACHE = "zabaan-v2";
+const CORE = ["./", "index.html", "app.css", "app.js", "install.html", "install.css", "install.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
   "data/lessons.json", "data/plan.json", "data/ayah.json", "fonts/NotoNaskhArabic.woff2", "fonts/NotoNastaliqUrdu.woff2"];
 
 self.addEventListener("install", (e) => {

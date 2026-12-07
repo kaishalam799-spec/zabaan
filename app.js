@@ -154,6 +154,7 @@
       h("h2", null, day.rev ? day.title : "Today's lesson"));
     if (day.lessons) day.lessons.forEach((id) => tc.append(lessonLink(id)));
     else tc.append(revBlock(day));
+    if (installEvt && !isStandalone()) g.append(installCard());
     g.append(tc);
     const ay = AYAH.days[cd - 1];
     g.append(h("a", { class: "card tile full trk-U", href: "#/ayah/" + cd },
@@ -603,6 +604,9 @@
     const file = h("input", { type: "file", accept: "application/json", hidden: true, onchange: importProgress });
     const ar = voiceFor("ar"), ur = voiceFor("ur");
     view.replaceChildren(h("div", { class: "stack" },
+      installCard() || h("section", { class: "card" }, h("h2", null, "Share with friends"),
+        h("p", { class: "muted" }, "Send your friends the install link. They don't need a GitHub account or any sign-in."),
+        h("div", { class: "btns" }, h("button", { class: "btn primary", onclick: shareApp }, "Share Zabaan"))),
       h("section", { class: "card" }, h("h2", null, "Audio"),
         h("p", null, "Arabic voice: ", h("b", null, ar ? ar.name : "not found"), h("br"), "Urdu voice: ", h("b", null, ur ? ur.name : "not found")),
         h("div", { class: "btns" }, h("button", { class: "btn", onclick: () => speak("مَرْحَبًا، كَيْفَ حَالُكَ؟", "ar") }, "Test Arabic"),
@@ -665,6 +669,28 @@
         default: return vNotFound();
       }
     } catch (err) { console.error(err); view.replaceChildren(h("section", { class: "card" }, h("p", null, "Something went wrong: " + err.message))); }
+  }
+  // ---------- install & share ----------
+  let installEvt = null;
+  const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; if (!location.hash || /^#\/(today|settings)$/.test(location.hash)) route(); });
+  window.addEventListener("appinstalled", () => { installEvt = null; toast("Installed ✓ Find Zabaan on your home screen"); });
+  async function doInstall() {
+    if (installEvt) { installEvt.prompt(); const r = await installEvt.userChoice; installEvt = null; if (r.outcome !== "accepted") route(); }
+    else location.href = "install.html";
+  }
+  const INSTALL_URL = new URL("install.html", location.href).href;
+  async function shareApp() {
+    const data = { title: "Zabaan · Urdu & Arabic", text: "Free app to learn Urdu & Arabic in 60 days. No sign-in needed, open and tap Install:", url: INSTALL_URL };
+    try { if (navigator.share) { await navigator.share(data); return; } } catch (e) { if (e && e.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(INSTALL_URL); toast("Link copied: send it to your friends"); }
+    catch (e) { prompt("Copy this link and send it to your friends:", INSTALL_URL); }
+  }
+  function installCard() {
+    if (isStandalone()) return null;
+    return h("section", { class: "card full" }, h("div", { class: "kicker" }, "Get the app"),
+      h("p", { class: "muted" }, "Install Zabaan on your home screen. It's free, needs no account and works offline."),
+      h("div", { class: "btns" }, h("button", { class: "btn primary", onclick: doInstall }, "⬇ Install app"), h("button", { class: "btn", onclick: shareApp }, "Share with friends")));
   }
   $("#back").addEventListener("click", () => (history.length > 1 ? history.back() : (location.hash = "#/today")));
   window.addEventListener("hashchange", () => { window.scrollTo(0, 0); route(); });

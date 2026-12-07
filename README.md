@@ -2,7 +2,9 @@
 
 A phone-first study app for a **complete beginner** (no reading or writing yet) to learn to read, write and speak **Urdu** and **Arabic** in 60 days, with **one Quran ayah a day**. It works offline once opened.
 
-**Open it:** https://kaishalam799-spec.github.io/zabaan/ → Chrome menu ⋮ → **Add to Home screen**.
+## 📲 Install on your phone: **https://kaishalam799-spec.github.io/zabaan/install.html**
+
+Free, and **no GitHub account or sign-in is needed**. Open the link in Chrome (Android) or Safari (iPhone) and tap **Install**. If it opened inside WhatsApp or Instagram, tap **⋮ → Open in Chrome** first. You don't need to download anything from this GitHub page. To send it to friends, use **More → Share Zabaan** in the app.
 
 ## The 60-day plan (about 50–60 min a day)
 | Days | What |
